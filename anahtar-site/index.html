@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="tr" class="mode-klasik" data-light="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anahtarlar sizde · Levan Bahçeşehir'i sürün · UZM Group</title>
+<meta name="description" content="Levan Bahçeşehir'in mimari modelinde küçük bir elektrikli araçla dolaşın: daireler, villalar, malikaneler, golf sahası ve dere kenarı. Başakşehir Belediyesi iş birliğiyle UZM Group.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b110e">
+<link rel="icon" href="../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Bricolage+Grotesque:opsz,wght@12..96,400..600&family=Azeret+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/anahtar.css">
+<script type="importmap">{"imports":{"three":"../assets/vendor/three/build/three.module.js","three/addons/":"../assets/vendor/three/examples/jsm/"}}</script>
+<script type="module" src="assets/js/app.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#klasik" data-go="klasik">Klasik görünüme geç: tüm içerik, sürüş olmadan</a>
+
+<header class="hdr" id="ust">
+  <a class="hdr-logo" href="./" aria-label="UZM Group, Anahtar vizyonunun başı"><span class="logo" aria-hidden="true"></span></a>
+  <a class="vpill" href="../"><span class="vpill-back" aria-hidden="true">←</span> <span class="vpill-all">Tüm vizyonlar</span> <span class="vpill-sep" aria-hidden="true"></span> <span class="vpill-name">Vizyon 14 · <b>ANAHTAR</b></span></a>
+  <div class="hdr-end">
+    <a class="hdr-tel" href="tel:+904447039"><span class="sr-only">Telefon: </span>444 70 39</a>
+    <button class="btn btn-solid btn-sm" type="button" data-randevu>Randevu alın</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ═══ The drive ═══ -->
+  <section class="drive" id="surus" aria-labelledby="drive-h">
+    <h1 class="drive-h" id="drive-h"><span class="drive-h-big">Anahtarlar sizde.</span><span class="sr-only"> Levan Bahçeşehir'in mimari modelinde sürüş</span></h1>
+    <div class="stage" id="stage"></div>
+    <div class="tags" id="tags" aria-hidden="true"></div>
+    <div class="flash" id="flash" aria-hidden="true"></div>
+
+    <div class="fob-screen" id="fob">
+      <div class="fob-wrap">
+        <div class="fob" id="fob-body">
+          <span class="fob-ring" aria-hidden="true"></span>
+          <span class="fob-shine" aria-hidden="true"></span>
+          <button class="fob-btn" type="button" id="fob-btn" disabled aria-describedby="fob-status">
+            <svg class="fob-progress" viewBox="0 0 120 120" aria-hidden="true"><circle class="fob-track" cx="60" cy="60" r="54"/><circle class="fob-fill" id="fob-fill" cx="60" cy="60" r="54"/></svg>
+            <svg class="fob-lock" viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="14" width="18" height="13" rx="3.5"/><path class="fob-shackle" d="M11 14v-3.5a5 5 0 0 1 10 0"/><circle cx="16" cy="20.5" r="1.6"/></svg>
+            <span class="sr-only">Kilidi aç ve sürmeye başla</span>
+          </button>
+          <span class="fob-mark" aria-hidden="true">LEVAN</span>
+        </div>
+      </div>
+      <div class="fob-copy">
+        <p class="fob-lead">Levan Bahçeşehir'in mimari modeli, küçük bir elektrikli araç ve sizin elleriniz. Sokaklarında dolaşın; bir halkaya girip durduğunuzda o yerin hikâyesi açılır.</p>
+        <p class="fob-status" id="fob-status" aria-live="polite">Model yükleniyor <span id="fob-pct">0</span>%</p>
+        <p class="fob-alt"><a href="#klasik" data-go="klasik">Sürmeden okumak için klasik görünüm</a></p>
+      </div>
+    </div>
+
+    <div class="hud" id="hud" hidden>
+      <div class="hud-map">
+        <button class="map-btn" type="button" id="map-open" aria-haspopup="dialog" aria-controls="duraklar">
+          <canvas id="minimap" width="360" height="360" aria-hidden="true"></canvas>
+          <span class="map-count"><span id="visited-n">0</span> / 8 durak</span>
+          <span class="sr-only">: durak listesini ve hikâyenin devamını aç</span>
+        </button>
+      </div>
+
+      <div class="hud-speed" aria-hidden="true">
+        <svg class="spd-arc" viewBox="0 0 120 70"><path class="spd-bg" d="M10 62a50 50 0 0 1 100 0"/><path class="spd-fg" id="spd-arc" d="M10 62a50 50 0 0 1 100 0"/></svg>
+        <span class="spd-n" id="spd">0</span><span class="spd-u">km/sa</span>
+        <span class="spd-gear" id="gear">P</span>
+      </div>
+
+      <p class="hud-hint" id="hint"><span class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span> ya da ok tuşlarıyla sürün · halkaya girip durun</p>
+
+      <div class="hud-actions" role="group" aria-label="Sürüş kontrolleri">
+        <button class="act act-auto" type="button" id="btn-auto" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.2"/><path d="M3.8 10.5h6M14.2 10.5h6M12 14.2v6"/></svg>
+          <span class="act-l" id="btn-auto-l">Otopilot</span>
+        </button>
+        <button class="act" type="button" id="btn-night" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10z"/></svg>
+          <span class="act-l">Gece</span>
+        </button>
+        <button class="act" type="button" id="btn-sound" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="snd-on" d="M15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path class="snd-off" d="M16 9.5l5 5M21 9.5l-5 5"/></svg>
+          <span class="act-l">Ses</span>
+        </button>
+        <button class="act" type="button" id="btn-menu" aria-haspopup="dialog" aria-controls="duraklar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6.5h12M8 12h12M8 17.5h12"/><circle cx="4" cy="6.5" r="1.2"/><circle cx="4" cy="12" r="1.2"/><circle cx="4" cy="17.5" r="1.2"/></svg>
+          <span class="act-l">Duraklar</span>
+        </button>
+        <button class="act" type="button" id="btn-klasik" data-go="klasik">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h9l3.5 3.5v13.5H6z"/><path d="M9 11h7M9 14.5h7M9 18h4.5"/></svg>
+          <span class="act-l">Klasik görünüm</span>
+        </button>
+      </div>
+
+      <div class="joy" id="joy" aria-hidden="true"><span class="joy-base"></span><span class="joy-knob" id="joy-knob"></span><span class="joy-l">Sürmek için sürükleyin</span></div>
+      <button class="act act-horn" type="button" id="btn-horn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.2v3.6l3.5.4 7.5 4.3V5.5L7 9.8z"/><path d="M17.6 8.4l2.2-1.6M18.4 12h2.8M17.6 15.6l2.2 1.6"/></svg>
+        <span class="act-l">Korna</span>
+      </button>
+      <button class="resume" type="button" id="btn-resume" hidden>Otopilota dön</button>
+    </div>
+
+    <div class="panel" id="panel" role="dialog" aria-modal="false" aria-labelledby="panel-kicker" hidden>
+      <div class="panel-top">
+        <p class="panel-kicker" id="panel-kicker">Durak</p>
+        <button class="panel-x" type="button" id="panel-x"><span aria-hidden="true">×</span><span class="sr-only">Paneli kapat</span></button>
+      </div>
+      <div class="panel-tour" id="panel-tour" hidden>
+        <span class="tour-bar"><span class="tour-fill" id="tour-fill"></span></span>
+        <span class="tour-l" id="tour-l">Sonraki durağa geçiliyor</span>
+        <button class="btn btn-ghost btn-sm" type="button" id="tour-stay">Burada kal</button>
+        <button class="btn btn-solid btn-sm" type="button" id="tour-next">Devam</button>
+      </div>
+      <div class="panel-body" id="panel-body" tabindex="0"></div>
+      <div class="panel-foot">
+        <button class="btn btn-ghost btn-sm" type="button" id="panel-go">Yola devam <kbd>Esc</kbd></button>
+        <button class="btn btn-solid btn-sm" type="button" data-randevu>Randevu alın</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ The document: everything the drive shows, for reading ═══ -->
+  <article class="klasik" id="klasik" aria-labelledby="k-title" tabindex="-1">
+    <header class="k-hero">
+      <div class="k-hero-copy">
+        <p class="eyebrow">Levan Bahçeşehir · Başakşehir Belediyesi iş birliğiyle</p>
+        <h1 class="k-title" id="k-title">Anahtarlar sizde.</h1>
+        <p class="k-lead">Levan Bahçeşehir'i durak durak gezin: girişten daire bloklarına, villalardan malikanelere, golf sahasından dere kenarına. Sürüş deneyimindeki her bilgi burada, sırayla.</p>
+        <p class="k-ctas">
+          <button class="btn btn-solid" type="button" data-go="drive" id="k-drive">Sürüş deneyimini başlat</button>
+          <button class="btn btn-ghost" type="button" data-randevu>Randevu alın</button>
+        </p>
+        <p class="k-note" id="k-note" hidden></p>
+      </div>
+      <figure class="k-hero-fig">
+        <img src="../assets/img/levan--ikiz-ilk.webp" width="1920" height="1080" alt="Levan Bahçeşehir'in villaları ve arkada daire blokları, yeşil tepelerin önünde (görselleştirme)" fetchpriority="high">
+        <figcaption>Görselleştirme · Levan Bahçeşehir</figcaption>
+      </figure>
+    </header>
+
+    <nav class="k-index" aria-labelledby="k-index-h">
+      <h2 class="k-index-h" id="k-index-h">Duraklar</h2>
+      <ol class="k-stops">
+        <li><a href="#durak-giris"><span class="n">01</span> Giriş <span class="s">Kontak · hoş geldiniz</span></a></li>
+        <li><a href="#durak-daire"><span class="n">02</span> Daire blokları <span class="s">2+1, 3+1, 4+1</span></a></li>
+        <li><a href="#durak-villa"><span class="n">03</span> Müstakil villalar <span class="s">5+1</span></a></li>
+        <li><a href="#durak-ikiz"><span class="n">04</span> İkiz villalar <span class="s">4+1</span></a></li>
+        <li><a href="#durak-malikane"><span class="n">05</span> Malikaneler <span class="s">6+1</span></a></li>
+        <li><a href="#durak-spor"><span class="n">06</span> Havuz, spor ve oyun <span class="s">tenis · futbol · oyun alanı</span></a></li>
+        <li><a href="#durak-golf"><span class="n">07</span> Golf sahası <span class="s">yaklaşık 1 dönüm</span></a></li>
+        <li><a href="#durak-park"><span class="n">08</span> Dere kenarı <span class="s">yeşil kuşak</span></a></li>
+      </ol>
+      <p class="k-more"><a href="#konum">Konum</a> · <a href="#gunluk">İnşaat günlüğü</a> · <a href="#projeler">Diğer projeler</a> · <a href="#uzm">UZM Group</a> · <a href="#sss">Sık sorulanlar</a> · <a href="#iletisim">İletişim</a></p>
+    </nav>
+
+    <!-- 01 -->
+    <section class="stop" id="durak-giris" data-stop="giris" aria-labelledby="durak-giris-h">
+      <p class="stop-no"><span class="n">01</span> Giriş · Kontak</p>
+      <h2 id="durak-giris-h">Levan'a hoş geldiniz.</h2>
+      <p class="lead">Levan Bahçeşehir'i UZM Group'un inşaat şirketi UZM Yapı, Başakşehir Belediyesi iş birliğiyle geliştiriyor. Yatay mimarili proje, daireden malikaneye uzanan konutlarıyla Türkiye'nin golf sahasına sahip ilk konut projesi.</p>
+      <figure class="fig"><img src="../assets/img/levan--giris.webp" width="1920" height="810" loading="lazy" alt="Levan Bahçeşehir girişi: Levan yazılı yeşil duvar, süs havuzu ve zeytin ağaçları (görselleştirme)"><figcaption>Giriş · görselleştirme</figcaption></figure>
+      <div class="trust">
+        <img src="../assets/logo/basaksehir-belediyesi.svg" alt="Başakşehir Belediyesi" width="160" height="48" loading="lazy">
+        <p>Levan Bahçeşehir, <strong>Başakşehir Belediyesi iş birliğiyle</strong> inşa ediliyor.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Konum</dt><dd>Bahçeşehir, Başakşehir / İstanbul</dd></div>
+        <div><dt>Konut tipleri</dt><dd>2+1, 3+1 ve 4+1 daire · 4+1 ikiz villa · 5+1 müstakil villa · 6+1 malikane</dd></div>
+        <div><dt>Satış ofisi</dt><dd>Bahçeşehir 1. Kısım, 2801. Sk., 34488 Başakşehir / İstanbul</dd></div>
+        <div><dt>Telefon</dt><dd><a href="tel:+904447039">444 70 39</a></dd></div>
+      </dl>
+      <div class="more">
+        <p class="more-h">Hikâyenin devamı</p>
+        <ul class="more-list">
+          <li><a href="#konum" data-open="konum">Konum ve ulaşım</a></li>
+          <li><a href="#gunluk" data-open="gunluk">İnşaat günlüğü</a></li>
+          <li><a href="#projeler" data-open="projeler">Diğer projeler</a></li>
+          <li><a href="#uzm" data-open="uzm">UZM Group</a></li>
+          <li><a href="#sss" data-open="sss">Sık sorulanlar</a></li>
+          <li><a href="#iletisim" data-open="iletisim">İletişim</a></li>
+        </ul>
+      </div>
+      <p class="stop-cta"><button class="btn btn-solid" type="button" data-randevu>Satış ofisinde randevu alın</button></p>
+    </section>
+
+    <!-- 02 -->
+    <section class="stop" id="durak-daire" data-stop="daire" aria-labelledby="durak-daire-h">
+      <p class="stop-no"><span class="n">02</span> Daire blokları · A1–A4, B1, B2, C</p>
+      <h2 id="durak-daire-h">Avlunun etrafında daireler.</h2>
+      <p class="lead">Bloklar; peyzajlı iç avlular, su öğeleri ve yürüyüş yolları etrafında konumlanıyor. Bahçe kullanımlı zemin katlar ve geniş balkonlar.</p>
+      <div class="strip" tabindex="0" role="group" aria-label="Daire blokları görselleri, yatay kaydırılabilir">
+        <figure><img src="../assets/img/levan--avlu.webp" width="1800" height="1013" loading="lazy" alt="Bloklar arasındaki avlu: süs havuzları, yürüyüş yolları ve bahçeler (görselleştirme)"><figcaption>Avlu</figcaption></figure>
+        <figure><img src="../assets/img/levan--bloklar.webp" width="1200" height="675" loading="lazy" alt="Daire blokları ve teraslı bahçeler (görselleştirme)"><figcaption>Bloklar</figcaption></figure>
+        <figure><img src="../assets/img/levan--ic--2-1-salon.webp" width="1600" height="900" loading="lazy" alt="2+1 dairede salon (görselleştirme)"><figcaption>2+1 salon</figcaption></figure>
+        <figure><img src="../assets/img/levan--ic--3-1-salon.webp" width="1600" height="900" loading="lazy" alt="3+1 dairede salon (görselleştirme)"><figcaption>3+1 salon</figcaption></figure>
+        <figure><img src="../assets/img/levan--ic--3-1-mutfak.webp" width="1600" height="1067" loading="lazy" alt="3+1 dairede mutfak (görselleştirme)"><figcaption>3+1 mutfak</figcaption></figure>
+      </div>
+      <ul class="types">
+        <li><strong>2+1 Daire</strong> Yeni başlangıçlar için: ferah, kullanışlı ve bahçe yaşamına açık.</li>
+        <li><strong>3+1 Daire</strong> Aile yaşamına göre kurgulanmış geniş salonlar ve ebeveyn banyosu.</li>
+        <li><strong>4+1 Daire</strong> Kalabalık aileler için cömert metrekare, gün ışığı ve geniş balkonlar.</li>
+      </ul>
+      <div class="plans" data-plans>
+        <p class="plans-h" id="plans-daire-h">Kat planları</p>
+        <div class="plan-tabs" role="tablist" aria-labelledby="plans-daire-h">
+          <button type="button" role="tab" id="t-21a" aria-controls="p-21a" aria-selected="true">2+1 A</button>
+          <button type="button" role="tab" id="t-21b" aria-controls="p-21b" aria-selected="false" tabindex="-1">2+1 B</button>
+          <button type="button" role="tab" id="t-21c" aria-controls="p-21c" aria-selected="false" tabindex="-1">2+1 C</button>
+          <button type="button" role="tab" id="t-31a" aria-controls="p-31a" aria-selected="false" tabindex="-1">3+1 A</button>
+          <button type="button" role="tab" id="t-31b" aria-controls="p-31b" aria-selected="false" tabindex="-1">3+1 B</button>
+          <button type="button" role="tab" id="t-31c" aria-controls="p-31c" aria-selected="false" tabindex="-1">3+1 C</button>
+          <button type="button" role="tab" id="t-41" aria-controls="p-41" aria-selected="false" tabindex="-1">4+1</button>
+        </div>
+        <div class="plan" role="tabpanel" id="p-21a" aria-labelledby="t-21a" tabindex="0"><img src="../assets/img/levan--plan--2-1-a.webp" width="1600" height="918" loading="lazy" alt="2+1 A daire kat planı"><dl class="m2"><div><dt>Net</dt><dd>64,83 m²</dd></div><div><dt>Brüt</dt><dd>73,83 m²</dd></div></dl></div>
+        <div class="plan" role="tabpanel" id="p-21b" aria-labelledby="t-21b" tabindex="0" hidden><img src="../assets/img/levan--plan--2-1-b.webp" width="1600" height="918" loading="lazy" alt="2+1 B daire kat planı"><dl class="m2"><div><dt>Net</dt><dd>69,20 m²</dd></div><div><dt>Brüt</dt><dd>78,86 m²</dd></div></dl></div>
+        <div class="plan" role="tabpanel" id="p-21c" aria-labelledby="t-21c" tabindex="0" hidden><img src="../assets/img/levan--plan--2-1-c.webp" width="1600" height="918" loading="lazy" alt="2+1 C daire kat planı"><dl class="m2"><div><dt>Net</dt><dd>70,17 m²</dd></div><div><dt>Brüt</dt><dd>81,13 m²</dd></div></dl></div>
+        <div class="plan" role="tabpanel" id="p-31a" aria-labelledby="t-31a" tabindex="0" hidden><img src="../assets/img/levan--plan--3-1-a.webp" width="1600" height="918" loading="lazy" alt="3+1 A daire kat planı"><dl class="m2"><div><dt>Net</dt><dd>118,41 m²</dd></div><div><dt>Brüt</dt><dd>135,95 m²</dd></div></dl></div>
+        <div class="plan" role="tabpanel" id="p-31b" aria-labelledby="t-31b" tabindex="0" hidden><img src="../assets/img/levan--plan--3-1-b.webp" width="1600" height="918" loading="lazy" alt="3+1 B daire kat planı"><dl class="m2"><div><dt>Net</dt><dd>123,43 m²</dd></div><div><dt>Brüt</dt><dd>141,21 m²</dd></div></dl></div>
+        <div class="plan" role="tabpanel" id="p-31c" aria-labelledby="t-31c" tabindex="0" hidden><img src="../assets/img/levan--plan--3-1-c.webp" width="1600" height="918" loading="lazy" alt="3+1 C daire kat planı"><dl class="m2"><div><dt>Net</dt><dd>113,07 m²</dd></div><div><dt>Brüt</dt><dd>127,93 m²</dd></div></dl></div>
+        <div class="plan" role="tabpanel" id="p-41" aria-labelledby="t-41" tabindex="0" hidden><img src="../assets/img/levan--plan--4-1.webp" width="1600" height="918" loading="lazy" alt="4+1 daire kat planı"><dl class="m2"><div><dt>Net</dt><dd>155,71 m²</dd></div><div><dt>Brüt</dt><dd>178,13 m²</dd></div></dl></div>
+      </div>
+    </section>
+
+    <!-- 03 -->
+    <section class="stop" id="durak-villa" data-stop="villa" aria-labelledby="durak-villa-h">
+      <p class="stop-no"><span class="n">03</span> Müstakil villalar · V</p>
+      <h2 id="durak-villa-h">Kendi bahçesi, kendi kapısı.</h2>
+      <p class="lead">5+1 müstakil villalar eğim boyunca kademeli sıralanıyor. Kendi bahçesi ve kendi kapısıyla; gökyüzüyle arada engel yok.</p>
+      <div class="strip" tabindex="0" role="group" aria-label="Müstakil villa görselleri, yatay kaydırılabilir">
+        <figure><img src="../assets/img/levan--villa.webp" width="1200" height="923" loading="lazy" alt="Bahçesiyle iki katlı müstakil villa (görselleştirme)"><figcaption>Gündüz</figcaption></figure>
+        <figure><img src="../assets/img/levan--villa-aksam.webp" width="1920" height="810" loading="lazy" alt="Akşam ışığında villa bahçesinde anne ve kızı (görselleştirme)"><figcaption>Akşam</figcaption></figure>
+        <figure><img src="../assets/img/levan--villa-gece.webp" width="1200" height="923" loading="lazy" alt="Gece aydınlatmasıyla müstakil villa (görselleştirme)"><figcaption>Gece</figcaption></figure>
+        <figure><img src="../assets/img/levan--ic--mustakil-villa-salon.webp" width="1600" height="1067" loading="lazy" alt="Müstakil villada salon (görselleştirme)"><figcaption>Salon</figcaption></figure>
+      </div>
+      <div class="plans" data-plans>
+        <p class="plans-h" id="plans-villa-h">5+1 Müstakil Villa · kat planları</p>
+        <div class="plan-tabs" role="tablist" aria-labelledby="plans-villa-h">
+          <button type="button" role="tab" id="t-mz" aria-controls="p-mz" aria-selected="true">Zemin kat</button>
+          <button type="button" role="tab" id="t-m1" aria-controls="p-m1" aria-selected="false" tabindex="-1">1. kat</button>
+          <button type="button" role="tab" id="t-mb" aria-controls="p-mb" aria-selected="false" tabindex="-1">Bodrum</button>
+        </div>
+        <div class="plan" role="tabpanel" id="p-mz" aria-labelledby="t-mz" tabindex="0"><img src="../assets/img/levan--plan--mustakil-zemin.webp" width="1600" height="960" loading="lazy" alt="5+1 müstakil villa zemin kat planı"></div>
+        <div class="plan" role="tabpanel" id="p-m1" aria-labelledby="t-m1" tabindex="0" hidden><img src="../assets/img/levan--plan--mustakil-1-kat.webp" width="1600" height="960" loading="lazy" alt="5+1 müstakil villa birinci kat planı"></div>
+        <div class="plan" role="tabpanel" id="p-mb" aria-labelledby="t-mb" tabindex="0" hidden><img src="../assets/img/levan--plan--mustakil-bodrum.webp" width="1600" height="960" loading="lazy" alt="5+1 müstakil villa bodrum kat planı"></div>
+        <dl class="m2"><div><dt>Net</dt><dd>329,89 m²</dd></div><div><dt>Brüt</dt><dd>378,10 m²</dd></div></dl>
+      </div>
+    </section>
+
+    <!-- 04 -->
+    <section class="stop" id="durak-ikiz" data-stop="ikiz" aria-labelledby="durak-ikiz-h">
+      <p class="stop-no"><span class="n">04</span> İkiz villalar · İ</p>
+      <h2 id="durak-ikiz-h">Üç katta yaşam, özel bahçe.</h2>
+      <p class="lead">4+1 ikiz villalar: bodrum, zemin ve birinci kattan oluşan yaşam ve özel bahçe.</p>
+      <div class="strip" tabindex="0" role="group" aria-label="İkiz villa görselleri, yatay kaydırılabilir">
+        <figure><img src="../assets/img/levan--ikiz-villa.webp" width="1600" height="1231" loading="lazy" alt="Bahçeleriyle ikiz villalar, gündüz (görselleştirme)"><figcaption>Gündüz</figcaption></figure>
+        <figure><img src="../assets/img/levan--ikiz-villa-gece.webp" width="1600" height="1231" loading="lazy" alt="Gece aydınlatmasıyla ikiz villalar (görselleştirme)"><figcaption>Gece</figcaption></figure>
+        <figure><img src="../assets/img/levan--ic--ikiz-villa-salon.webp" width="1600" height="900" loading="lazy" alt="İkiz villada salon (görselleştirme)"><figcaption>Salon</figcaption></figure>
+      </div>
+      <div class="plans" data-plans>
+        <p class="plans-h" id="plans-ikiz-h">4+1 İkiz Villa · kat planları</p>
+        <div class="plan-tabs" role="tablist" aria-labelledby="plans-ikiz-h">
+          <button type="button" role="tab" id="t-iz" aria-controls="p-iz" aria-selected="true">Zemin kat</button>
+          <button type="button" role="tab" id="t-i1" aria-controls="p-i1" aria-selected="false" tabindex="-1">1. kat</button>
+          <button type="button" role="tab" id="t-ib" aria-controls="p-ib" aria-selected="false" tabindex="-1">Bodrum</button>
+        </div>
+        <div class="plan" role="tabpanel" id="p-iz" aria-labelledby="t-iz" tabindex="0"><img src="../assets/img/levan--plan--ikiz-zemin.webp" width="1600" height="960" loading="lazy" alt="4+1 ikiz villa zemin kat planı"></div>
+        <div class="plan" role="tabpanel" id="p-i1" aria-labelledby="t-i1" tabindex="0" hidden><img src="../assets/img/levan--plan--ikiz-1-kat.webp" width="1600" height="960" loading="lazy" alt="4+1 ikiz villa birinci kat planı"></div>
+        <div class="plan" role="tabpanel" id="p-ib" aria-labelledby="t-ib" tabindex="0" hidden><img src="../assets/img/levan--plan--ikiz-bodrum.webp" width="1600" height="960" loading="lazy" alt="4+1 ikiz villa bodrum kat planı"></div>
+        <dl class="m2"><div><dt>Net</dt><dd>271,02 m²</dd></div><div><dt>Brüt</dt><dd>310,12 m²</dd></div><div><dt>Bahçe</dt><dd>85,74 m²</dd></div></dl>
+      </div>
+    </section>
+
+    <!-- 05 -->
+    <section class="stop" id="durak-malikane" data-stop="malikane" aria-labelledby="durak-malikane-h">
+      <p class="stop-no"><span class="n">05</span> Malikaneler · M</p>
+      <h2 id="durak-malikane-h">Levan'ın zirvesi.</h2>
+      <p class="lead">6+1 malikane, geniş tahsisli bahçesiyle.</p>
+      <div class="plans" data-plans>
+        <p class="plans-h">6+1 Malikane · kat planı</p>
+        <div class="plan"><img src="../assets/img/levan--plan--malikane.webp" width="1600" height="1194" loading="lazy" alt="6+1 malikane kat planı ve tahsisli bahçesi"></div>
+        <dl class="m2"><div><dt>Net</dt><dd>268,35 m²</dd></div><div><dt>Brüt</dt><dd>301,80 m²</dd></div><div><dt>Bahçe</dt><dd>1.159,09 m²</dd></div></dl>
+      </div>
+      <figure class="fig"><img src="../assets/img/levan--gece-vaziyet.webp" width="1600" height="893" loading="lazy" alt="Levan Bahçeşehir gece, havadan (görselleştirme)"><figcaption>Levan, gece · görselleştirme</figcaption></figure>
+    </section>
+
+    <!-- 06 -->
+    <section class="stop" id="durak-spor" data-stop="spor" aria-labelledby="durak-spor-h">
+      <p class="stop-no"><span class="n">06</span> Havuz, spor ve oyun</p>
+      <h2 id="durak-spor-h">Spor, su ve oyun; yürüme mesafesinde.</h2>
+      <p class="lead">Tenis kortu, futbol sahası ve çocuk oyun alanı konutlara yürüme mesafesinde, peyzajın içinde. Kapalı havuz, hamam, sauna, buhar odası, jakuzi ve spor salonu da Levan'ın ayrıcalıkları arasında.</p>
+      <div class="strip" tabindex="0" role="group" aria-label="Sosyal tesis görselleri, yatay kaydırılabilir">
+        <figure><img src="../assets/img/levan--tesis--havuz.webp" width="620" height="789" loading="lazy" alt="Kapalı havuz (görselleştirme)"><figcaption>Kapalı havuz</figcaption></figure>
+        <figure><img src="../assets/img/levan--tesis--spor-salonu.webp" width="1200" height="1200" loading="lazy" alt="Spor salonu (görselleştirme)"><figcaption>Spor salonu</figcaption></figure>
+        <figure><img src="../assets/img/levan--tesis--hamam.webp" width="1200" height="800" loading="lazy" alt="Mermer hamam (görselleştirme)"><figcaption>Hamam</figcaption></figure>
+        <figure><img src="../assets/img/levan--tesis--sauna.webp" width="800" height="600" loading="lazy" alt="Ahşap sauna (görselleştirme)"><figcaption>Sauna</figcaption></figure>
+        <figure><img src="../assets/img/levan--gun--cocuklar.webp" width="1920" height="810" loading="lazy" alt="Levan yazılı yeşil duvarın önünde bisiklet süren iki çocuk (görselleştirme)"><figcaption>Oyun ve bisiklet</figcaption></figure>
+      </div>
+      <p class="chips-h">Levan'daki ayrıcalıklar</p>
+      <ul class="chips">
+        <li>Golf sahası</li><li>Tenis kortu</li><li>Spor salonu</li><li>Kapalı havuz</li><li>Hamam</li><li>Sauna</li><li>Jakuzi</li><li>Buhar odası</li><li>Futbol sahası</li><li>Çocuk oyun alanı</li><li>Müstakil yaşam</li><li>Site içi ring hattı</li><li>Kapalı otopark</li><li>Akıllı ev sistemleri</li><li>Levan App</li>
+      </ul>
+    </section>
+
+    <!-- 07 -->
+    <section class="stop" id="durak-golf" data-stop="golf" aria-labelledby="durak-golf-h">
+      <p class="stop-no"><span class="n">07</span> Golf sahası</p>
+      <h2 id="durak-golf-h">Türkiye'de bir ilk: sitenin kendi golf sahası.</h2>
+      <p class="lead">Levan, Türkiye'nin golf sahasına sahip ilk konut projesi. Yaklaşık bir dönüme yayılan saha dışarıya açık bir kulüp değil; yalnızca site sakinlerine özel olarak tasarlandı.</p>
+      <figure class="fig"><img src="../assets/img/levan--gun--golf.webp" width="1920" height="810" loading="lazy" alt="Villaların önündeki çimde golf vuruşu yapan bir adam (görselleştirme)"><figcaption>Golf · görselleştirme</figcaption></figure>
+      <dl class="facts">
+        <div><dt>Alan</dt><dd>Yaklaşık 1 dönüm</dd></div>
+        <div><dt>Kimlere açık</dt><dd>Yalnızca Levan Bahçeşehir sakinlerine</dd></div>
+      </dl>
+    </section>
+
+    <!-- 08 -->
+    <section class="stop" id="durak-park" data-stop="park" aria-labelledby="durak-park-h">
+      <p class="stop-no"><span class="n">08</span> Dere kenarı</p>
+      <h2 id="durak-park-h">Dere boyunca yeşil bir kuşak.</h2>
+      <p class="lead">Mimari modelde ve vaziyet planında, sitenin güney kenarında dere boyunca uzanan yeşil alan ve yürüyüş yolları görülüyor. Aşağıda: bir gün Levan'da, sabahtan geceye.</p>
+      <figure class="fig"><img src="../assets/img/levan--vaziyet-plani-2026.webp" width="1600" height="1120" loading="lazy" alt="Levan Bahçeşehir vaziyet planı: kuzeybatıda daire blokları, eğim boyunca villa sıraları, güneyde dere ve yeşil alan"><figcaption>Vaziyet planı, 2026</figcaption></figure>
+      <p class="chips-h">Bir gün Levan'da · görselleştirmeler</p>
+      <div class="strip" tabindex="0" role="group" aria-label="Bir gün Levan'da görselleri, yatay kaydırılabilir">
+        <figure><img src="../assets/img/levan--gun--kahvalti.webp" width="1920" height="810" loading="lazy" alt="Bahçe terasında kahvaltı eden bir aile (görselleştirme)"><figcaption>Sabah</figcaption></figure>
+        <figure><img src="../assets/img/levan--gun--havuz.webp" width="1920" height="810" loading="lazy" alt="Kapalı havuz (görselleştirme)"><figcaption>Öğle</figcaption></figure>
+        <figure><img src="../assets/img/levan--gun--gun-batimi.webp" width="1920" height="810" loading="lazy" alt="Gün batımında villa bahçesinde esneyen anne ve kızı (görselleştirme)"><figcaption>Gün batımı</figcaption></figure>
+        <figure><img src="../assets/img/levan--gun--gece.webp" width="1920" height="810" loading="lazy" alt="Gece ışıkları yanan bir villa (görselleştirme)"><figcaption>Gece</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- The rest of the story -->
+    <section class="story" id="konum" aria-labelledby="konum-h">
+      <p class="stop-no">Konum ve ulaşım</p>
+      <h2 id="konum-h">Bahçeşehir'de, şehre yakın.</h2>
+      <p class="lead">Levan Bahçeşehir, İstanbul'un Başakşehir ilçesinde. Projenin paylaştığı sürüş süreleri:</p>
+      <ul class="drives">
+        <li><span class="dn">15<small>dk</small></span> <strong>5. Levent</strong> <span>Sazlıdere Köprüsü tamamlandığında</span></li>
+        <li><span class="dn">20<small>dk</small></span> <strong>İstanbul Havalimanı</strong> <span>Kuzey Marmara bağlantısı</span></li>
+        <li><span class="dn">15<small>dk</small></span> <strong>İSTOÇ</strong> <span>Ticaret aksına yakın</span></li>
+      </ul>
+      <figure class="fig"><img src="../assets/img/basaksehir--sazlidere-koprusu.webp" width="1000" height="720" loading="lazy" alt="Su üzerinde iki ayaklı, eğik askılı Sazlıdere Köprüsü"><figcaption>Sazlıdere Köprüsü · yapımı sürüyor</figcaption></figure>
+      <p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=41.107177927509866%2C28.686204985006995" rel="noopener" target="_blank">Levan Bahçeşehir'i haritada açın<span class="sr-only"> (yeni sekmede)</span></a></p>
+    </section>
+
+    <section class="story" id="gunluk" aria-labelledby="gunluk-h">
+      <p class="stop-no">İnşaat günlüğü</p>
+      <h2 id="gunluk-h">Şantiyeden, tarih tarih.</h2>
+      <p class="lead">Fotoğraflar UZM Group'un şantiyeden paylaştıkları; tarihler paylaşım tarihleri.</p>
+      <ol class="diary">
+        <li><img src="../assets/img/saha--beton-pompasi.webp" width="720" height="1040" loading="lazy" alt="Beton pompası başında saha mühendisi ve operatör"><div><time datetime="2026-09-10">10 Eylül 2026</time><h3>Temel hazırlığı son hız</h3><p>Şantiyede temel hazırlık çalışmaları son hız devam ediyor.</p></div></li>
+        <li><img src="../assets/img/saha--ilk-beton.webp" width="720" height="1040" loading="lazy" alt="UZM Group yelekli bir çalışan beton mikserinin yanında"><div><time datetime="2026-09-02">2 Eylül 2026</time><h3>İlk beton döküldü</h3><p>Fore kazıklar için dökülen ilk beton, metrelerce derinde yükseleceğimiz zemini oluşturuyor.</p></div></li>
+        <li><img src="../assets/img/saha--usta.webp" width="720" height="1280" loading="lazy" alt="Baretli ve yelekli bir saha çalışanı"><div><time datetime="2026-08-25">25 Ağustos 2026</time><h3>Hafriyat tamamlandı</h3><p>Hafriyat bitti; sıra fore kazıklarda.</p></div></li>
+        <li><img src="../assets/img/saha--kepce.webp" width="640" height="1136" loading="lazy" alt="Hafriyatta çalışan ekskavatör"><div><time datetime="2026-07-07">7 Temmuz 2026</time><h3>Toprak kalkıyor</h3><p>Hafriyat sürüyor: toprak kalkıyor, hayaller yükseliyor.</p></div></li>
+        <li><img src="../assets/img/saha--vinc.webp" width="720" height="1280" loading="lazy" alt="Şantiyede mobil vinç"><div><time datetime="2026-06-28">28 Haziran 2026</time><h3>Hazırlık bitti, tam gaz</h3><p>Saha hazırlığı tamamlandı; makineler işbaşında.</p></div></li>
+        <li><img src="../assets/img/saha--temel-kazi.webp" width="640" height="1136" loading="lazy" alt="Bahçeşehir'de şantiye alanı, havadan"><div><time datetime="2026-06-18">18 Haziran 2026</time><h3>Kazı başladı</h3><p>Temel kazı çalışmaları planlanan takvim doğrultusunda ilerliyor.</p></div></li>
+      </ol>
+      <p><a class="link" href="https://www.instagram.com/uzm.group/" rel="noopener" target="_blank">Tüm paylaşımlar Instagram'da<span class="sr-only"> (yeni sekmede)</span></a></p>
+    </section>
+
+    <section class="story" id="projeler" aria-labelledby="projeler-h">
+      <p class="stop-no">Diğer projeler</p>
+      <h2 id="projeler-h">Teslim edilen projeler.</h2>
+      <ul class="projects">
+        <li><img src="../assets/img/viktorya--havuz.webp" width="1600" height="1067" loading="lazy" alt="Viktorya Park Villaları'nda havuz ve bahçe"><div><p class="p-meta">Büyükçekmece · Tamamlandı</p><h3>Viktorya Park Villaları</h3><p>5.200 m² proje alanı; teslim ve tapu hazır.</p></div></li>
+        <li><img src="../assets/img/agacelebi--kapak.webp" width="1600" height="900" loading="lazy" alt="Ağaçelebi Sarayları'nda kemerli pencereli bir villa ve havuzu"><div><p class="p-meta">Arnavutköy · Tamamlandı</p><h3>Ağaçelebi Sarayları</h3><p>Özel havuzlu ve bahçeli villalar; 26.346 m² proje alanı.</p></div></li>
+        <li><img src="../assets/img/altin-sarayi--havuz.webp" width="1600" height="1067" loading="lazy" alt="Altın Sarayı havuzunun havadan görünümü"><div><p class="p-meta">Büyükçekmece</p><h3>Altın Sarayı</h3><p>UZM Yapı'nın Büyükçekmece'deki ilk projelerinden.</p></div></li>
+      </ul>
+    </section>
+
+    <section class="story" id="uzm" aria-labelledby="uzm-h">
+      <p class="stop-no">UZM Group</p>
+      <h2 id="uzm-h">Sağlam yapı. Tutulan söz.</h2>
+      <p class="lead">UZM Group, İstanbul merkezli bir inşaat ve proje geliştirme grubudur. İnşaat şirketi UZM Yapı ile 2020'den bu yana Büyükçekmece ve Arnavutköy'de villa projeleri tamamladı; bugün Başakşehir Belediyesi iş birliğiyle, Türkiye'nin golf sahasına sahip ilk konut projesi Levan Bahçeşehir'i inşa ediyor.</p>
+      <dl class="facts">
+        <div><dt>Merkez</dt><dd>Kayabaşı Mah. 15 Temmuz Sk. No: 2, Başakşehir / İstanbul</dd></div>
+        <div><dt>Kuruluş</dt><dd>2016</dd></div>
+      </dl>
+    </section>
+
+    <section class="story" id="sss" aria-labelledby="sss-h">
+      <p class="stop-no">Sık sorulanlar</p>
+      <h2 id="sss-h">Merak edilenler.</h2>
+      <div class="faq">
+        <details><summary>Levan Bahçeşehir'i kim geliştiriyor?</summary><p>Levan Bahçeşehir'i UZM Group'un inşaat şirketi UZM Yapı, Başakşehir Belediyesi iş birliğiyle geliştiriyor. Yatay mimarili proje, daireden malikaneye uzanan konutlarıyla Türkiye'nin golf sahasına sahip ilk konut projesidir.</p></details>
+        <details><summary>Levan Bahçeşehir nerede, ulaşım nasıl?</summary><p>Proje, İstanbul'un Başakşehir ilçesinde, Bahçeşehir'de yer alıyor. Yapımı süren Sazlıdere Köprüsü ile 5. Levent'e ve İSTOÇ'a yaklaşık 15, İstanbul Havalimanı'na yaklaşık 20 dakikalık sürüş mesafesinde.</p></details>
+        <details><summary>Hangi konut tipleri var?</summary><p>2+1, 3+1 ve 4+1 daireler, 4+1 ikiz villalar, 5+1 müstakil villalar ve 6+1 malikaneler. Net alanlar 2+1 A için 64,83 m²'den başlıyor; malikanenin bahçe tahsisi 1.159,09 m². Tüm planlar duraklarda.</p></details>
+        <details><summary>Golf sahası kimlere açık?</summary><p>Golf sahası yalnızca Levan Bahçeşehir sakinlerine özel. Dışarıdan üye alan bir kulüp değil, doğrudan sitenin parçası olarak tasarlandı.</p></details>
+        <details><summary>UZM Group hangi projeleri tamamladı?</summary><p>UZM Yapı; Büyükçekmece'de Viktorya Park Villaları'nı ve Arnavutköy'de özel havuzlu Ağaçelebi Sarayları'nı tamamladı. Büyükçekmece'deki Altın Sarayı da şirketin ilk projelerindendir. Levan Bahçeşehir'in inşaatı sürüyor.</p></details>
+        <details><summary>Satış ofisini ziyaret edebilir miyim?</summary><p>Evet. Satış ofisi Bahçeşehir 1. Kısım, 2801. Sk., 34488 Başakşehir / İstanbul adresinde. Randevu ve bilgi için 444 70 39 numarasını arayabilirsiniz.</p></details>
+      </div>
+    </section>
+
+    <section class="story" id="iletisim" aria-labelledby="iletisim-h">
+      <p class="stop-no">İletişim</p>
+      <h2 id="iletisim-h">Gerçeğini birlikte gezelim.</h2>
+      <p class="lead">Modelde gezdiğiniz yerleri satış ofisinde danışmanlarımızla konuşalım.</p>
+      <dl class="facts">
+        <div><dt>Telefon</dt><dd><a href="tel:+904447039">444 70 39</a></dd></div>
+        <div><dt>E-posta</dt><dd><a href="mailto:info@uzmgroup.com.tr">info@uzmgroup.com.tr</a></dd></div>
+        <div><dt>Levan satış ofisi</dt><dd>Bahçeşehir 1. Kısım, 2801. Sk., 34488 Başakşehir / İstanbul</dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/levanbahcesehir/" rel="noopener" target="_blank">@levanbahcesehir<span class="sr-only"> (yeni sekmede)</span></a> · <a href="https://www.instagram.com/uzm.group/" rel="noopener" target="_blank">@uzm.group<span class="sr-only"> (yeni sekmede)</span></a></dd></div>
+      </dl>
+      <p class="stop-cta"><button class="btn btn-solid" type="button" data-randevu>Randevu alın</button></p>
+    </section>
+  </article>
+</main>
+
+<footer class="ftr">
+  <span class="logo logo-ftr" aria-hidden="true"></span>
+  <p>© 2026 UZM Group · Sağlam yapı. Tutulan söz.</p>
+  <p class="ftr-note">Vizyon 14 · Anahtar, bir tasarım önizlemesidir. Görseller görselleştirmedir; mimari model ölçeksiz bir sunum aracıdır.</p>
+  <p><a href="../">Tüm vizyonlar</a></p>
+</footer>
+
+<!-- Stops and the rest of the story, for the keyboard and for anyone who'd rather not drive -->
+<dialog class="sheet" id="duraklar" aria-labelledby="duraklar-h">
+  <div class="sheet-top">
+    <h2 id="duraklar-h">Duraklar</h2>
+    <button class="sheet-x" type="button" data-close><span aria-hidden="true">×</span><span class="sr-only">Kapat</span></button>
+  </div>
+  <p class="sheet-lead">Bir durağın bilgisini sürmeden açın ya da otopilotun sizi oraya götürmesine izin verin.</p>
+  <ol class="sheet-stops" id="sheet-stops"></ol>
+  <h3 class="sheet-h">Hikâyenin devamı</h3>
+  <ul class="sheet-more">
+    <li><button type="button" data-open="konum">Konum ve ulaşım</button></li>
+    <li><button type="button" data-open="gunluk">İnşaat günlüğü</button></li>
+    <li><button type="button" data-open="projeler">Diğer projeler</button></li>
+    <li><button type="button" data-open="uzm">UZM Group</button></li>
+    <li><button type="button" data-open="sss">Sık sorulanlar</button></li>
+    <li><button type="button" data-open="iletisim">İletişim</button></li>
+  </ul>
+  <h3 class="sheet-h">Tuşlar</h3>
+  <dl class="keymap">
+    <div><dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / oklar</dt><dd>Sür</dd></div>
+    <div><dt><kbd>Boşluk</kbd></dt><dd>El freni, kaydırma</dd></div>
+    <div><dt><kbd>H</kbd></dt><dd>Korna</dd></div>
+    <div><dt><kbd>R</kbd></dt><dd>Yola geri dön</dd></div>
+    <div><dt><kbd>O</kbd></dt><dd>Otopilot</dd></div>
+    <div><dt><kbd>N</kbd></dt><dd>Gece / gündüz</dd></div>
+    <div><dt><kbd>Esc</kbd></dt><dd>Paneli kapat</dd></div>
+  </dl>
+  <p class="sheet-foot"><button class="btn btn-ghost btn-sm" type="button" data-go="klasik">Klasik görünüme geç</button></p>
+</dialog>
+
+<dialog class="dlg" id="randevu" aria-labelledby="randevu-h">
+  <form class="dlg-form" id="randevu-form" novalidate>
+    <div class="sheet-top">
+      <h2 id="randevu-h">Satış ofisinde randevu</h2>
+      <button class="sheet-x" type="button" data-close><span aria-hidden="true">×</span><span class="sr-only">Kapat</span></button>
+    </div>
+    <p class="sheet-lead">Bahçeşehir 1. Kısım, 2801. Sk. · ya da hemen arayın: <a href="tel:+904447039">444 70 39</a></p>
+    <div class="fields">
+      <p class="field"><label for="f-ad">Ad soyad</label><input id="f-ad" name="ad" autocomplete="name" required></p>
+      <p class="field"><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required></p>
+      <p class="field"><label for="f-tip">İlgilendiğiniz konut</label>
+        <select id="f-tip" name="tip"><option>Henüz karar vermedim</option><option>2+1 daire</option><option>3+1 daire</option><option>4+1 daire</option><option>4+1 ikiz villa</option><option>5+1 müstakil villa</option><option>6+1 malikane</option></select></p>
+      <p class="field"><label for="f-gun">Tercih ettiğiniz gün</label><input id="f-gun" name="gun" type="date"></p>
+      <p class="field field-check"><input id="f-kvkk" name="kvkk" type="checkbox" required><label for="f-kvkk">Bilgilerimin randevu için kullanılmasını kabul ediyorum.</label></p>
+    </div>
+    <p class="form-err" id="form-err" role="alert"></p>
+    <p class="dlg-actions"><button class="btn btn-solid" type="submit">Randevu iste</button></p>
+    <p class="form-note">Bu bir tasarım önizlemesidir; form hiçbir yere gönderilmez.</p>
+  </form>
+  <div class="dlg-done" id="randevu-done" hidden tabindex="-1">
+    <h2>Teşekkürler.</h2>
+    <p>Bu sayfa bir tasarım önizlemesi olduğu için bilgileriniz <strong>hiçbir yere gönderilmedi</strong>. Gerçek bir randevu için <a href="tel:+904447039">444 70 39</a> numarasını arayabilirsiniz.</p>
+    <p class="dlg-actions"><button class="btn btn-solid" type="button" data-close>Kapat</button></p>
+  </div>
+</dialog>
+
+<div class="sr-only" aria-live="polite" id="live"></div>
+<noscript><style>.drive{display:none!important}</style></noscript>
+</body>
+</html>

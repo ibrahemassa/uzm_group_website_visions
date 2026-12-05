@@ -1,0 +1,101 @@
+{
+ "villa": {
+  "src": "levan--ikiz-villa",
+  "w": 640,
+  "h": 492,
+  "img": [
+   1600,
+   1231
+  ]
+ },
+ "aksam": {
+  "src": "levan--villa-aksam",
+  "w": 768,
+  "h": 324,
+  "img": [
+   1920,
+   810
+  ]
+ },
+ "avlu-aksam": {
+  "src": "levan--avlu-aksam",
+  "w": 640,
+  "h": 360,
+  "img": [
+   1200,
+   675
+  ]
+ },
+ "salon": {
+  "src": "levan--ic--2-1-salon",
+  "w": 640,
+  "h": 360,
+  "img": [
+   1600,
+   900
+  ]
+ },
+ "avlu": {
+  "src": "levan--avlu",
+  "w": 640,
+  "h": 360,
+  "img": [
+   1800,
+   1013
+  ]
+ },
+ "gece": {
+  "src": "levan--gece-vaziyet",
+  "w": 640,
+  "h": 357,
+  "img": [
+   1600,
+   893
+  ]
+ },
+ "havuz": {
+  "src": "levan--tesis--havuz",
+  "w": 402,
+  "h": 512,
+  "img": [
+   620,
+   789
+  ]
+ },
+ "hamam": {
+  "src": "levan--tesis--hamam",
+  "w": 600,
+  "h": 400,
+  "img": [
+   1200,
+   800
+  ]
+ },
+ "golf": {
+  "src": "levan--gun--golf",
+  "w": 768,
+  "h": 324,
+  "img": [
+   1920,
+   810
+  ]
+ },
+ "spor": {
+  "src": "levan--tesis--spor-salonu",
+  "w": 512,
+  "h": 512,
+  "img": [
+   1200,
+   1200
+  ]
+ },
+ "saha": {
+  "src": "saha--kazi-havadan",
+  "w": 768,
+  "h": 346,
+  "img": [
+   1776,
+   801
+  ]
+ }
+}

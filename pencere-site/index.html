@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Levan Bahçeşehir · Ekranınız artık bir pencere — UZM Group</title>
+<meta name="description" content="Levan Bahçeşehir, ekranınızın ardında gerçek derinliğiyle: başınızı oynatın, perspektif bir pencereden bakar gibi değişsin. UZM Group, Başakşehir Belediyesi iş birliğiyle Türkiye'nin golf sahasına sahip ilk konut projesini inşa ediyor.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#100f0d">
+<link rel="icon" href="../favicon.ico">
+<script>(function(d){d.classList.add("js");try{if(matchMedia("(pointer: coarse)").matches)d.classList.add("touch")}catch(e){}try{if(matchMedia("(prefers-reduced-motion: reduce)").matches&&!sessionStorage.getItem("pencere-3d"))d.classList.add("rm")}catch(e){}})(document.documentElement)</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="modulepreload" href="assets/js/pencere.mjs">
+<script type="importmap">{"imports":{"three":"../assets/vendor/three/build/three.module.js","three/addons/":"../assets/vendor/three/examples/jsm/"}}</script>
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+
+<header class="hd" id="hd">
+  <a class="hd-logo" href="#top" aria-label="UZM Group, sayfanın başına"><span class="logo" aria-hidden="true"></span></a>
+  <nav class="pres" aria-label="Vizyonlar arasında gezinme">
+    <a href="../" aria-label="Tüm vizyonlar"><span aria-hidden="true">←</span><span class="pres-all" aria-hidden="true">Tüm vizyonlar</span></a>
+    <span class="pres-now">Vizyon 13 · <b>PENCERE</b></span>
+  </nav>
+  <nav class="hd-nav" aria-label="Bölümler">
+    <ul>
+      <li><a href="#levan">Levan</a></li>
+      <li><a href="#iceriden">İçeriden</a></li>
+      <li><a href="#evler">Evler</a></li>
+      <li><a href="#olanaklar">Olanaklar</a></li>
+      <li><a href="#konum">Konum</a></li>
+      <li><a href="#santiye">Şantiye</a></li>
+      <li><a href="#sss">SSS</a></li>
+    </ul>
+  </nav>
+  <div class="hd-act">
+    <a class="hd-tel mono" href="tel:+904447039"><span class="sr">Telefon: </span>444 70 39</a>
+    <button class="btn btn-sm btn-solid" type="button" data-open="visit">Randevu alın</button>
+  </div>
+</header>
+
+<main id="icerik">
+
+<!-- 0 · The window: the screen itself, with the Levan model in a deep vitrine behind the glass -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="win win-hero" data-win="vitrine" data-poster>
+    <picture><source media="(max-aspect-ratio: 4/5)" srcset="assets/img/vitrin-dikey.webp" width="780" height="1688"><img class="win-poster" src="assets/img/vitrin.webp" alt="Levan Bahçeşehir'in mimari maketi, karanlık bir vitrinin içinde: apartman blokları, villalar ve malikaneler" width="1600" height="1000" fetchpriority="high"></picture>
+  </div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-in">
+    <p class="label">Levan Bahçeşehir · UZM Group</p>
+    <h1 id="hero-title" class="display">Ekranınız artık <em>bir pencere.</em></h1>
+    <p class="lede">Camın ardında Levan Bahçeşehir'in mimari maketi, gerçek derinliğiyle duruyor. Başınızı oynatın: bakış noktanız değiştikçe perspektif de değişir, tıpkı bir pencereden bakar gibi.</p>
+    <div class="hero-act">
+      <button class="btn btn-light" type="button" data-cam>Kamerayla bakın</button>
+      <button class="btn btn-ghost-light only-touch" type="button" data-tilt>Telefonu eğin</button>
+      <p class="hero-hint mono only-fine">ya da fareyi gezdirin</p>
+    </div>
+    <p class="hero-trust"><span class="belediye" aria-hidden="true"></span><span>Başakşehir Belediyesi iş birliğiyle · Türkiye'nin golf sahasına sahip ilk konut projesi</span></p>
+  </div>
+  <div class="hero-load mono" data-load aria-live="polite"><span data-load-t>Maket yükleniyor</span> <b data-load-n>0</b>%<i><b data-load-bar></b></i></div>
+  <figure class="eyemap" aria-hidden="true">
+    <svg viewBox="0 0 160 150" data-eyemap>
+      <path class="em-box" d="M50 40 L50 4 L110 4 L110 40"/>
+      <line class="em-screen" x1="50" y1="40" x2="110" y2="40"/>
+      <path class="em-ray" data-em-ray d=""/>
+      <circle class="em-eye" data-em-eye cx="80" cy="96" r="3.2"/>
+    </svg>
+    <figcaption class="mono"><span>GÖZÜNÜZ</span> <b data-em-x>x 0</b> <b data-em-z>z 60 cm</b></figcaption>
+  </figure>
+  <a class="hero-next mono" href="#levan">Aşağı kaydırın · her bölüm başka bir pencere</a>
+</section>
+
+<!-- 1 · Levan, and a wall of windows -->
+<section class="sec sec-levan" id="levan" aria-labelledby="levan-title">
+  <div class="wrap grid-intro">
+    <div class="intro-h">
+      <p class="label">01 · Proje</p>
+      <h2 id="levan-title" class="h2">Standart değil. <em>Levan.</em></h2>
+    </div>
+    <div class="intro-t">
+      <p class="big">Levan Bahçeşehir'i UZM Group'un inşaat şirketi UZM Yapı, Başakşehir Belediyesi iş birliğiyle geliştiriyor. Yatay mimarili proje, daireden malikaneye uzanan konutlarıyla Türkiye'nin golf sahasına sahip ilk konut projesi.</p>
+      <dl class="facts">
+        <div><dt>Konum</dt><dd>Bahçeşehir, Başakşehir · İstanbul</dd></div>
+        <div><dt>Konutlar</dt><dd>Daire, villa ve malikane</dd></div>
+        <div><dt>İş birliği</dt><dd>Başakşehir Belediyesi</dd></div>
+        <div><dt>Golf</dt><dd>Yaklaşık 1 dönümlük golf sahası</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="facade wrap">
+    <figure class="pane pane-a">
+      <div class="win" data-win="villa">
+        <img class="win-poster" src="../assets/img/levan--ikiz-villa.webp" alt="Bahçesinde çocukların oynadığı iki katlı ikiz villa, gündüz" width="1600" height="1231" loading="lazy">
+      </div>
+      <figcaption><b>4+1 İkiz Villa</b> <span class="mono">Görselleştirme</span></figcaption>
+    </figure>
+    <div class="pane-note pane-note-a">
+      <p class="label">Pencere 02</p>
+      <p class="quote">Bahçeye açılan bir ev. Başınızı yana eğin: çimen öne, villa geriye, gökyüzü en arkaya çekilir.</p>
+    </div>
+    <figure class="pane pane-b">
+      <div class="win" data-win="aksam">
+        <img class="win-poster" src="../assets/img/levan--villa-aksam.webp" alt="Akşamüstü ışıkları yanan iki katlı villa ve önündeki bahçe" width="1920" height="810" loading="lazy">
+      </div>
+      <figcaption><b>5+1 Müstakil Villa, akşam</b> <span class="mono">Görselleştirme</span></figcaption>
+    </figure>
+    <figure class="pane pane-c">
+      <div class="win" data-win="avluaksam">
+        <img class="win-poster" src="../assets/img/levan--avlu-aksam.webp" alt="Gün batımında apartman blokları arasındaki avlu ve yürüyüş yolu" width="1200" height="675" loading="lazy">
+      </div>
+      <figcaption><b>Bloklar arası avlu</b> <span class="mono">Görselleştirme</span></figcaption>
+    </figure>
+    <div class="pane-note pane-note-c">
+      <p class="label">Pencere 04</p>
+      <p class="quote">Pencereler sayfayla birlikte kayar; gözünüz yerinde kalır. Bu yüzden her biri, önünden yürüyüp geçtiğiniz gerçek bir pencere gibi davranır.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · The interior: a room whose own windows look out onto Levan -->
+<section class="sec sec-in" id="iceriden" aria-labelledby="in-title">
+  <div class="wrap in-head">
+    <p class="label">02 · İçeriden</p>
+    <h2 id="in-title" class="h2">Pencerenizden <em>Levan.</em></h2>
+    <p class="in-lede">Bir 2+1 dairenin salonundasınız. Odanın kendi pencereleri avluya bakıyor ve avlu odadan çok daha uzakta: başınızı oynattıkça oda ile manzara ayrı ayrı kayar.</p>
+  </div>
+  <figure class="pane pane-in">
+    <div class="win win-in" data-win="salon">
+      <img class="win-poster" src="../assets/img/levan--ic--2-1-salon.webp" alt="2+1 dairede açık renkli salon: modüler koltuk, ahşap çıtalı duvar, iki boy pencere" width="1600" height="900" loading="lazy">
+    </div>
+    <figcaption><b>2+1 Daire, salon</b> <span class="mono">Görselleştirme · Pencereden görünen avlu ayrı bir görselleştirmedir ve burada odanın ardına yerleştirildi.</span></figcaption>
+  </figure>
+</section>
+
+<!-- 3 · Homes and their floor plans, as sheets hanging behind the glass -->
+<section class="sec sec-homes" id="evler" aria-labelledby="homes-title">
+  <div class="wrap homes-head">
+    <p class="label">03 · Evler ve planlar</p>
+    <h2 id="homes-title" class="h2">Altı ev tipi, <em>pafta pafta.</em></h2>
+    <p class="homes-lede">Planlar camın ardında asılı duruyor: seçtiğiniz pafta camdan öne çıkar, diğerleri derine çekilir. Ölçüler levan.com.tr'de yayımlanan net ve brüt alanlardır.</p>
+  </div>
+  <div class="wrap homes">
+    <div class="homes-side">
+      <div class="tabs" role="tablist" aria-label="Ev tipleri" data-tabs>
+        <button role="tab" id="t-2-1" aria-controls="p-units" aria-selected="true" data-unit="2-1"><span>2+1</span> Daire</button>
+        <button role="tab" id="t-3-1" aria-controls="p-units" aria-selected="false" tabindex="-1" data-unit="3-1"><span>3+1</span> Daire</button>
+        <button role="tab" id="t-4-1" aria-controls="p-units" aria-selected="false" tabindex="-1" data-unit="4-1"><span>4+1</span> Daire</button>
+        <button role="tab" id="t-ikiz-villa" aria-controls="p-units" aria-selected="false" tabindex="-1" data-unit="ikiz-villa"><span>4+1</span> İkiz Villa</button>
+        <button role="tab" id="t-mustakil-villa" aria-controls="p-units" aria-selected="false" tabindex="-1" data-unit="mustakil-villa"><span>5+1</span> Müstakil Villa</button>
+        <button role="tab" id="t-malikane" aria-controls="p-units" aria-selected="false" tabindex="-1" data-unit="malikane"><span>6+1</span> Malikane</button>
+      </div>
+      <div class="unit" id="p-units" role="tabpanel" aria-labelledby="t-2-1" tabindex="0" data-unit-panel>
+        <p class="unit-kind label" data-u-kind>Daire</p>
+        <h3 class="unit-title" data-u-title>2+1 Daire</h3>
+        <p class="unit-blurb" data-u-blurb>Yeni başlangıçlar için: ferah, kullanışlı ve bahçe yaşamına açık.</p>
+        <div class="sheets" data-u-sheets role="group" aria-label="Paftalar"></div>
+        <dl class="unit-m" data-u-m></dl>
+        <p class="unit-open"><a data-u-open href="../assets/img/levan--plan--2-1-a.webp" target="_blank" rel="noopener">Paftayı tam boyutta açın<span class="sr"> (yeni sekmede)</span></a></p>
+      </div>
+    </div>
+    <figure class="pane pane-plans">
+      <div class="win win-plans" data-win="plans">
+        <img class="win-poster" data-plan-poster src="../assets/img/levan--plan--2-1-a.webp" alt="2+1 A daire planı" width="1600" height="918" loading="lazy">
+      </div>
+      <figcaption><b data-plan-cap>2+1 A</b> <span class="mono">Satış paftası · levan.com.tr</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 4 · Amenities -->
+<section class="sec sec-am" id="olanaklar" aria-labelledby="am-title">
+  <div class="wrap am">
+    <div class="am-text">
+      <p class="label">04 · Olanaklar</p>
+      <h2 id="am-title" class="h2">Sitenin içinde <em>bir gün.</em></h2>
+      <p>Golf sahasından hamama, kapalı havuzdan spor salonuna: Levan'ın olanakları yürüme mesafesinde, sitenin içinde.</p>
+      <div class="seg" role="group" aria-label="Pencerede gösterilen olanak" data-am>
+        <button type="button" aria-pressed="true" data-slide="0">Kapalı havuz</button>
+        <button type="button" aria-pressed="false" data-slide="1">Hamam</button>
+        <button type="button" aria-pressed="false" data-slide="2">Golf sahası</button>
+        <button type="button" aria-pressed="false" data-slide="3">Spor salonu</button>
+      </div>
+      <ul class="am-list">
+        <li>Golf sahası</li><li>Tenis kortu</li><li>Spor salonu</li><li>Kapalı havuz</li><li>Hamam</li><li>Sauna</li><li>Jakuzi</li><li>Buhar odası</li><li>Futbol sahası</li><li>Çocuk oyun alanı</li><li>Müstakil yaşam</li><li>Site içi ring hattı</li><li>Kapalı otopark</li><li>Akıllı ev sistemleri</li><li>Levan App</li>
+      </ul>
+    </div>
+    <figure class="pane pane-am">
+      <div class="win win-am" data-win="amenities">
+        <img class="win-poster" data-am-poster src="../assets/img/levan--tesis--havuz.webp" alt="Ahşap çıtalı tavanın altında kapalı havuz" width="620" height="789" loading="lazy">
+      </div>
+      <figcaption><b data-am-cap>Kapalı havuz</b> <span class="mono">Görselleştirme</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 5 · Location -->
+<section class="sec sec-loc" id="konum" aria-labelledby="loc-title">
+  <figure class="pane pane-loc">
+    <div class="win win-loc" data-win="gece">
+      <img class="win-poster" src="../assets/img/levan--gece-vaziyet.webp" alt="Levan Bahçeşehir geceleyin, havadan: arkada Nakkaş–Başakşehir Otoyolu ve Sazlıdere Köprüsü" width="1600" height="893" loading="lazy">
+    </div>
+    <figcaption><b>Levan Bahçeşehir, gece, havadan</b> <span class="mono">Görselleştirme</span></figcaption>
+  </figure>
+  <div class="wrap loc">
+    <div>
+      <p class="label">05 · Konum</p>
+      <h2 id="loc-title" class="h2">Şehre yakın, <em>sesine uzak.</em></h2>
+      <p>Bahçeşehir'in yeşil sırtlarında, Nakkaş–Başakşehir Otoyolu'na komşu. Yapımı süren Sazlıdere Köprüsü tamamlandığında şehrin iş merkezleri dakikalar uzaklıkta.</p>
+    </div>
+    <dl class="drives">
+      <div><dt>5. Levent</dt><dd><b>15</b> dk<span>Sazlıdere Köprüsü tamamlandığında</span></dd></div>
+      <div><dt>İstanbul Havalimanı</dt><dd><b>20</b> dk<span>Kuzey Marmara bağlantısı</span></dd></div>
+      <div><dt>İSTOÇ</dt><dd><b>15</b> dk<span>Ticaret aksına yakın</span></dd></div>
+    </dl>
+    <p class="loc-note mono">Süreler projenin yayımladığı yaklaşık sürüş süreleridir.</p>
+    <div class="loc-office">
+      <p class="label">Satış ofisi</p>
+      <address>Bahçeşehir 1. Kısım, 2801. Sk.<br>34488 Başakşehir / İstanbul</address>
+      <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=41.0837055%2C28.6808779" target="_blank" rel="noopener">Haritada açın<span class="sr"> (yeni sekmede)</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · Construction: real photographs from the site -->
+<section class="sec sec-site" id="santiye" aria-labelledby="site-title">
+  <div class="wrap site-head">
+    <div>
+      <p class="label">06 · Şantiye</p>
+      <h2 id="site-title" class="h2">Temelden <em>yukarı.</em></h2>
+    </div>
+    <p>Bunlar görselleştirme değil, Bahçeşehir'deki şantiyeden fotoğraflar. Her kayıt, UZM Group'un paylaştığı tarihiyle.</p>
+  </div>
+  <figure class="pane pane-site wrap">
+    <div class="win win-site" data-win="saha">
+      <img class="win-poster" src="../assets/img/saha--kazi-havadan.webp" alt="Bahçeşehir'deki şantiye alanı havadan: kademeli kazı, yol ve çevredeki bloklar" width="1776" height="801" loading="lazy">
+    </div>
+    <figcaption><b>Şantiye alanı, havadan</b> <span class="mono">Fotoğraf · UZM Group</span></figcaption>
+  </figure>
+  <ol class="wrap diary">
+    <li><img src="../assets/img/saha--temel-kazi.webp" alt="Bahçeşehir'de şantiye alanı, havadan" width="640" height="1136" loading="lazy"><time datetime="2026-06-18" class="mono">18 Haziran 2026</time><h3>Kazı başladı</h3><p>Temel kazı çalışmaları planlanan takvim doğrultusunda ilerliyor.</p><a class="link" href="https://www.instagram.com/uzm.group/p/DZuEpI_MNmW/" target="_blank" rel="noopener">Gönderi<span class="sr">: Kazı başladı (Instagram, yeni sekmede)</span></a></li>
+    <li><img src="../assets/img/saha--vinc.webp" alt="Şantiyede mobil vinç" width="720" height="1280" loading="lazy"><time datetime="2026-06-28" class="mono">28 Haziran 2026</time><h3>Hazırlık bitti, tam gaz</h3><p>Saha hazırlığı tamamlandı; makineler işbaşında.</p><a class="link" href="https://www.instagram.com/uzm.group/p/DaIqLwGMv1t/" target="_blank" rel="noopener">Gönderi<span class="sr">: Hazırlık bitti (Instagram, yeni sekmede)</span></a></li>
+    <li><img src="../assets/img/saha--kepce.webp" alt="Hafriyatta çalışan ekskavatör" width="640" height="1136" loading="lazy"><time datetime="2026-07-07" class="mono">7 Temmuz 2026</time><h3>Toprak kalkıyor</h3><p>Hafriyat sürüyor: toprak kalkıyor, hayaller yükseliyor.</p><a class="link" href="https://www.instagram.com/uzm.group/p/DafvQc0G_Ts/" target="_blank" rel="noopener">Gönderi<span class="sr">: Toprak kalkıyor (Instagram, yeni sekmede)</span></a></li>
+    <li><img src="../assets/img/saha--usta.webp" alt="Baretli ve yelekli bir saha çalışanı" width="720" height="1280" loading="lazy"><time datetime="2026-08-25" class="mono">25 Ağustos 2026</time><h3>Hafriyat tamamlandı</h3><p>Hafriyat bitti; sıra fore kazıklarda.</p><a class="link" href="https://www.instagram.com/uzm.group/p/DcdfPlWsDOx/" target="_blank" rel="noopener">Gönderi<span class="sr">: Hafriyat tamamlandı (Instagram, yeni sekmede)</span></a></li>
+    <li><img src="../assets/img/saha--ilk-beton.webp" alt="UZM Group yelekli bir çalışan beton mikserinin yanında" width="720" height="1040" loading="lazy"><time datetime="2026-09-02" class="mono">2 Eylül 2026</time><h3>İlk beton döküldü</h3><p>Fore kazıklar için dökülen ilk beton, metrelerce derinde yükseleceğimiz zemini oluşturuyor.</p><a class="link" href="https://www.instagram.com/uzm.group/p/Dc0NAnpM5mN/" target="_blank" rel="noopener">Gönderi<span class="sr">: İlk beton döküldü (Instagram, yeni sekmede)</span></a></li>
+    <li><img src="../assets/img/saha--beton-pompasi.webp" alt="Beton pompası başında saha mühendisi ve operatör" width="720" height="1040" loading="lazy"><time datetime="2026-09-10" class="mono">10 Eylül 2026</time><h3>Temel hazırlığı son hız</h3><p>Şantiyede temel hazırlık çalışmaları son hız devam ediyor.</p><a class="link" href="https://www.instagram.com/uzm.group/p/DdHPIEEMlBB/" target="_blank" rel="noopener">Gönderi<span class="sr">: Temel hazırlığı son hız (Instagram, yeni sekmede)</span></a></li>
+  </ol>
+</section>
+
+<!-- 7 · Other projects -->
+<section class="sec sec-proj" id="projeler" aria-labelledby="proj-title">
+  <div class="wrap proj-head">
+    <p class="label">07 · Projeler</p>
+    <h2 id="proj-title" class="h2">Teslim ettiklerimiz.</h2>
+  </div>
+  <ul class="wrap proj">
+    <li>
+      <div class="frame"><img src="../assets/img/agacelebi--kapak.webp" alt="Ağaçelebi Sarayları'nda kemerli pencereli bir villa ve havuzu" width="1600" height="900" loading="lazy"></div>
+      <p class="mono">Arnavutköy, İstanbul · Tamamlandı</p>
+      <h3>Ağaçelebi Sarayları</h3>
+      <p>Özel havuzlu ve bahçeli 13 villa, 26.346 m² proje alanı.</p>
+    </li>
+    <li>
+      <div class="frame"><img src="../assets/img/viktorya--havuz.webp" alt="Viktorya Park Villaları'nda havuz ve bahçe" width="1600" height="1067" loading="lazy"></div>
+      <p class="mono">Büyükçekmece, İstanbul · Tamamlandı</p>
+      <h3>Viktorya Park Villaları</h3>
+      <p>10 villa, 5.200 m² proje alanı; teslim ve tapu hazır.</p>
+    </li>
+    <li>
+      <div class="frame"><img src="../assets/img/altin-sarayi--havuz.webp" alt="Altın Sarayı havuzunun havadan görünümü" width="1600" height="442" loading="lazy"></div>
+      <p class="mono">Büyükçekmece, İstanbul</p>
+      <h3>Altın Sarayı</h3>
+      <p>UZM Yapı'nın Büyükçekmece'deki ilk projelerinden.</p>
+    </li>
+  </ul>
+</section>
+
+<!-- 8 · UZM -->
+<section class="sec sec-uzm" id="uzm" aria-labelledby="uzm-title">
+  <div class="wrap uzm">
+    <p class="label">08 · UZM Group</p>
+    <h2 id="uzm-title" class="h2">Sağlam yapı. <em>Tutulan söz.</em></h2>
+    <p class="big">UZM Group, İstanbul merkezli bir inşaat ve proje geliştirme grubudur. İnşaat şirketi UZM Yapı ile 2020'den bu yana Büyükçekmece ve Arnavutköy'de villa projeleri tamamladı; bugün Başakşehir Belediyesi iş birliğiyle, Türkiye'nin golf sahasına sahip ilk konut projesi Levan Bahçeşehir'i inşa ediyor.</p>
+    <dl class="people">
+      <div><dt>Vail Elhoş</dt><dd>İcra Kurulu Başkanı (CEO)</dd></div>
+      <div><dt>Abdulrahman Elhoş</dt><dd>Genel Müdür</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- 9 · FAQ -->
+<section class="sec sec-faq" id="sss" aria-labelledby="faq-title">
+  <div class="wrap faq">
+    <div>
+      <p class="label">09 · Sıkça sorulanlar</p>
+      <h2 id="faq-title" class="h2">Sorular.</h2>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>Levan Bahçeşehir'i kim geliştiriyor?</summary>
+        <p>Levan Bahçeşehir'i UZM Group'un inşaat şirketi UZM Yapı, Başakşehir Belediyesi iş birliğiyle geliştiriyor. Yatay mimarili proje, daireden malikaneye uzanan konutlarıyla Türkiye'nin golf sahasına sahip ilk konut projesidir.</p>
+      </details>
+      <details>
+        <summary>Levan Bahçeşehir satış ofisi nerede?</summary>
+        <p>Satış ofisi Bahçeşehir 1. Kısım, 2801. Sk., 34488 Başakşehir / İstanbul adresinde. Randevu ve bilgi için 444 70 39 numarasını arayabilir ya da levan.com.tr üzerinden yazabilirsiniz.</p>
+      </details>
+      <details>
+        <summary>UZM Group hangi projeleri tamamladı?</summary>
+        <p>UZM Yapı; Büyükçekmece'de 10 villadan oluşan Viktorya Park Villaları'nı ve Arnavutköy'de özel havuzlu 13 villadan oluşan Ağaçelebi Sarayları'nı tamamladı. Büyükçekmece'deki Altın Sarayı da şirketin ilk projelerindendir. Levan Bahçeşehir'in inşaatı sürüyor.</p>
+      </details>
+      <details>
+        <summary>UZM Group nedir?</summary>
+        <p>UZM Group, İstanbul merkezli bir inşaat ve proje geliştirme grubudur. İnşaat şirketi UZM Yapı ile 2020'den bu yana Büyükçekmece ve Arnavutköy'de villa projeleri tamamladı; bugün Başakşehir Belediyesi iş birliğiyle, Türkiye'nin golf sahasına sahip ilk konut projesi Levan Bahçeşehir'i inşa ediyor.</p>
+      </details>
+      <details>
+        <summary>Kamerayı açınca görüntüm bir yere gönderiliyor mu?</summary>
+        <p>Hayır. Yüzünüzün yeri, bu sekmede çalışan bir yüz bulma modeliyle bulunur; görüntü kaydedilmez ve hiçbir sunucuya gönderilmez. Model ve yazılım bu sitenin kendi dosyalarından yüklenir. "Durdur"a bastığınız anda kamera kapanır.</p>
+      </details>
+      <details>
+        <summary>Kamera olmadan da çalışır mı?</summary>
+        <p>Evet. Bilgisayarda fareyi gezdirdiğinizde, telefonda cihazı eğdiğinizde bakış noktanız değişir. Cihazınızda hareket azaltma tercihi açıksa pencereler durağan görüntüler olarak gösterilir.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · Contact -->
+<section class="sec sec-contact" id="iletisim" aria-labelledby="contact-title">
+  <div class="wrap contact">
+    <div>
+      <p class="label">10 · Ziyaret</p>
+      <h2 id="contact-title" class="h2">Pencereden <em>kapıya.</em></h2>
+      <p class="big">Levan'ı camın ardından değil, yerinde görün. Satış ofisine randevulu ziyaret için yazın ya da arayın.</p>
+      <div class="contact-act">
+        <button class="btn btn-solid" type="button" data-open="visit">Randevu alın</button>
+        <a class="btn btn-line" href="tel:+904447039">Arayın · 444 70 39</a>
+      </div>
+    </div>
+    <dl class="contact-dl">
+      <div><dt>Levan satış ofisi</dt><dd>Bahçeşehir 1. Kısım, 2801. Sk., 34488 Başakşehir / İstanbul</dd></div>
+      <div><dt>Levan</dt><dd><a class="link" href="mailto:info@levan.com.tr">info@levan.com.tr</a> · <a class="link" href="https://levan.com.tr/" target="_blank" rel="noopener">levan.com.tr<span class="sr"> (yeni sekmede)</span></a></dd></div>
+      <div><dt>UZM Group</dt><dd>Kayabaşı Mah. 15 Temmuz Sk. No: 2, Başakşehir / İstanbul · <a class="link" href="mailto:info@uzmgroup.com.tr">info@uzmgroup.com.tr</a></dd></div>
+      <div><dt>Instagram</dt><dd><a class="link" href="https://www.instagram.com/levanbahcesehir/" target="_blank" rel="noopener">@levanbahcesehir<span class="sr"> (yeni sekmede)</span></a> · <a class="link" href="https://www.instagram.com/uzm.group/" target="_blank" rel="noopener">@uzm.group<span class="sr"> (yeni sekmede)</span></a></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap ft-in">
+    <span class="logo ft-logo" role="img" aria-label="UZM Group"></span>
+    <p>© 2026 UZM Group · Görseller, aksi belirtilmedikçe proje görselleştirmeleridir; şantiye fotoğrafları UZM Group'a aittir. Derinlik haritaları bu sayfa için görsellerden üretildi.</p>
+    <p class="mono">Pencere · başa bağlı perspektif</p>
+  </div>
+</footer>
+
+<!-- The window's controls: how your eye is being followed -->
+<div class="dock" data-dock>
+  <span class="dock-face" aria-hidden="true" data-face><i></i></span>
+  <p class="dock-st" role="status" aria-live="polite"><span class="dock-dot" aria-hidden="true"></span><span data-st>Fare ile bakıyorsunuz</span></p>
+  <button class="dock-b dock-cam" type="button" data-cam data-cam-dock><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="5.5" width="15" height="10" rx="2.5"/><circle cx="10" cy="10.5" r="2.8"/><path d="M7 5.5 8.2 3.5h3.6L13 5.5"/></svg><span class="dock-long" data-cam-l>Kamerayla bakın</span><span class="dock-short" data-cam-s>Kamera</span></button>
+  <button class="dock-b only-touch" type="button" data-tilt>Eğin</button>
+  <button class="dock-b" type="button" data-centre>Merkezle</button>
+  <button class="dock-b" type="button" data-open="cal" aria-label="Pencere ayarı">Ayar</button>
+  <button class="dock-b" type="button" data-3d hidden>3B'yi açın</button>
+</div>
+
+<!-- Dialogs -->
+<dialog class="dlg dlg-cam" id="dlg-cam" aria-labelledby="cam-title">
+  <form method="dialog" class="dlg-in">
+    <p class="label">Kafa takibi · isteğe bağlı</p>
+    <h2 id="cam-title" class="h3">Kamerayla bakın</h2>
+    <p class="dlg-lede">Görüntü cihazınızdan hiç çıkmaz.</p>
+    <ul class="dlg-list">
+      <li>Kamera yalnızca yüzünüzün ekrana göre nerede olduğunu bulmak için kullanılır: iki gözünüzün ortası ve aralarındaki mesafe.</li>
+      <li>Görüntü bu sekmede işlenir; kaydedilmez, hiçbir sunucuya gönderilmez. Yüz bulma modeli bu sitenin kendi dosyalarından yüklenir.</li>
+      <li>İstediğiniz an "Durdur"a basın; kamera kapanır.</li>
+    </ul>
+    <p class="dlg-warn" data-insecure hidden>Bu sayfa güvenli bağlantı (https) üzerinden açılmadığı için tarayıcınız kameraya izin vermiyor. Fareyle ya da telefonu eğerek bakabilirsiniz.</p>
+    <p class="dlg-warn" data-cam-err hidden></p>
+    <div class="dlg-act">
+      <button class="btn btn-solid" type="button" data-cam-go>Kamerayı açın</button>
+      <button class="btn btn-line" value="cancel">Vazgeç</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog class="dlg dlg-cal" id="dlg-cal" aria-labelledby="cal-title">
+  <form method="dialog" class="dlg-in">
+    <p class="label">Pencere ayarı</p>
+    <h2 id="cal-title" class="h3">Ekranınızı tanıtın</h2>
+    <p class="dlg-lede">Pencerenin derinliği, ekranınızın gerçek boyutuna ve size olan uzaklığına göre hesaplanır.</p>
+    <div class="field">
+      <label for="cal-w">Ekranın görünen genişliği</label>
+      <div class="range"><input id="cal-w" type="range" min="6" max="70" step="0.5" data-cal-w aria-describedby="cal-w-h"><output class="mono" for="cal-w" data-cal-w-o>34 cm</output></div>
+      <p id="cal-w-h" class="hint">13″ dizüstü yaklaşık 29 cm, 15″ yaklaşık 34 cm, 24″ monitör yaklaşık 53 cm, telefon 6–7 cm.</p>
+    </div>
+    <div class="field">
+      <label for="cal-d">Gözlerinizle ekran arası</label>
+      <div class="range"><input id="cal-d" type="range" min="20" max="110" step="1" data-cal-d aria-describedby="cal-d-h"><output class="mono" for="cal-d" data-cal-d-o>60 cm</output></div>
+      <p id="cal-d-h" class="hint">Kamera açıkken bu uzaklık yüzünüzden ölçülür.</p>
+    </div>
+    <div class="dlg-act">
+      <button class="btn btn-line" type="button" data-centre>Merkezle</button>
+      <button class="btn btn-line" type="button" data-cal-reset>Varsayılana dönün</button>
+      <button class="btn btn-solid" value="ok">Tamam</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog class="dlg dlg-visit" id="dlg-visit" aria-labelledby="visit-title">
+  <div class="dlg-in">
+    <form class="visit" data-visit novalidate>
+      <p class="label">Satış ofisi · randevu</p>
+      <h2 id="visit-title" class="h3">Levan'ı yerinde görün</h2>
+      <p class="dlg-note">Bu bir tasarım taslağıdır: form hiçbir yere gönderilmez.</p>
+      <div class="field"><label for="v-name">Adınız ve soyadınız</label><input id="v-name" name="name" autocomplete="name" required></div>
+      <div class="field"><label for="v-tel">Telefon</label><input id="v-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <div class="field"><label for="v-mail">E-posta <span class="opt">(isteğe bağlı)</span></label><input id="v-mail" name="email" type="email" autocomplete="email"></div>
+      <div class="field"><label for="v-home">İlgilendiğiniz ev</label>
+        <select id="v-home" name="home">
+          <option>Henüz karar vermedim</option><option>2+1 Daire</option><option>3+1 Daire</option><option>4+1 Daire</option><option>4+1 İkiz Villa</option><option>5+1 Müstakil Villa</option><option>6+1 Malikane</option>
+        </select>
+      </div>
+      <div class="field-2">
+        <div class="field"><label for="v-day">Tercih ettiğiniz gün</label><input id="v-day" name="day" type="date"></div>
+        <fieldset class="field"><legend>Saat aralığı</legend>
+          <div class="radios"><label><input type="radio" name="slot" value="sabah" checked> Öğleden önce</label><label><input type="radio" name="slot" value="ogle"> Öğleden sonra</label></div>
+        </fieldset>
+      </div>
+      <label class="check"><input type="checkbox" name="kvkk" required> Randevu için benimle iletişime geçilmesine ve bu bilgilerin bu amaçla işlenmesine izin veriyorum.</label>
+      <p class="err" data-err role="alert" hidden></p>
+      <div class="dlg-act">
+        <button class="btn btn-solid" type="submit">Randevu isteyin</button>
+        <button class="btn btn-line" type="button" data-close>Vazgeç</button>
+      </div>
+    </form>
+    <div class="visit-done" data-done hidden tabindex="-1">
+      <p class="label">Randevu isteği · taslak</p>
+      <h2 class="h3" data-done-h>İsteğiniz hazır.</h2>
+      <p>Bu sayfa bir tasarım taslağıdır: bilgileriniz <b>hiçbir yere gönderilmedi.</b> Gerçek bir randevu için 444 70 39'u arayabilir ya da levan.com.tr üzerinden yazabilirsiniz.</p>
+      <div class="dlg-act"><a class="btn btn-solid" href="tel:+904447039">Arayın · 444 70 39</a><button class="btn btn-line" type="button" data-close>Kapatın</button></div>
+    </div>
+  </div>
+</dialog>
+
+<script type="module" src="assets/js/pencere.mjs"></script>
+</body>
+</html>
