@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:2e4f48af677dadfe@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260721T070000Z
+DTEND:20260721T080000Z
+SUMMARY:İhale · Başakşehir Belediyesi · ETKİNLİK VE ATÖLYE ÇALIŞ
+ MALARI İÇİN MAL ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Sosyal Hizmetler Müdürlüğü) tara
+ fından 4734 sayılı Kanun kapsamında pazarlık - pazarlık (md 21 f) i
+ hale usulüyle ihale edilen mal alımı. İşin yapılacağı yer: Başak
+ şehir Belediye Başkanlığı- Sosyal Hizmetler Müdürlüğü. Sözleş
+ me: TEMAŞA SANAT YAPIM ORGANİZASYON TURİZM SANAYİ VE TİCARET LİMİT
+ ED ŞİRKETİ ile 3.125.000 TL (2026-08-05).\nKurum: Başakşehir Belediy
+ esi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx
+ ?IdareId=91f2ec04497bd4bc1689e0ec1b1af8aa9a028e7d9b005c6bf9cf3b398d5c2189
+ &IhaleId=c74c6ff3a60fb48c16465d57a75105d867e28e164c9f5edf7ac2e4f70ba0a351
+ \nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilanı esas al
+ ın.
+LOCATION:Başakşehir Belediye Başkanlığı- Sosyal Hizmetler Müdürlü
+ ğü
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=91f2ec
+ 04497bd4bc1689e0ec1b1af8aa9a028e7d9b005c6bf9cf3b398d5c2189&IhaleId=c74c6f
+ f3a60fb48c16465d57a75105d867e28e164c9f5edf7ac2e4f70ba0a351
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

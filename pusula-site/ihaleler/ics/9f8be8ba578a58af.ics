@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:9f8be8ba578a58af@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260130T070000Z
+DTEND:20260130T080000Z
+SUMMARY:İhale · SAĞLIK BAKANLIĞI · Başakşehir ADSM Binası Giriş Z
+ emin Kaplama ve Bahçe Alanı Düzenlemesi Yapım İşi ve Kanuni Sultan 
+ Süleyman EAH Göz Ameliy
+DESCRIPTION:Sağlık Bakanlığı tarafından 4734 sayılı Kanun kapsamı
+ nda açık ihale usulüyle ihale edilen yapım işi. İşin yapılacağı
+  yer: 1. Kısım Başakşehir Ağız ve Diş Sağlığı Merkezi 2. Kıs
+ ım Kanuni Sultan Süleyman Eğitim ve Araştırma Hastanesi. Sözleşme:
+  MEHMET KARABALIK ile 3.119.000 TL (2026-03-17)\; AHMET TENŞİ ile 7.995
+ .000 TL (2026-03-17).\nKurum: SAĞLIK BAKANLIĞI\nKaynak ilan: https://ek
+ ap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=f34359227c431a915b7
+ cf79061f75483bbef0b4de017edc1f5a3c47ac3a27ba8&IhaleId=f81a3b2e3b66c8d2214
+ 3676b62145966d872b0913bc2bd0a1b287f6f13645460\nUZM Pusula ihale takvimi. 
+ Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:İstanbul Kamu Hastaneleri Hizmetleri Başkanlığı - 6 Satın A
+ lma İhale Uygulama Birimi Toplantı Salonu (Zuhuratbaba Mah. Dr. Tevfik 
+ Sağlam Cd. No:25/2 Bakırköy/İSTANBUL)
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=f34359
+ 227c431a915b7cf79061f75483bbef0b4de017edc1f5a3c47ac3a27ba8&IhaleId=f81a3b
+ 2e3b66c8d22143676b62145966d872b0913bc2bd0a1b287f6f13645460
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

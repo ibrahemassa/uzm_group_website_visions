@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:g-c54cb7438f4ec0f8@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260812T073000Z
+DTEND:20260812T083000Z
+SUMMARY:İhale · Toplu Konut İdaresi Başkanlığı (TOKİ) · TOKİ ars
+ a açık artırması: İstanbul'da 7 arsa (Başakşehir'de 1)
+DESCRIPTION:Başakşehir'deki arsalar: Hoşdere 289/4. Açık artırma bir
+ kaç gün sürer\; gösterilen tarih ilk oturumdur. İlçeler: Başakşeh
+ ir\, Silivri.\nKurum: Toplu Konut İdaresi Başkanlığı (TOKİ)\nKaynak
+  ilan: https://www.toki.gov.tr/haber/toki-47-ilde-667-arsayi-acik-artirma
+ yla-satacak\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilan
+ ı esas alın.
+LOCATION:Bilkent Otel Bilkent-Çankaya/ANKARA\, Halkalı Hizmet Binası Ha
+ lkalı/İSTANBUL
+URL:https://www.toki.gov.tr/haber/toki-47-ilde-667-arsayi-acik-artirmayla-
+ satacak
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:26272bc2e615d8bd@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260928T080000Z
+DTEND:20260928T090000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Başakşehir Gençlik Merkezi
+ \, Bizim Çınarlar Yaşam Merkezi Yapım İşi
+DESCRIPTION:Başakşehir Belediyesi (İşletme ve İştirakler Müdürlü
+ ğü) tarafından 4734 sayılı Kanun kapsamında açık ihale usulüyle 
+ ihale edilen yapım işi. İşin yapılacağı yer: Başakşehir/İstanbu
+ l. Sözleşme: KAMER İNŞAAT TURİZM SANAYİ VE TİCARET LİMİTED ŞİR
+ KETİ ile 94.990.000 TL (2026-10-23)\; KAMER İNŞAAT TURİZM SANAYİ VE 
+ TİCARET LİMİTED ŞİRKETİ ile 23.990.000 TL (2026-10-23).\nKurum: Ba
+ şakşehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/Bi
+ rBakistaIhale.aspx?IdareId=1a0550ca25d7b80970f4fca4fb36bd2e9b94b02502ae20
+ 8452fc71ffcb1df0d8&IhaleId=7d3b627518c61f6d6e9c2e155a3d073b1fcbd4e9928e0f
+ b4c538eb134a21df47\nUZM Pusula ihale takvimi. Tarih ve şartlar için as
+ ıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Salonu Kayabaşı Mah. Gazi Yaşar
+ gil Cad. 15 Temmuz Sk. No:2 34494 Başakşehir/İstanbul
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=1a0550
+ ca25d7b80970f4fca4fb36bd2e9b94b02502ae208452fc71ffcb1df0d8&IhaleId=7d3b62
+ 7518c61f6d6e9c2e155a3d073b1fcbd4e9928e0fb4c538eb134a21df47
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:7c97e49bd2cd2fb6@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20251222T073000Z
+DTEND:20251222T083000Z
+SUMMARY:İhale · Başakşehir Belediyesi · 2026 YILI VERİ TABANI BAKIMI
+  VE VERİ ANALİZ PLATFORMU GELİŞTİRME HİZMET ALIMI
+DESCRIPTION:Başakşehir Belediyesi (İnovasyon ve Teknoloji Müdürlüğ
+ ü) tarafından 4734 sayılı Kanun kapsamında açık ihale usulüyle ih
+ ale edilen hizmet alımı. İşin yapılacağı yer: Başakşehir Belediy
+ esi İnovasyon ve Teknoloji Müdürlüğü (Kayabaşı Mahallesi Gazi Ya
+ şargil Caddesi 15 Temmuz Sk. No:2 Başakşehir / İSTANBUL. Sözleşme: 
+ İNFOTELİCA BİLGİ TEKNOLOJİLERİ SANAYİ VE TİCARET LİMİTED ŞİRK
+ ETİ ile 5.524.800 TL (2026-01-06).\nKurum: Başakşehir Belediyesi\nKayn
+ ak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=
+ 82a10004f463b09f828b75e287e8016e5276b128151bf6ec43d84f45a2921d88&IhaleId=
+ 0fc6a15c45725ad5b465b8dd70e2f2c5738d90820150bc3015cd8c1d75610a02\nUZM Pus
+ ula ihale takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Toplantı Salonu (Kayabaşı Mah. 
+ Gazi Yaşargil Cad. 15 Temmuz Sok. No:2 BAŞAKŞEHİR / İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=82a100
+ 04f463b09f828b75e287e8016e5276b128151bf6ec43d84f45a2921d88&IhaleId=0fc6a1
+ 5c45725ad5b465b8dd70e2f2c5738d90820150bc3015cd8c1d75610a02
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

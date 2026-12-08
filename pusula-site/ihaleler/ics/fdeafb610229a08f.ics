@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:fdeafb610229a08f@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261228T073000Z
+DTEND:20261228T083000Z
+SUMMARY:İhale · Toplu Konut İdaresi Başkanlığı (TOKİ) · İstanbul
+  İli Arnavutköy İlçesi Sazlıbosna Mevkii 1. Bölge 1. Etap Genel Alt
+ yapı İnşaatı İşi
+DESCRIPTION:Projesinde gösterilen şekilde 445.223\,00 m² Alanda Genel A
+ ltyapı Yapım İşi. 4734 sayılı Kamu İhale Kanununun 19 uncu maddesi
+ ne göre açık ihale usulü ile ihale ediliyor\; teklifler EKAP üzerind
+ en alınır. Süre: Yer tesliminden itibaren 500 (BeşYüz) takvim günü
+ dür.\nKurum: Toplu Konut İdaresi Başkanlığı (TOKİ)\nKaynak ilan: h
+ ttps://www.toki.gov.tr/ihale-tarihleri/14884\nUZM Pusula ihale takvimi. T
+ arih ve şartlar için asıl ilanı esas alın.
+LOCATION:Toplu Konut İdaresi Başkanlığı (Toki) - Toplantı Salonu
+URL:https://www.toki.gov.tr/ihale-tarihleri/14884
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:7b235d12d0277a98@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20251218T073000Z
+DTEND:20251218T083000Z
+SUMMARY:İhale · Başakşehir Belediyesi · BAŞAKŞEHİRLİ MOBİL UYGUL
+ AMASI İÇİN AKILLI ŞEHİR PAYDAŞ VERİSİ YÖNETİM PLATFORMU\, ENTEG
+ RASYONU VE VERİ YÖNETİMİ BAKIMI AL
+DESCRIPTION:Başakşehir Belediyesi (İnovasyon ve Teknoloji Müdürlüğ
+ ü) tarafından 4734 sayılı Kanun kapsamında açık ihale usulüyle ih
+ ale edilen hizmet alımı. İşin yapılacağı yer: Başakşehir Belediy
+ esi (Kayabaşı Mah. Gazi Yaşargil Cd. 15 Temmuz Sk. No:2 Başakşehir/
+ İSTANBUL ve/veya Belediyenin belirlediği alanda yapılacaktır. Sözle
+ şme: SELEVRE BİLİŞİM ORGANİZASYON HİZMETLERİ DANIŞMANLIK SANAYİ
+  VE TİCARET LİMİTED ŞİRKETİ ile 7.902.000 TL (2026-01-06).\nKurum: 
+ Başakşehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/
+ BirBakistaIhale.aspx?IdareId=d544c7f43c349a8efbeac720f0760d6de5563df2fe6f
+ 63d1685224e4879a281e&IhaleId=949ffd676c61552764c92ab0a8f8b4a7b9fe44e2a577
+ 5b9a15713e23f54222a6\nUZM Pusula ihale takvimi. Tarih ve şartlar için a
+ sıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Toplantı Salonu (Kayabaşı Mah. 
+ Gazi Yaşargil Cad. 15 Temmuz Sk. No:2) BAŞAKŞEHİR/İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=d544c7
+ f43c349a8efbeac720f0760d6de5563df2fe6f63d1685224e4879a281e&IhaleId=949ffd
+ 676c61552764c92ab0a8f8b4a7b9fe44e2a5775b9a15713e23f54222a6
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

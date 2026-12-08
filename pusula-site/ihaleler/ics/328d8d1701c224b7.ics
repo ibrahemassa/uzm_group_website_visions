@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:328d8d1701c224b7@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260220T140000Z
+DTEND:20260220T150000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Led Aydınlatma Alımı
+DESCRIPTION:Başakşehir Belediyesi (Fen İşleri Müdürlüğü) tarafın
+ dan 4734 sayılı Kanun kapsamında pazarlık - pazarlık (md 21 f) ihale
+  usulüyle ihale edilen mal alımı. İşin yapılacağı yer: Başakşeh
+ ir/İstanbul. Sözleşme: KARZEN GRUP YAPI TEKNOLOJİ VE TİCARET LİMİT
+ ED ŞİRKETİ ile 3.049.600 TL (2026-03-11).\nKurum: Başakşehir Belediy
+ esi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx
+ ?IdareId=8a135a1780f63efc92d494daa149eaf8195baf25ff4695efbc439e1c3988da36
+ &IhaleId=a4a54b25e8c2c1e7849df7a58c5ecdfd28efa8e3a6c6a4bc584e85abaefc83d4
+ \nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilanı esas al
+ ın.
+LOCATION:Başakşehir Belediyesi İhale Salonu Kayabaşı Mah. Gazi Yaşar
+ gil Cad. 15 Temmuz Sk. No:2 34494 Başakşehir/İstanbul
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=8a135a
+ 1780f63efc92d494daa149eaf8195baf25ff4695efbc439e1c3988da36&IhaleId=a4a54b
+ 25e8c2c1e7849df7a58c5ecdfd28efa8e3a6c6a4bc584e85abaefc83d4
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

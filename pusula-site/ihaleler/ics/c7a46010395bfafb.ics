@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:c7a46010395bfafb@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260126T083000Z
+DTEND:20260126T093000Z
+SUMMARY:İhale · İstanbul Büyükşehir Belediye Başkanlığı KİPTAŞ
+  İstanbul Konut İmar Plan Turizm Ulaşım San ve Tic. A.Ş. · KİPTAŞ
+  SULAR VADİSİ PROJESİ KAPSAMINDA BULUNAN TAŞINMAZIN RESTORAN\, KAFETE
+ RYA VE/VEYA ÇOK AMAÇLI ORGANİZASYON/DAVET SALO
+DESCRIPTION:Kiptaş Sular Vadisi Projesi Kapsamında Bulunan Taşınmazın
+  Restoran\, Kafeterya Ve/veya Çok Amaçlı Organizasyon/davet Salonu Ola
+ rak Kiraya Verilmesi İşi İhale Edilecektir (Başakşehir\, Başak Maha
+ llesi). 2886 sayılı Kanun (kapalı teklif usulü) ile ihale edilir. Muh
+ ammen bedel: Aylık 220.000\,00 TL+KDV Yıllık 2.640.000\,00 TL + KDV’
+ dir\; geçici teminat 79.200 TL.\nKurum: İstanbul Büyükşehir Belediye
+  Başkanlığı KİPTAŞ İstanbul Konut İmar Plan Turizm Ulaşım San v
+ e Tic. A.Ş.\nGeçici teminat: 79.200 TL\nKaynak ilan: https://www.resmig
+ azete.gov.tr/ilanlar/eskiilanlar/2026/01/20260113-3-4.pdf\nUZM Pusula iha
+ le takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:B-1. Kat Konferans Salonu\, Seyitnizam Mah. Gümüşsuyu Davutpa
+ şa Cad. No: 17/1 Zeytinburnu/İSTANBUL
+URL:https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/01/20260113-3-
+ 4.pdf
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

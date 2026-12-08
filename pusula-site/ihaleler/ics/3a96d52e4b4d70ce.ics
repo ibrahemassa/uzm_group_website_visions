@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:3a96d52e4b4d70ce@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260401T123000Z
+DTEND:20260401T133000Z
+SUMMARY:İhale · Başakşehir Belediyesi · ELEKTRONİK MALZEME ALIMI
+DESCRIPTION:Başakşehir Belediyesi (İnovasyon ve Teknoloji Müdürlüğ
+ ü) tarafından 4734 sayılı Kanun kapsamında açık ihale usulüyle ih
+ ale edilen mal alımı. İşin yapılacağı yer: Başakşehir Belediyesi
+  İnovasyon ve Teknoloji Müdürlüğü (Kayabaşı Mahallesi Gazi Yaşar
+ gil Caddesi 15 Temmuz Sokak No:2 Başakşehir/İSTANBUL). Sözleşme: ANA
+ DOLUNET DİJİTAL YAPI SERVİSLERİ ANONİM ŞİRKETİ ile 30.002.890 TL 
+ (2026-04-21).\nKurum: Başakşehir Belediyesi\nKaynak ilan: https://ekap.
+ kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=4670ac27af56529a0520f9
+ 52a1b840e3374a736d93ebd4931e87cc12a0514ace&IhaleId=56ed56bc08934b6874054b
+ c3f7ffde0f85046d64a5292f9f08f7157f311d9fbc\nUZM Pusula ihale takvimi. Tar
+ ih ve şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Toplantı Salonu (Kayabaşı Mah. 
+ Gazi Yaşargil Cad. 15 Temmuz Sok. No:2 BAŞAKŞEHİR / İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=4670ac
+ 27af56529a0520f952a1b840e3374a736d93ebd4931e87cc12a0514ace&IhaleId=56ed56
+ bc08934b6874054bc3f7ffde0f85046d64a5292f9f08f7157f311d9fbc
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:15d9ca36a09b2b18@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260327T070000Z
+DTEND:20260327T080000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Belediyemiz Sorumluluğundaki
+  Tesislerin Elektrik ve Mekanik Sistemlerinin Periyodik Bakımı ve Servi
+ s Hizmeti Alımı
+DESCRIPTION:Başakşehir Belediyesi (İşletme ve İştirakler Müdürlü
+ ğü) tarafından 4734 sayılı Kanun kapsamında açık ihale usulüyle 
+ ihale edilen hizmet alımı. İşin yapılacağı yer: Başakşehir/İsta
+ nbul. Sözleşme: EXERTUS BİNA BAĞIMSIZ TEST VE MÜHENDİSLİK LİMİTE
+ D ŞİRKETİ ile 34.845.000 TL (2026-04-28).\nKurum: Başakşehir Belediy
+ esi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx
+ ?IdareId=7c05fb48334730cb2992b03e7c99fd4cb0c802c1a21a893f2e27a2208560be00
+ &IhaleId=f566d84212768a9e0dad603743f5b3627e8837352aa142dafe4ab4f4d720eff9
+ \nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilanı esas al
+ ın.
+LOCATION:Başakşehir Belediyesi İhale Salonu Kayabaşı Mah. Gazi Yaşar
+ gil Cad. 15 Temmuz Sk. No:2 34494 Başakşehir/İstanbul
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=7c05fb
+ 48334730cb2992b03e7c99fd4cb0c802c1a21a893f2e27a2208560be00&IhaleId=f566d8
+ 4212768a9e0dad603743f5b3627e8837352aa142dafe4ab4f4d720eff9
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

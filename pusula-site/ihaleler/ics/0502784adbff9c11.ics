@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:0502784adbff9c11@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260723T130000Z
+DTEND:20260723T140000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Elektrik Tesisat Malzemeleri 
+ Alımı
+DESCRIPTION:Başakşehir Belediyesi (İşletme ve İştirakler Müdürlü
+ ğü) tarafından 4734 sayılı Kanun kapsamında pazarlık - pazarlık (
+ md 21 f) ihale usulüyle ihale edilen mal alımı. İşin yapılacağı y
+ er: Başakşehir/İstanbul. Sözleşme: FCE ELEKTROMEKANİK SANAYİ VE DI
+ Ş TİCARET LİMİTED ŞİRKETİ ile 2.960.494 TL (2026-08-13).\nKurum: B
+ aşakşehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/B
+ irBakistaIhale.aspx?IdareId=688cbcf5a309a16d713259a6ee9d1b7d02a8749412e66
+ 2f0b88221574671afc7&IhaleId=69df13109e94bb0a3c1416086570d5cc39778443b4a80
+ 67a12c2a22b5a087599\nUZM Pusula ihale takvimi. Tarih ve şartlar için as
+ ıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Salonu Kayabaşı Mah. Gazi Yaşar
+ gil Cad. 15 Temmuz Sk. No:2 34494 Başakşehir/İstanbul
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=688cbc
+ f5a309a16d713259a6ee9d1b7d02a8749412e662f0b88221574671afc7&IhaleId=69df13
+ 109e94bb0a3c1416086570d5cc39778443b4a8067a12c2a22b5a087599
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

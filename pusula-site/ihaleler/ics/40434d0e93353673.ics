@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:40434d0e93353673@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261218T080000Z
+DTEND:20261218T090000Z
+SUMMARY:İhale · Emlak Konut GYO A.Ş. · İstanbul Esenler Atışalanı 
+ Kuzey 1. Etap Kat Karşılığı İnşaat İşi İhale İlanı
+DESCRIPTION:İstanbul Esenler Atışalanı Kuzey 1. Etap Kat Karşılığ
+ ı İnşaat İşi (İstanbul/Esenler\, 1708/1 ada/parsel)\; arsa alanı 2
+ 3.759\,01 m²\, emsal inşaat alanı 35.638\,52 m². Şirket yönetmeliğ
+ ine göre açık ihale\; 1. oturum ön yeterlik\, 2. oturum açık artır
+ ma-kapalı zarf (2886/4734'e tabi değil). Geçici teminat en az 60.000.0
+ 00 TL.\nKurum: Emlak Konut GYO A.Ş.\nGeçici teminat: 60.000.000 TL\nKay
+ nak ilan: https://www.emlakkonut.com.tr/tr-TR/yapim-ihale-ilanlari\nUZM P
+ usula ihale takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:Emlak Konut GYO A.Ş. Genel Müdürlüğü\, Zemin Kat İhale Sal
+ onu\, Barbaros Mah. Mor Sümbül Sok. No:7/2 B (Batı Ataşehir) Ataşehi
+ r / İSTANBUL
+URL:https://www.emlakkonut.com.tr/tr-TR/yapim-ihale-ilanlari
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

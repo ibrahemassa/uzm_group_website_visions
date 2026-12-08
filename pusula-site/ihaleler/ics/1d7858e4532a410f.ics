@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:1d7858e4532a410f@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260827T070000Z
+DTEND:20260827T080000Z
+SUMMARY:İhale · Başakşehir Belediyesi · MUHTELİF CİNS MALZEME ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Park ve Bahçeler Müdürlüğü) tar
+ afından 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edi
+ len mal alımı. İşin yapılacağı yer: Park ve Bahçeler Müdürlüğ
+ ü Depolarına Teslimat Gerçekleştirilecektir. Sözleşme: BERCESTE TED
+ ARİK TEKSTİL İNŞAAT VE DIŞ TİCARET LİMİTED ŞİRKETİ ile 36.147.
+ 491\,20 TL (2026-09-30).\nKurum: Başakşehir Belediyesi\nKaynak ilan: ht
+ tps://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=6f9f8217b90
+ 5d8f4c0e26e1cb3a07a701f2c51fe4d93ac2368b28df4614e2378&IhaleId=f0304774ffb
+ 645f430504110f82596f2145d96df966947648f55af6fdc7f9236\nUZM Pusula ihale t
+ akvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:İhale Toplantı Salonu (Kayabaşı Mh. Gazi Yaşargil Cd. 15 Tem
+ muz Sk. No:2 Başakşehir / İSTANBUL)
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=6f9f82
+ 17b905d8f4c0e26e1cb3a07a701f2c51fe4d93ac2368b28df4614e2378&IhaleId=f03047
+ 74ffb645f430504110f82596f2145d96df966947648f55af6fdc7f9236
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

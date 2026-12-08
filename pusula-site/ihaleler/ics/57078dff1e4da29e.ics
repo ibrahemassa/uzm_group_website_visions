@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:57078dff1e4da29e@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20251216T120000Z
+DTEND:20251216T130000Z
+SUMMARY:İhale · Başakşehir Belediyesi · YAKIT KATKI MADDESİ (ADBLUE)
+  ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Destek Hizmetleri Müdürlüğü) tar
+ afından 4734 sayılı Kanun kapsamında pazarlık - pazarlık (md 21 f) 
+ ihale usulüyle ihale edilen mal alımı. İşin yapılacağı yer: Başa
+ kşehir İlçe sınırları içerisinde İdaremizin belirlediği 4 nokta.
+  Sözleşme: GÜVEN ANADOLU ENERJİ ANONİM ŞİRKETİ ile 2.338.000 TL (
+ 2025-12-31).\nKurum: Başakşehir Belediyesi\nKaynak ilan: https://ekap.k
+ ik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=e55af3356c9d7fdf526cb77
+ b60d7c934bdb2637468c4b8e9801307646b7e5ab3&IhaleId=8180dbb7926768cb1e4027d
+ f955b4cd69871053c95bd27dabb08c847a18d9c48\nUZM Pusula ihale takvimi. Tari
+ h ve şartlar için asıl ilanı esas alın.
+LOCATION:İhale Toplantı Salonu (Kayabaşı Mh. Gazi Yaşargil Cd. 15 Tem
+ muz Sk. No:2 34494 Başakşehir / İSTANBUL)
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=e55af3
+ 356c9d7fdf526cb77b60d7c934bdb2637468c4b8e9801307646b7e5ab3&IhaleId=8180db
+ b7926768cb1e4027df955b4cd69871053c95bd27dabb08c847a18d9c48
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

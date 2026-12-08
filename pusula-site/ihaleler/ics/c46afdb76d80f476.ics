@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:c46afdb76d80f476@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260507T073000Z
+DTEND:20260507T083000Z
+SUMMARY:İhale · Başakşehir Belediyesi · BİLGİSAYAR VE MUHTELİF MAL
+ ZEME ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Bilgi İşlem Müdürlüğü) tarafı
+ ndan 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edilen 
+ mal alımı. İşin yapılacağı yer: Başakşehir Belediyesi Bilgi İş
+ lem Müdürlüğü (Kayabaşı Mahallesi Gazi Yaşargil Caddesi 15 Temmuz
+  Sokak No:2 Başakşehir/İSTANBUL). Sözleşme: BEE POWER ROBOT VE OTOMA
+ SYON TEKNOLOJİLERİ LİMİTED ŞİRKETİ ile 29.988.000 TL (2026-05-22).
+ \nKurum: Başakşehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EK
+ AP/Ortak/BirBakistaIhale.aspx?IdareId=b552e36b232204a53b6b6eebba5581ba858
+ e64d0d73a0029b7f43fea33030699&IhaleId=35df6328d4c89308f28b383f1100118d292
+ 972995e9c407c4a0ba9e5553ab9d4\nUZM Pusula ihale takvimi. Tarih ve şartla
+ r için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Toplantı Salonu (Kayabaşı Mah. 
+ Gazi Yaşargil Cad. 15 Temmuz Sok. No:2 BAŞAKŞEHİR / İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=b552e3
+ 6b232204a53b6b6eebba5581ba858e64d0d73a0029b7f43fea33030699&IhaleId=35df63
+ 28d4c89308f28b383f1100118d292972995e9c407c4a0ba9e5553ab9d4
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

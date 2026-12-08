@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:7023a545be6b4148@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260706T083000Z
+DTEND:20260706T093000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Kırtasiye Malzemesi Alımı 
+ İşi
+DESCRIPTION:Başakşehir Belediyesi (Sosyal Hizmetler Müdürlüğü) tara
+ fından 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edil
+ en mal alımı. İşin yapılacağı yer: Başakşehir Belediye Başkanl
+ ığı- Sosyal Hizmetler Müdürlüğü Deposu. Sözleşme: ASYA ÇANTA V
+ E KIRTASİYE SANAYİ TİCARET LİMİTED ŞİRKETİ ile 2.614.900 TL (2026
+ -08-03).\nKurum: Başakşehir Belediyesi\nKaynak ilan: https://ekap.kik.g
+ ov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=2f65da3008a903f5cfb30c96bb3
+ 48c211ffa6c35e88ec9eabf6b6007988a9a8d&IhaleId=dc56b295dd1d3f15d75eeb7910b
+ b7bcd7d441a88742d14cdd8b99a2207177c62\nUZM Pusula ihale takvimi. Tarih ve
+  şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi Toplantı Salonu -Kayabaşı Mahallesi 15
+  Temmuz Sokak No:2 Başakşehir Merkez Camii Yanı 34494 Başakşehir/İS
+ TANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=2f65da
+ 3008a903f5cfb30c96bb348c211ffa6c35e88ec9eabf6b6007988a9a8d&IhaleId=dc56b2
+ 95dd1d3f15d75eeb7910bb7bcd7d441a88742d14cdd8b99a2207177c62
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

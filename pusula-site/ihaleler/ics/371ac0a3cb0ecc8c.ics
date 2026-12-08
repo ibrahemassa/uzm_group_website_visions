@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:371ac0a3cb0ecc8c@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261102T073000Z
+DTEND:20261102T083000Z
+SUMMARY:İhale · Başakşehir Belediyesi · MEVCUT CAD ve GİS YAZILIMLAR
+ I GÜNCELLEMESİ HİZMET ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Bilgi İşlem Müdürlüğü) tarafı
+ ndan 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edilen 
+ hizmet alımı. İşin yapılacağı yer: Başakşehir Belediyesi Bilgi 
+ İşlem Müdürlüğü (Kayabaşı Mh. Gazi Yaşargil Cd. 15 Temmuz Sk. N
+ o:2 Başakşehir/İSTANBUL). Sözleşme: NETCAD YAZILIM ANONİM ŞİRKET
+ İ ile 5.400.000 TL (2026-11-18).\nKurum: Başakşehir Belediyesi\nKaynak
+  ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=68
+ 3fb04f4288b814d2f79c3faf1ed113522862e4b2dbaa4c0be0f27937dff45f&IhaleId=71
+ 4fb4f39195dcf98b4b833e851d734a9fd64d240b2927d9382d4c5332aaae56\nUZM Pusul
+ a ihale takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Toplantı Salonu (Kayabaşı Mah. 
+ Gazi Yaşargil Cad. 15 Temmuz Sk. No:2) BAŞAKŞEHİR/İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=683fb0
+ 4f4288b814d2f79c3faf1ed113522862e4b2dbaa4c0be0f27937dff45f&IhaleId=714fb4
+ f39195dcf98b4b833e851d734a9fd64d240b2927d9382d4c5332aaae56
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

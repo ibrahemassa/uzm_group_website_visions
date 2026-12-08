@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:13ce60f763861e71@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261105T120000Z
+DTEND:20261105T130000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Akülü ve Manuel Tekerlekli 
+ Sandalye ile Scooter Tamiri İçin Malzeme Alımı İşi
+DESCRIPTION:Başakşehir Belediyesi (Sosyal Hizmetler Müdürlüğü) tara
+ fından 4734 sayılı Kanun kapsamında pazarlık - pazarlık (md 21 f) i
+ hale usulüyle ihale edilen mal alımı. İşin yapılacağı yer: Başak
+ şehir Belediye Başkanlığı - Sosyal Hizmetler Müdürlüğü. Sözle
+ şme: OĞUZ BURSALI KARADENİZ SAĞLIK MEDİKAL ile 3.115.200 TL (2026-11
+ -20).\nKurum: Başakşehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.
+ tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=46f73ead02970a73dc469d33ebb3fb
+ b3c450eb584638cc1e4e9aff0e3a3ee30c&IhaleId=7abd81c3acbade1734b0912c0cd930
+ d0e4d50d56e9646a32fedda03ae31d363a\nUZM Pusula ihale takvimi. Tarih ve ş
+ artlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi Toplantı Salonu -Kayabaşı Mahallesi 15
+  Temmuz Sokak No:2 Başakşehir Merkez Camii Yanı 34494 Başakşehir/İS
+ TANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=46f73e
+ ad02970a73dc469d33ebb3fbb3c450eb584638cc1e4e9aff0e3a3ee30c&IhaleId=7abd81
+ c3acbade1734b0912c0cd930d0e4d50d56e9646a32fedda03ae31d363a
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

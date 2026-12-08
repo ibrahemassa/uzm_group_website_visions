@@ -1,0 +1,284 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Başakşehir ihale takvimi · UZM Pusula
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:c38b11d8a03b46e4@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261210T073000Z
+DTEND:20261210T083000Z
+SUMMARY:İhale · Başakşehir Belediyesi · 4-6 Yaş Kur'an Kursları Yap
+ ımı
+DESCRIPTION:Başakşehir Belediyesi (Fen İşleri Müdürlüğü) tarafın
+ dan 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edilen y
+ apım işi. İşin yapılacağı yer: Başakşehir/İstanbul.\nKurum: Ba
+ şakşehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/Bi
+ rBakistaIhale.aspx?IdareId=c613f68b94bd5076869463c3dc16f03b5f3b7a3b093989
+ 20bb58524aec4a257e&IhaleId=f34c5bf0948f45bf5ad49627f9fdc36df6a65d3a1a1ab8
+ 391be484a67fd5befc\nUZM Pusula ihale takvimi. Tarih ve şartlar için as
+ ıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Salonu Kayabaşı Mah. Gazi Yaşar
+ gil Cad. 15 Temmuz Sk. No:2 34494 Başakşehir/İstanbul
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=c613f6
+ 8b94bd5076869463c3dc16f03b5f3b7a3b09398920bb58524aec4a257e&IhaleId=f34c5b
+ f0948f45bf5ad49627f9fdc36df6a65d3a1a1ab8391be484a67fd5befc
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca5544c3a92d8de9@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261210T070000Z
+DTEND:20261210T080000Z
+SUMMARY:İhale · Başakşehir Belediyesi · TAŞIT KİRALAMA
+DESCRIPTION:Başakşehir Belediyesi (Destek Hizmetleri Müdürlüğü) tar
+ afından 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edi
+ len hizmet alımı. İşin yapılacağı yer: İhale kapsamında bulunan 
+ taşıtlar. Başakşehir Belediyesi Destek Hizmetleri Müdürlüğü Gara
+ j Amirliğine tutanak karşılığı teslim edilecektir. Taşıtlar\, Ba
+ şakşehir Belediyesi’nin yurt içi ve yurt dışında düzenleyeceği 
+ sosyal\, kültürel\, turizm\, sportif ve eğitim amaçlı tüm faaliyetl
+ erinde kullanılacaktır.\nKurum: Başakşehir Belediyesi\nKaynak ilan: h
+ ttps://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=b4d214ef82
+ 28577f5270f9de464dd90d1862063040ff58216cdb89ce430f8621&IhaleId=46d6f74874
+ e4839c196b34400893a9c1d28bdaa3f3a1885b4020694fc6fce237\nUZM Pusula ihale 
+ takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:İhale Toplantı Salonu (Kayabaşı Mh. Gazi Yaşargil Cd. 15 Tem
+ muz Sk. No:2 34494 Başakşehir / İSTANBUL)
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=b4d214
+ ef8228577f5270f9de464dd90d1862063040ff58216cdb89ce430f8621&IhaleId=46d6f7
+ 4874e4839c196b34400893a9c1d28bdaa3f3a1885b4020694fc6fce237
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b93eadfadc28c31@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261211T070000Z
+DTEND:20261211T080000Z
+SUMMARY:İhale · Başakşehir Belediyesi · 2027 yılı Çeşitli Baskıl
+ ı İşler\, Duyuru ve Tanıtım Hizmetleri Alımı
+DESCRIPTION:Başakşehir Belediyesi (Basın Yayın ve Halkla İlişkiler M
+ üdürlüğü) tarafından 4734 sayılı Kanun kapsamında açık ihale u
+ sulüyle ihale edilen hizmet alımı. İşin yapılacağı yer: Başakşe
+ hir Belediyesi ilçe sınırları /İSTANBUL.\nKurum: Başakşehir Beledi
+ yesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.asp
+ x?IdareId=aec553fa002a0ac04fe1ba5c09ea828553e485cb5d62107300ef06a6de0da23
+ e&IhaleId=bac17d54f82c57deecc0b722e0145c88a8baaf042abb987dcb87d8251257564
+ 8\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilanı esas al
+ ın.
+LOCATION:Başakşehir Belediyesi Belediye Toplantı Salonu Kayabaşı Maha
+ llesi 15 Temmuz Sokak No:2 Başakşehir/ İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=aec553
+ fa002a0ac04fe1ba5c09ea828553e485cb5d62107300ef06a6de0da23e&IhaleId=bac17d
+ 54f82c57deecc0b722e0145c88a8baaf042abb987dcb87d82512575648
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e712c654fe54ce24@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261216T070000Z
+DTEND:20261216T080000Z
+SUMMARY:İhale · İstanbul Büyükşehir Belediyesi · 2026 Yılı Abone 
+ İşleri 2 Bölge Dairesi Başkanlığı Bakırköy\, Başakşehir\, Kü
+ çükçekmece Ve Zeytinburnu İlçeleri Atık Su Alt
+DESCRIPTION:İstanbul Büyükşehir Belediyesi tarafından 4734 sayılı K
+ anun kapsamında açık ihale usulüyle ihale edilen hizmet alımı. İş
+ in yapılacağı yer: Bakırköy\, Başakşehir\, Küçükçekmece Ve Zey
+ tinburnu İlçeleri.\nKurum: İstanbul Büyükşehir Belediyesi\nKaynak i
+ lan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=3234
+ 1595a40765b6be45158aa3b810a4b07e19e0afeedd3ef9862106df9795d2&IhaleId=1f97
+ 876b25db25aa3951a059ac13c2803a3264c08006e6cf0dfe4a486cf24084\nUZM Pusula 
+ ihale takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:İstanbul Su ve Kanalizasyon İdaresi (İSKİ) Genel Müdürlüğ
+ ü Güzeltepe Mah. Osmanpaşa Cad. No:7 A Blok Üst Zemin Kat 07 No'lu Od
+ a 34060 Eyüpsultan/İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=323415
+ 95a40765b6be45158aa3b810a4b07e19e0afeedd3ef9862106df9795d2&IhaleId=1f9787
+ 6b25db25aa3951a059ac13c2803a3264c08006e6cf0dfe4a486cf24084
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9f2cf3e46a4767c4@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261218T073000Z
+DTEND:20261218T083000Z
+SUMMARY:İhale · Başakşehir Belediyesi · 2027 YILI GİRİŞİMCİLİK 
+ ve TEKNOLOJİ EĞİTİMLERİ HİZMET ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Bilgi İşlem Müdürlüğü) tarafı
+ ndan 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edilen 
+ hizmet alımı. İşin yapılacağı yer: Başakşehir Belediyesi(Kayaba
+ şı Mah. Gazi Yaşargil Cd. 15 Temmuz Sk. No:2 Başakşehir/İSTANBUL) v
+ e/veya Belediyenin belirlediği alanda yapılacaktır.\nKurum: Başakşeh
+ ir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakista
+ Ihale.aspx?IdareId=bff6e6a7a5b0b6f078539f6c4fa852bf3a5fff70989c8cd3205632
+ 66c7af4c42&IhaleId=12266c41c6135791bf2d3cda29a96008f4496a082fa6bb38aa1f84
+ a6caddbb75\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilan
+ ı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Toplantı Salonu (Kayabaşı Mah. 
+ Gazi Yaşargil Cad. 15 Temmuz Sok. No:2 BAŞAKŞEHİR / İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=bff6e6
+ a7a5b0b6f078539f6c4fa852bf3a5fff70989c8cd320563266c7af4c42&IhaleId=12266c
+ 41c6135791bf2d3cda29a96008f4496a082fa6bb38aa1f84a6caddbb75
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3af3c13fec6d66a6@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261221T073000Z
+DTEND:20261221T083000Z
+SUMMARY:İhale · Başakşehir Belediyesi · BAŞAKŞEHİRLİ MOBİL UYGUL
+ AMASI İÇİN AKILLI ŞEHİR PAYDAŞ VERİSİ YÖNETİM PLATFORMU TEDARİ
+ Kİ\, ENTEGRASYONU ve VERİ YÖNETİMİ 
+DESCRIPTION:Başakşehir Belediyesi (Bilgi İşlem Müdürlüğü) tarafı
+ ndan 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edilen 
+ hizmet alımı. İşin yapılacağı yer: Başakşehir Belediyesi (Kayaba
+ şı Mah. Gazi Yaşargil Cad. 15 Temmuz Sok. No:2 Başakşehir/İSTANBUL)
+  ve/veya Belediyenin belirlediği alanda yapılacaktır.\nKurum: Başakş
+ ehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakis
+ taIhale.aspx?IdareId=3b13745450704c63ce8006175aa42187feb6b3352270d7ed0856
+ 9a536299a6bf&IhaleId=a1b93d75726debfd1b1e82d86174bbc252bbd9cdddeb2258eca1
+ 3694194bcbd4\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ila
+ nı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Toplantı Salonu (Kayabaşı Mah. 
+ Gazi Yaşargil Cad. 15 Temmuz Sk. No:2) BAŞAKŞEHİR/İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=3b1374
+ 5450704c63ce8006175aa42187feb6b3352270d7ed08569a536299a6bf&IhaleId=a1b93d
+ 75726debfd1b1e82d86174bbc252bbd9cdddeb2258eca13694194bcbd4
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:738a71b4ae3a8477@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261222T073000Z
+DTEND:20261222T083000Z
+SUMMARY:İhale · Başakşehir Belediyesi · 2027 YILI İŞ SÜREKLİLİĞ
+ İ ODAKLI YAZILIM VE DONANIM BAKIM HİZMET ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Bilgi İşlem Müdürlüğü) tarafı
+ ndan 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edilen 
+ hizmet alımı. İşin yapılacağı yer: Başakşehir Belediyesi Bilgi 
+ İşlem Müdürlüğü (Kayabaşı Mh. Gazi Yaşargil Cd. 15 Temmuz Sk. N
+ o:2 Başakşehir/İSTANBUL.\nKurum: Başakşehir Belediyesi\nKaynak ilan:
+  https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=56828967
+ d40456ef8b33f6e63730dd3a001709e92aac2ea0c00f1167003b117d&IhaleId=f4160ccf
+ 3c4e4a316ad0c0f2dc13af32f53adc04130b2abde351340ea3c06950\nUZM Pusula ihal
+ e takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Toplantı Salonu (Kayabaşı Mah. 
+ Gazi Yaşargil Cad. 15 Temmuz Sok. No:2 BAŞAKŞEHİR / İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=568289
+ 67d40456ef8b33f6e63730dd3a001709e92aac2ea0c00f1167003b117d&IhaleId=f4160c
+ cf3c4e4a316ad0c0f2dc13af32f53adc04130b2abde351340ea3c06950
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:g-c7122f8d69ab1246@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261222T073000Z
+DTEND:20261222T083000Z
+SUMMARY:İhale · Toplu Konut İdaresi Başkanlığı (TOKİ) · TOKİ ars
+ a açık artırması: İstanbul'da 42 arsa (Başakşehir'de 7)
+DESCRIPTION:Başakşehir'deki arsalar: Mahmutbey 2474/K1\; Mahmutbey 2474/
+ K2\; Mahmutbey 2474/K3\; Mahmutbey 2474/K4 ve 3 arsa daha. Açık artırm
+ a birkaç gün sürer\; gösterilen tarih ilk oturumdur. İlçeler: Ataş
+ ehir\, Başakşehir\, Beylikdüzü\, Beşiktaş\, Esenyurt\, Kartal\, Kü
+ çükçekmece\, Silivri\, Çatalca\, Çekmeköy\, Şile.\nKurum: Toplu Ko
+ nut İdaresi Başkanlığı (TOKİ)\nKaynak ilan: https://www.toki.gov.tr
+ /haber/toki-65-ilde-883-arsayi-acik-artirmayla-satisa-sunuyor\nUZM Pusula
+  ihale takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:İlbank Sosyal Tesisleri Çamlıca\, Anadolu Bulvarı Yenimahalle
+ /ANKARA\, Halkalı Hizmet Binası Halkalı/İSTANBUL
+URL:https://www.toki.gov.tr/haber/toki-65-ilde-883-arsayi-acik-artirmayla-
+ satisa-sunuyor
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:97efb29a73413c4e@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261224T073000Z
+DTEND:20261224T083000Z
+SUMMARY:İhale · Başakşehir Belediyesi · 2027 YILI BELEDİYE YÖNETİM
+  BİLGİ SİSTEMİ YAZILIMLARI DESTEK\, GELİŞTİRME VE VERSİYON GÜNCE
+ LLEME HİZMET ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Bilgi İşlem Müdürlüğü) tarafı
+ ndan 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edilen 
+ hizmet alımı. İşin yapılacağı yer: Başakşehir Belediye Başkanl
+ ığı Bilgi İşlem Müdürlüğü (Kayabaşı Mh. Gazi Yaşargil Cd. 15
+  Temmuz Sk. No.2 Başakşehir / İSTANBUL).\nKurum: Başakşehir Belediye
+ si\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?
+ IdareId=f571baf82f441da2ddf63afb5f08aa0e5152fa827f20d5fe8d1d93cc8308ad35&
+ IhaleId=588120cc991f5ed6660df7bde02e7e37941cc054c2a5aeace8ecd7759d9f8f85\
+ nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilanı esas alı
+ n.
+LOCATION:Başakşehir Belediyesi İhale Toplantı Salonu (Kayabaşı Mah. 
+ Gazi Yaşargil Cad. 15 Temmuz Sok. No:2 BAŞAKŞEHİR / İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=f571ba
+ f82f441da2ddf63afb5f08aa0e5152fa827f20d5fe8d1d93cc8308ad35&IhaleId=588120
+ cc991f5ed6660df7bde02e7e37941cc054c2a5aeace8ecd7759d9f8f85
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a960a51209fc2513@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261230T080000Z
+DTEND:20261230T090000Z
+SUMMARY:İhale · İSTANBUL YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI 
+ · İstanbul İli Başakşehir İlçesi İkitelli-2 Mahallesi 1413 Ada 1 
+ Parsel Akif İnan Anadolu İmam Hatip Lisesi 2 Adet Halı Sa
+DESCRIPTION:İstanbul Yatırım İzleme ve Koordinasyon Başkanlığı tar
+ afından 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edi
+ len yapım işi. İşin yapılacağı yer: İstanbul İli Başakşehir İ
+ lçesi.\nKurum: İSTANBUL YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI\n
+ Kaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?Idar
+ eId=72d2e9c718b2d37e5fd14bc26dadaee0aea0a59dd4f5ab9583308571d9b9320e&Ihal
+ eId=9a97a862e0b4af3f9aa61ff6d01589fb810863bdc1d55009b9041c0d16cc0019\nUZM
+  Pusula ihale takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:İstanbul Valiliği Yatırım İzleme ve Koordinasyon Başkanlı
+ ğı 1 No.lu Toplantı Salonu Hırka-i Şerif Mah. Adnan Menderes (Vatan)
+  Bulvarı No:64 34091-Fatih/İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=72d2e9
+ c718b2d37e5fd14bc26dadaee0aea0a59dd4f5ab9583308571d9b9320e&IhaleId=9a97a8
+ 62e0b4af3f9aa61ff6d01589fb810863bdc1d55009b9041c0d16cc0019
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

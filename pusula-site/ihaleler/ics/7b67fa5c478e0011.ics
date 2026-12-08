@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:7b67fa5c478e0011@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261005T080000Z
+DTEND:20261005T090000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Kapalı Spor Tesisi Yapım İ
+ şi
+DESCRIPTION:Başakşehir Belediyesi (İşletme ve İştirakler Müdürlü
+ ğü) tarafından 4734 sayılı Kanun kapsamında açık ihale usulüyle 
+ ihale edilen yapım işi. İşin yapılacağı yer: Başakşehir/İstanbu
+ l. Sözleşme: SARSILMAZ TAAHHÜT YAPI GAYRİMENKUL İNŞAAT SANAYİ VE T
+ İCARET LİMİTED ŞİRKETİ ile 44.190.000 TL (2026-10-26).\nKurum: Baş
+ akşehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirB
+ akistaIhale.aspx?IdareId=4a887d70374bbf0c246cfada9bf2fabe5936ad989faf663e
+ 3f6d7a48538480d8&IhaleId=f4ed4e285d8e2668756fc362d8e446850f48afd59d4a2f28
+ a66ee7773d959d3e\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl
+  ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Salonu Kayabaşı Mah. Gazi Yaşar
+ gil Cad. 15 Temmuz Sk. No:2 34494 Başakşehir/İstanbul
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=4a887d
+ 70374bbf0c246cfada9bf2fabe5936ad989faf663e3f6d7a48538480d8&IhaleId=f4ed4e
+ 285d8e2668756fc362d8e446850f48afd59d4a2f28a66ee7773d959d3e
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

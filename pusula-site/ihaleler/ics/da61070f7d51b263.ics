@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:da61070f7d51b263@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260515T123000Z
+DTEND:20260515T133000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Tesislerde Kullanılmak Üzer
+ e İnşaat ve Mekanik Malzeme Alımı
+DESCRIPTION:Başakşehir Belediyesi (İşletme ve İştirakler Müdürlü
+ ğü) tarafından 4734 sayılı Kanun kapsamında pazarlık - pazarlık (
+ md 21 f) ihale usulüyle ihale edilen mal alımı. İşin yapılacağı y
+ er: Başakşehir/İstanbul. Sözleşme: SARSILMAZ TAAHHÜT YAPI GAYRİMEN
+ KUL İNŞAAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ ile 2.632.550 TL (2
+ 026-06-09).\nKurum: Başakşehir Belediyesi\nKaynak ilan: https://ekap.ki
+ k.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=1016de8af68bbad47575498f
+ 2404c24e0555b8ff2e8df298ac84c20ac905e276&IhaleId=05c095ed55e8b78d8c200b3d
+ 25153c439425e2f86ff0a8deafcef30102952fa6\nUZM Pusula ihale takvimi. Tarih
+  ve şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Salonu Kayabaşı Mah. Gazi Yaşar
+ gil Cad. 15 Temmuz Sk. No:2 34494 Başakşehir/İstanbul
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=1016de
+ 8af68bbad47575498f2404c24e0555b8ff2e8df298ac84c20ac905e276&IhaleId=05c095
+ ed55e8b78d8c200b3d25153c439425e2f86ff0a8deafcef30102952fa6
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

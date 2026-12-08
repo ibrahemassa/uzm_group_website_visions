@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:fd5814cde89ba21b@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260416T070000Z
+DTEND:20260416T080000Z
+SUMMARY:İhale · MİLLİ EĞİTİM BAKANLIĞI · İSTANBUL MEM 2026/4 GRU
+ P OKUL/KURUM ONARIM İŞİ (BAŞAKŞEHİR-EYÜPSULTAN 15 ADET)
+DESCRIPTION:Milli Eğitim Bakanlığı tarafından 4734 sayılı Kanun kap
+ samında açık ihale usulüyle ihale edilen yapım işi. İşin yapılac
+ ağı yer: Başakşehir TOKİ Ertuğrul Gazi AİHL\, Eyüpsultan Tantavi 
+ İlkokulu\, Alibeyköy Kız AİHL\, Gümüşsuyu İlkokulu\, Göktürk Al
+ i Rıza Özderici AL\, Gümüşsuyu Ortaokulu\, Asımın Nesli İHO\, Ba
+ şakşehir TOKİ Yunus Emre İlkokulu\, TOKİ Kayaşehir MTAL\, Başakşe
+ hir TOKİ Kayaşehir Mevlana İlkokulu\, Başakşehir TOKİ Kayaşehir AL
+ \, Başakşehir AL\, Başakşehir TOKİ Osmangazi İlkokulu\, Eyüpsultan
+  Göktürk Turgut Özal Ortaokulu\, Borsa İstanbul Ticaret MTAL. Sözle
+ şme: MNÇ TAAHHÜT İNŞAAT VE OTOMOTİV TİCARET SANAYİ LİMİTED Şİ
+ RKETİ ile 18.934.203\,94 TL (2026-05-11).\nKurum: MİLLİ EĞİTİM BAKA
+ NLIĞI\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.a
+ spx?IdareId=a5ba228c8dd7438ddd61e4c518f66ebdf9a175d21ed770d7aa8421a5c8ab0
+ c6b&IhaleId=54296c0db6eb619df393b3fc0b1ab382990ee0aeb5cec4f20228998fdc022
+ 0cd\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilanı esas 
+ alın.
+LOCATION:İl Millî Eğitim Müdürlüğü - Binbirdirek Mahallesi İmran 
+ Öktem Cad. No:1 Sultanahmet-Fatih/İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=a5ba22
+ 8c8dd7438ddd61e4c518f66ebdf9a175d21ed770d7aa8421a5c8ab0c6b&IhaleId=54296c
+ 0db6eb619df393b3fc0b1ab382990ee0aeb5cec4f20228998fdc0220cd
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

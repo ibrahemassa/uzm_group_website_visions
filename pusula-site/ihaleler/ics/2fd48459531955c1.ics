@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:2fd48459531955c1@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261207T073000Z
+DTEND:20261207T083000Z
+SUMMARY:İhale · Başakşehir Belediyesi · MUHTELİF ELEKTRONİK MALZEME
+  ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Bilgi İşlem Müdürlüğü) tarafı
+ ndan 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edilen 
+ mal alımı. İşin yapılacağı yer: Başakşehir Belediyesi Bilgi İş
+ lem Müdürlüğü (Kayabaşı Mahallesi Gazi Yaşargil Caddesi 15 Temmuz
+  Sokak No:2 Başakşehir/İSTANBUL). EKAP durumu: İhale Tekliflere Kapal
+ ı\, Teklifler Değerlendiriliyor.\nKurum: Başakşehir Belediyesi\nKayna
+ k ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=0
+ 5b6cbed5741cf62b995b4a307619ef5eb9640c27296501da08053f0fd8e2bea&IhaleId=8
+ 0abe284a04d146b9c16ccccedeafea4c16ea78026eef6ae22cd65cd33609aa6\nUZM Pusu
+ la ihale takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Toplantı Salonu (Kayabaşı Mah. 
+ Gazi Yaşargil Cad. 15 Temmuz Sok. No:2 BAŞAKŞEHİR / İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=05b6cb
+ ed5741cf62b995b4a307619ef5eb9640c27296501da08053f0fd8e2bea&IhaleId=80abe2
+ 84a04d146b9c16ccccedeafea4c16ea78026eef6ae22cd65cd33609aa6
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

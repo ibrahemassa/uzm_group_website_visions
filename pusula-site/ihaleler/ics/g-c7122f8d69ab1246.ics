@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:g-c7122f8d69ab1246@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261222T073000Z
+DTEND:20261222T083000Z
+SUMMARY:İhale · Toplu Konut İdaresi Başkanlığı (TOKİ) · TOKİ ars
+ a açık artırması: İstanbul'da 42 arsa (Başakşehir'de 7)
+DESCRIPTION:Başakşehir'deki arsalar: Mahmutbey 2474/K1\; Mahmutbey 2474/
+ K2\; Mahmutbey 2474/K3\; Mahmutbey 2474/K4 ve 3 arsa daha. Açık artırm
+ a birkaç gün sürer\; gösterilen tarih ilk oturumdur. İlçeler: Ataş
+ ehir\, Başakşehir\, Beylikdüzü\, Beşiktaş\, Esenyurt\, Kartal\, Kü
+ çükçekmece\, Silivri\, Çatalca\, Çekmeköy\, Şile.\nKurum: Toplu Ko
+ nut İdaresi Başkanlığı (TOKİ)\nKaynak ilan: https://www.toki.gov.tr
+ /haber/toki-65-ilde-883-arsayi-acik-artirmayla-satisa-sunuyor\nUZM Pusula
+  ihale takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:İlbank Sosyal Tesisleri Çamlıca\, Anadolu Bulvarı Yenimahalle
+ /ANKARA\, Halkalı Hizmet Binası Halkalı/İSTANBUL
+URL:https://www.toki.gov.tr/haber/toki-65-ilde-883-arsayi-acik-artirmayla-
+ satisa-sunuyor
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:4b93eadfadc28c31@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261211T070000Z
+DTEND:20261211T080000Z
+SUMMARY:İhale · Başakşehir Belediyesi · 2027 yılı Çeşitli Baskıl
+ ı İşler\, Duyuru ve Tanıtım Hizmetleri Alımı
+DESCRIPTION:Başakşehir Belediyesi (Basın Yayın ve Halkla İlişkiler M
+ üdürlüğü) tarafından 4734 sayılı Kanun kapsamında açık ihale u
+ sulüyle ihale edilen hizmet alımı. İşin yapılacağı yer: Başakşe
+ hir Belediyesi ilçe sınırları /İSTANBUL.\nKurum: Başakşehir Beledi
+ yesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.asp
+ x?IdareId=aec553fa002a0ac04fe1ba5c09ea828553e485cb5d62107300ef06a6de0da23
+ e&IhaleId=bac17d54f82c57deecc0b722e0145c88a8baaf042abb987dcb87d8251257564
+ 8\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilanı esas al
+ ın.
+LOCATION:Başakşehir Belediyesi Belediye Toplantı Salonu Kayabaşı Maha
+ llesi 15 Temmuz Sokak No:2 Başakşehir/ İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=aec553
+ fa002a0ac04fe1ba5c09ea828553e485cb5d62107300ef06a6de0da23e&IhaleId=bac17d
+ 54f82c57deecc0b722e0145c88a8baaf042abb987dcb87d82512575648
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

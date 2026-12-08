@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:b660e16e34d9fb65@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260115T070000Z
+DTEND:20260115T080000Z
+SUMMARY:İhale · Başakşehir Belediyesi · DİJİTAL GÖSTERİ MERKEZİ 
+ YERİ KİRAYA VERİLMESİ İŞİ İHALE EDİLECEKTİR
+DESCRIPTION:Millet Kıraathanesi içerisinde dijital gösteri merkezi yeri
+  kiraya verilmesi işi (Başakşehir\, Kayabaşı Mahallesi\, 982 ada 4 p
+ arsel)\; alan 2.559\,09 m². 2886 sayılı Kanun 35/a (kapalı teklif usu
+ lü) ile ihale edilir. Muhammen bedel (aylık): 1.000.000\,00TL+KDV veya 
+ Aylık ciro 10.000.000\,00TL yi aştığı takdirde aylık cironun %20 si
+ \; geçici teminat 360.000 TL\; süre 5+5 Yıl.\nKurum: Başakşehir Bele
+ diyesi\nGeçici teminat: 360.000 TL\nKaynak ilan: https://www.resmigazete
+ .gov.tr/ilanlar/eskiilanlar/2026/01/20260104-3-1.pdf\nUZM Pusula ihale ta
+ kvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediye Başkanlığı\, Belediye Encümen Salonu\,
+  Kayabaşı Mahallesi\, Gazi Yaşargil Caddesi\, 15 Temmuz Sokak\, No:2 B
+ aşakşehir/İSTANBUL
+URL:https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/01/20260104-3-
+ 1.pdf
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

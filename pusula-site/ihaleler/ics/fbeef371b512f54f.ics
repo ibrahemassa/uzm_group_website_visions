@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:fbeef371b512f54f@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260901T123000Z
+DTEND:20260901T133000Z
+SUMMARY:İhale · MİLLİ EĞİTİM BAKANLIĞI · 2026-2027 EĞİTİM VE 
+ ÖĞRETİM YILI İSTANBUL İLİ BAŞAKŞEHİR İLÇE MİLLİ EĞİTİM M
+ ÜDÜRLÜĞÜ TAŞIMA KAPSAMINA ALINAN ÖZEL EĞİTİM
+DESCRIPTION:Milli Eğitim Bakanlığı tarafından 4734 sayılı Kanun kap
+ samında pazarlık - pazarlık (md 21 b) ihale usulüyle ihale edilen hiz
+ met alımı. İşin yapılacağı yer: Teknik Şartnamede Yer Alan Özel 
+ Eğitim Taşıma Kapsamındaki Taşıma Merkezi Okullar. Sözleşme: HAZA
+ L OTOMASYON TEMİZLİK GIDA İNŞAAT PETROL NAKLİYE SANAYİ VE TİCARET 
+ LİMİTED ŞİRKETİ ile 6.272.064 TL (2026-09-17)\; HAZAL OTOMASYON TEM
+ İZLİK GIDA İNŞAAT PETROL NAKLİYE SANAYİ VE TİCARET LİMİTED ŞİR
+ KETİ ile 8.219.952 TL (2026-09-17)\; ENS ATIK YÖNETİMİ TEMİZLİK TA
+ ŞIMACILIK GIDA VE SANAYİ TİCARET LİMİTED ŞİRKETİ ile 6.050.090\,2
+ 0 TL (2026-09-17).\nKurum: MİLLİ EĞİTİM BAKANLIĞI\nKaynak ilan: htt
+ ps://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=a797a767fdcc
+ 368c19d764b8021e122f45e74b993b542c35be2821cb44c17926&IhaleId=f83a89e0566a
+ 9162cef9c0e99ac63252db971d0916031fec7f7a0166e710451f\nUZM Pusula ihale ta
+ kvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:BAŞAKŞEHİR İLÇE MİLLİ EĞİTİM MÜDÜRLÜĞÜ TOPLANTI SA
+ LONU
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=a797a7
+ 67fdcc368c19d764b8021e122f45e74b993b542c35be2821cb44c17926&IhaleId=f83a89
+ e0566a9162cef9c0e99ac63252db971d0916031fec7f7a0166e710451f
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

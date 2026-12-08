@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:681364601fcf0fb3@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20251223T080000Z
+DTEND:20251223T090000Z
+SUMMARY:İhale · Başakşehir Belediyesi · 2026 YILI GENÇLİK KAMPI VE 
+ SPORTİF ORGANİZASYONLAR HİZMETİ ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Gençlik ve Spor Hizmetleri Müdürl
+ üğü) tarafından 4734 sayılı Kanun kapsamında açık ihale usulüyl
+ e ihale edilen hizmet alımı. İşin yapılacağı yer: Başakşehir Bel
+ ediyesi ilçe sınırları /İSTANBUL. EKAP durumu: İhale İptal Edilmi
+ ş.\nKurum: Başakşehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr
+ /EKAP/Ortak/BirBakistaIhale.aspx?IdareId=a96047b39c2e53fb80cb85445dc89a3c
+ 36c3af6a2a303dfc1c9bc5e3866dc618&IhaleId=3c6058ac43208d9b9c0296c2b94c9e66
+ 882a7def12c29cb0ee1a844bbd73b1ba\nUZM Pusula ihale takvimi. Tarih ve şar
+ tlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi Belediye Toplantı Salonu Kayabaşı Maha
+ llesi 15 Temmuz Sokak No:2 Başakşehir/ İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=a96047
+ b39c2e53fb80cb85445dc89a3c36c3af6a2a303dfc1c9bc5e3866dc618&IhaleId=3c6058
+ ac43208d9b9c0296c2b94c9e66882a7def12c29cb0ee1a844bbd73b1ba
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

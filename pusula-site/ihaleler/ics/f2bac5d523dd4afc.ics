@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:f2bac5d523dd4afc@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261030T140000Z
+DTEND:20261030T150000Z
+SUMMARY:İhale · Başakşehir Belediyesi · 2026 yılı Belediye Hizmet v
+ e Yatırımlarının Pekiştirilmesine Yönelik Analiz ve Raporlama Hizme
+ ti Alımı
+DESCRIPTION:Başakşehir Belediyesi (Basın Yayın ve Halkla İlişkiler M
+ üdürlüğü) tarafından 4734 sayılı Kanun kapsamında pazarlık - pa
+ zarlık (md 21 f) ihale usulüyle ihale edilen hizmet alımı. İşin yap
+ ılacağı yer: Başakşehir Belediye Başkanlığı - Basın Yayın ve H
+ alkla İlişkiler Müdürlüğü. Sözleşme: RNK PRODİKSİYON REKLAM İ
+ NŞAAT TURİZM GIDA SANAYİ VE TİCARET LİMİTED ŞİRKETİ ile 3.190.00
+ 0 TL (2026-11-18).\nKurum: Başakşehir Belediyesi\nKaynak ilan: https://
+ ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=80fbf08e0e487f2e3
+ 35f427664ae59bf9e87c625f24bb02f01d79bc1a1865b4a&IhaleId=b5d2368194c00c651
+ 3a65b5d7ab8507c49fc853cb364bfb229e37f1859dd74ed\nUZM Pusula ihale takvimi
+ . Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi Toplantı Salonu
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=80fbf0
+ 8e0e487f2e335f427664ae59bf9e87c625f24bb02f01d79bc1a1865b4a&IhaleId=b5d236
+ 8194c00c6513a65b5d7ab8507c49fc853cb364bfb229e37f1859dd74ed
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

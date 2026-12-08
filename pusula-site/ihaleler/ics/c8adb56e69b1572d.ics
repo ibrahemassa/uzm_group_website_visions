@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:c8adb56e69b1572d@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260313T133000Z
+DTEND:20260313T143000Z
+SUMMARY:İhale · Başakşehir Belediyesi · 2026 Yılı Belediye Hizmet v
+ e Yatırımlarının Pekiştirilmesine Yönelik Analiz ve Raporlama Hizme
+ ti Alımı
+DESCRIPTION:Başakşehir Belediyesi (Basın Yayın ve Halkla İlişkiler M
+ üdürlüğü) tarafından 4734 sayılı Kanun kapsamında pazarlık - pa
+ zarlık (md 21 f) ihale usulüyle ihale edilen hizmet alımı. İşin yap
+ ılacağı yer: Başakşehir Belediye Başkanlığı - Basın Yayın ve H
+ alkla İlişkiler Müdürlüğü. Sözleşme: ELVAN REKLAM MİMARLIK İN
+ ŞAAT SANAYİ TİCARET ANONİM ŞİRKETİ ile 3.200.000 TL (2026-03-30).\
+ nKurum: Başakşehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKA
+ P/Ortak/BirBakistaIhale.aspx?IdareId=361f4ac759f706346bc40bf71f80a658bbcb
+ 21277cfe210fc5be89c7cc83d8f0&IhaleId=75bea99686b2b79830f423dd5a6765b5e3dd
+ a2caf594e983c24ee470c1227ca8\nUZM Pusula ihale takvimi. Tarih ve şartlar
+  için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi Toplantı Salonu
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=361f4a
+ c759f706346bc40bf71f80a658bbcb21277cfe210fc5be89c7cc83d8f0&IhaleId=75bea9
+ 9686b2b79830f423dd5a6765b5e3dda2caf594e983c24ee470c1227ca8
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

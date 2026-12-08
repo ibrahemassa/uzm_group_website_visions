@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:g-7a198358e6c22df2@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260929T073000Z
+DTEND:20260929T083000Z
+SUMMARY:İhale · Toplu Konut İdaresi Başkanlığı (TOKİ) · TOKİ ars
+ a açık artırması: İstanbul'da 3 arsa (Başakşehir'de 1)
+DESCRIPTION:Başakşehir'deki arsalar: Kayabaşı 1917/10. Açık artırma
+  birkaç gün sürer\; gösterilen tarih ilk oturumdur. İlçeler: Avcıl
+ ar\, Başakşehir\, Silivri.\nKurum: Toplu Konut İdaresi Başkanlığı 
+ (TOKİ)\nKaynak ilan: https://www.toki.gov.tr/haber/toki-47-ilde-405-arsa
+ yi-acik-artirmayla-satacak\nUZM Pusula ihale takvimi. Tarih ve şartlar i
+ çin asıl ilanı esas alın.
+LOCATION:Bilkent Otel Bilkent-Çankaya/ANKARA\, Halkalı Hizmet Binası Ha
+ lkalı/İSTANBUL
+URL:https://www.toki.gov.tr/haber/toki-47-ilde-405-arsayi-acik-artirmayla-
+ satacak
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

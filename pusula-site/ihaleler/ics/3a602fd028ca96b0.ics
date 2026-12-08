@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:3a602fd028ca96b0@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260818T070000Z
+DTEND:20260818T080000Z
+SUMMARY:İhale · MİLLİ EĞİTİM BAKANLIĞI · 2026-2027 EĞİTİM VE 
+ ÖĞRETİM YILI İSTANBUL İLİ BAŞAKŞEHİR İLÇE MİLLİ EĞİTİM M
+ ÜDÜRLÜĞÜ TAŞIMA KAPSAMINA ALINAN ÖZEL EĞİTİM
+DESCRIPTION:Milli Eğitim Bakanlığı tarafından 4734 sayılı Kanun kap
+ samında açık ihale usulüyle ihale edilen hizmet alımı. İşin yapı
+ lacağı yer: Teknik Şartnamede Yer Alan Özel Eğitim Taşıma Kapsamı
+ ndaki Taşıma Merkezi Okullar. EKAP durumu: İhale İptal Edilmiş.\nKur
+ um: MİLLİ EĞİTİM BAKANLIĞI\nKaynak ilan: https://ekap.kik.gov.tr/EK
+ AP/Ortak/BirBakistaIhale.aspx?IdareId=7e4b1f6ed8a95fc28ae41270e5f63e135ec
+ 770d2248e2f7d274e4112e9e6dd95&IhaleId=b307c35f96c445da70cbc9d483533028e9c
+ 1e699ae99f960760498c57fa84e46\nUZM Pusula ihale takvimi. Tarih ve şartla
+ r için asıl ilanı esas alın.
+LOCATION:BAŞAKŞEHİR İLÇE MİLLİ EĞİTİM MÜDÜRLÜĞÜ TOPLANTI SA
+ LONU
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=7e4b1f
+ 6ed8a95fc28ae41270e5f63e135ec770d2248e2f7d274e4112e9e6dd95&IhaleId=b307c3
+ 5f96c445da70cbc9d483533028e9c1e699ae99f960760498c57fa84e46
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

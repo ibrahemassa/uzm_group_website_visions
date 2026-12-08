@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:13b8d89d63dfbf4d@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20251223T073000Z
+DTEND:20251223T083000Z
+SUMMARY:İhale · Başakşehir Belediyesi · 2026 YILI İŞ SÜREKLİLİĞ
+ İ ODAKLI YAZILIM VE DONANIM BAKIM HİZMET ALIMI
+DESCRIPTION:Başakşehir Belediyesi (İnovasyon ve Teknoloji Müdürlüğ
+ ü) tarafından 4734 sayılı Kanun kapsamında açık ihale usulüyle ih
+ ale edilen hizmet alımı. İşin yapılacağı yer: Başakşehir Belediy
+ esi İnovasyon ve Teknoloji Müdürlüğü (Kayabaşı Mh. Gazi Yaşargil
+  Cd. 15 Temmuz Sk. No:2 Başakşehir/İSTANBUL. Sözleşme: ANADOLUNET D
+ İJİTAL YAPI SERVİSLERİ ANONİM ŞİRKETİ ile 28.056.000 TL (2026-01-
+ 06).\nKurum: Başakşehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.t
+ r/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=189c0dfa41f0ea19760be48ec585bab
+ a64391f8ad075dedc0bb93a40623fd19d&IhaleId=899b094f865101c8203003d83beff81
+ b8db1ec55207a7c3efae66d7e61d08534\nUZM Pusula ihale takvimi. Tarih ve şa
+ rtlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Toplantı Salonu (Kayabaşı Mah. 
+ Gazi Yaşargil Cad. 15 Temmuz Sok. No:2 BAŞAKŞEHİR / İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=189c0d
+ fa41f0ea19760be48ec585baba64391f8ad075dedc0bb93a40623fd19d&IhaleId=899b09
+ 4f865101c8203003d83beff81b8db1ec55207a7c3efae66d7e61d08534
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

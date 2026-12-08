@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:79962be42aba6d41@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260821T070000Z
+DTEND:20260821T080000Z
+SUMMARY:İhale · İstanbul Büyükşehir Belediyesi · Başakşehir Kayab
+ aşı İtfaiye İstasyonu İnşaatı
+DESCRIPTION:İstanbul Büyükşehir Belediyesi (Yapı İşleri Şube Müd
+ ürlüğü) tarafından 4734 sayılı Kanun kapsamında açık ihale usul
+ üyle ihale edilen yapım işi. İşin yapılacağı yer: Başakşehir. S
+ özleşme: TEKNİK YAPI TAAHHÜT İNŞAAT SANAYİ VE TİCARET LİMİTED 
+ ŞİRKETİ ile 313.000.000 TL (2026-11-12).\nKurum: İstanbul Büyükşeh
+ ir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakista
+ Ihale.aspx?IdareId=4cbfef3d82b64d74bad0c7eef421d79aef2734e32755defb5c58da
+ ccc46ae2ad&IhaleId=5cafa83aa70c6d7f22228e450912650642bcddad4a5e91a1d25a0d
+ a2494a5472\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilan
+ ı esas alın.
+LOCATION:İstanbul Büyükşehir Belediyesi Hizmet Binası İhale İşleri
+  Şube Müdürlüğü\, İhale Salonu Osmaniye Mah. Çobançeşme Koşuyo
+ lu Bulvarı No:5 Kat:4 Bakırköy/İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=4cbfef
+ 3d82b64d74bad0c7eef421d79aef2734e32755defb5c58daccc46ae2ad&IhaleId=5cafa8
+ 3aa70c6d7f22228e450912650642bcddad4a5e91a1d25a0da2494a5472
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

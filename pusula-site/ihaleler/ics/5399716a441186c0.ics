@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:5399716a441186c0@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260729T133000Z
+DTEND:20260729T143000Z
+SUMMARY:İhale · GENÇLİK VE SPOR BAKANLIĞI · İstanbul İli Başakşe
+ hir İlçesi\, İkitelli Mahallesi\, 0 Ada 6226 Parsel Sayılı Taşınma
+ z Alanına Olimpiyat Parkı\, Atletizm 
+DESCRIPTION:Gençlik ve Spor Bakanlığı tarafından 4734 sayılı Kanun 
+ kapsamında pazarlık - pazarlık (md 21 b) ihale usulüyle ihale edilen 
+ yapım işi. İşin yapılacağı yer: İstanbul İli Başakşehir İlçe
+ si\, İkitelli Mahallesi\, 0 Ada 6226 Parsel Sayılı Taşınmaz Alanı. 
+ Sözleşme: NOVENS İNŞAAT TİCARET LİMİTED ŞİRKETİ\, ÖZBAL İNŞA
+ AT ELEKTRİK TEMİZLİK TURİZM VE ORMAN ÜRÜNLERİ SANAYİ VE TİCARET 
+ LİMİTED ŞİRKETİ ile 4.490.000.000 TL (2026-08-06).\nKurum: GENÇLİK
+  VE SPOR BAKANLIĞI\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirB
+ akistaIhale.aspx?IdareId=ff6d05d2680fc3f308fa2e893bf12b88bb19c4bf6b426315
+ 678105f67b9dde01&IhaleId=a5eadbf1a9c8658df6e09d0cd03df717cb2f79be2eec1f4e
+ 788184032db18ea7\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl
+  ilanı esas alın.
+LOCATION:İstanbul Gençlik ve Spor İl Müdürlüğü İkinci Kat İhale 
+ Odası
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=ff6d05
+ d2680fc3f308fa2e893bf12b88bb19c4bf6b426315678105f67b9dde01&IhaleId=a5eadb
+ f1a9c8658df6e09d0cd03df717cb2f79be2eec1f4e788184032db18ea7
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

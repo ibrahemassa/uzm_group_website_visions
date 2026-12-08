@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:debd71e2c5da3579@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260716T070000Z
+DTEND:20260716T080000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Kat Kutusu ve Ambalaj Atıkla
+ rı Toplama Kutusu
+DESCRIPTION:Başakşehir Belediyesi (Çevre Koruma ve Kontrol Müdürlüğ
+ ü) tarafından 4734 sayılı Kanun kapsamında açık ihale usulüyle ih
+ ale edilen mal alımı. İşin yapılacağı yer: Başakşehir Belediyesi
+  Ek Hizmet Binası Çevre Koruma ve Kontrol Müdürlüğü Deposu Başak
+ şehir Mahallesi Polatkan Sokak No:9/D 34480 Başakşehir/İstanbul. Söz
+ leşme: MEF PLASTİK AMBALAJ ELEKTRONİK SANAYİ VE TİCARET LİMİTED Ş
+ İRKETİ ile 5.255.000 TL (2026-08-14).\nKurum: Başakşehir Belediyesi\n
+ Kaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?Idar
+ eId=be6f1fd5e1a1554f8b8b54ea1977614922bcbaa3b97bdbe3a967a99122215274&Ihal
+ eId=112f65120ee582f73e2badc2167499164f7f097e98a26059f8914d05f10d408f\nUZM
+  Pusula ihale takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi Kayabaşı Mahallesi 15 Temmuz Sokak No:2
+  34494 Başakşehir/İstanbul Belediye İhale Toplantı Salonu
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=be6f1f
+ d5e1a1554f8b8b54ea1977614922bcbaa3b97bdbe3a967a99122215274&IhaleId=112f65
+ 120ee582f73e2badc2167499164f7f097e98a26059f8914d05f10d408f
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

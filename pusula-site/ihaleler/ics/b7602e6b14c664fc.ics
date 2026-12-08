@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:b7602e6b14c664fc@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260902T073000Z
+DTEND:20260902T083000Z
+SUMMARY:İhale · Başakşehir Belediyesi · GÖREV TAKİP VE YAPAY ZEKA Y
+ AZILIMLARI HİZMET ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Bilgi İşlem Müdürlüğü) tarafı
+ ndan 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edilen 
+ hizmet alımı. İşin yapılacağı yer: Başakşehir Belediyesi Bilgi 
+ İşlem Müdürlüğü (Kayabaşı Mh. Gazi Yaşargil Cd. 15 Temmuz Sk. N
+ o:2 Başakşehir/İSTANBUL). Sözleşme: APHEL YAZILIM ANONİM ŞİRKETİ
+  ile 6.090.000 TL (2026-09-17).\nKurum: Başakşehir Belediyesi\nKaynak i
+ lan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=821b
+ c0d55656a453ffab143c88c2ecd939f95260813bb231f0f57dcd8be11516&IhaleId=b4e9
+ c8e6a706ba60ffb4cc6c604a4b44be72787abd6ba75ca82b4c874b5092e4\nUZM Pusula 
+ ihale takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Toplantı Salonu (Kayabaşı Mah. 
+ Gazi Yaşargil Cad. 15 Temmuz Sok. No:2 BAŞAKŞEHİR / İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=821bc0
+ d55656a453ffab143c88c2ecd939f95260813bb231f0f57dcd8be11516&IhaleId=b4e9c8
+ e6a706ba60ffb4cc6c604a4b44be72787abd6ba75ca82b4c874b5092e4
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:5405c3dc48331997@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261209T073000Z
+DTEND:20261209T083000Z
+SUMMARY:İhale · Toplu Konut İdaresi Başkanlığı (TOKİ) · İstanbul
+  İli\, Arnavutköy İlçesi Sazlıbosna Mahallesi 19. Bölge 1. Etap 909
+  Adet Konut İnşaatı İle Altyapı Ve Çevre Düzen
+DESCRIPTION:Tünel Kalıp Sistemiyle 909 Adet Konut İnşaatı İle Altyap
+ ı Ve Çevre Düzenlemesi İşi. 4734 sayılı Kamu İhale Kanununun 19 u
+ ncu maddesine göre açık ihale usulü ile ihale ediliyor\; teklifler EK
+ AP üzerinden alınır. Süre: Yer tesliminden itibaren 650 (AltıYüzEll
+ i) takvim günüdür.\nKurum: Toplu Konut İdaresi Başkanlığı (TOKİ)
+ \nKaynak ilan: https://www.toki.gov.tr/ihale-tarihleri/14883\nUZM Pusula 
+ ihale takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:Toplu Konut İdaresi Başkanlığı (Toki) - Toplantı Salonu
+URL:https://www.toki.gov.tr/ihale-tarihleri/14883
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

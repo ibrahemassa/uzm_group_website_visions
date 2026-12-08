@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:be44a11ffd10c3c2@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260827T073000Z
+DTEND:20260827T083000Z
+SUMMARY:İhale · MİLLİ EĞİTİM BAKANLIĞI · 2026-2027 EĞİTİM ÖĞ
+ RETİM YILINDA MİLLİ EĞİTİM BAKANLIĞINCA BAŞAKŞEHİRDEKİ ÖZEL V
+ E RESMİ OKULLARA GÖNDERİLECEK OLAN ÜCRET
+DESCRIPTION:Milli Eğitim Bakanlığı tarafından 4734 sayılı Kanun kap
+ samında pazarlık - pazarlık (md 21 f) ihale usulüyle ihale edilen hiz
+ met alımı. İşin yapılacağı yer: BAŞAKŞEHİR İLÇE MİLLİ EĞİ
+ TİM MÜDÜRLÜĞÜNE BAĞLI RESMİ - ÖZEL OKULLAR. Sözleşme: SK GRUP 
+ TAŞIMACILIK TİCARET LİMİTED ŞİRKETİ ile 3.009.946\,24 TL (2026-09-
+ 16).\nKurum: MİLLİ EĞİTİM BAKANLIĞI\nKaynak ilan: https://ekap.kik.
+ gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=f14cf66915a88962f3c71ccebb
+ 9021846c0ab0e03b2b61bc7e23481198ec057d&IhaleId=fdad0a804075014722e56ff490
+ 9293f98b57a5fe7949a51145c27544b71b8645\nUZM Pusula ihale takvimi. Tarih v
+ e şartlar için asıl ilanı esas alın.
+LOCATION:BAŞAKŞEHİR İLÇE MİLLİ EĞİTİM MÜDÜRLÜĞÜ TOPLANTI SA
+ LONU
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=f14cf6
+ 6915a88962f3c71ccebb9021846c0ab0e03b2b61bc7e23481198ec057d&IhaleId=fdad0a
+ 804075014722e56ff4909293f98b57a5fe7949a51145c27544b71b8645
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

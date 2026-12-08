@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:1bddb8dd8350d047@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261006T070000Z
+DTEND:20261006T080000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Taziye Evi ve 4-6 Yaş Kur’
+ an Kursu Yapımı
+DESCRIPTION:Başakşehir Belediyesi (Fen İşleri Müdürlüğü) tarafın
+ dan 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edilen y
+ apım işi. İşin yapılacağı yer: Başakşehir/İstanbul. Sözleşme:
+  ER-KA MÜHENDİSLİK MÜTEAHHİTLİK TURİZM TİCARET LİMİTED ŞİRKET
+ İ ile 64.144.000 TL (2026-11-04)\; SARSILMAZ TAAHHÜT YAPI GAYRİMENKUL 
+ İNŞAAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ ile 49.200.000 TL (2026
+ -11-02).\nKurum: Başakşehir Belediyesi\nKaynak ilan: https://ekap.kik.g
+ ov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=c38469e8322f6f74199119c846f
+ 82ceea8742acf4c42311a901943abf7555368&IhaleId=cc9b73b39684fe87e88795b7135
+ 894fb12ef44960f5842f73d09922680e0c9e0\nUZM Pusula ihale takvimi. Tarih ve
+  şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Salonu Kayabaşı Mah. Gazi Yaşar
+ gil Cad. 15 Temmuz Sk. No:2 34494 Başakşehir/İstanbul
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=c38469
+ e8322f6f74199119c846f82ceea8742acf4c42311a901943abf7555368&IhaleId=cc9b73
+ b39684fe87e88795b7135894fb12ef44960f5842f73d09922680e0c9e0
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

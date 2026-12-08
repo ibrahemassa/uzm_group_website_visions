@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:2a52f2b7da504e39@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260724T080000Z
+DTEND:20260724T090000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Bitki ve Muhtelif Peyzaj Malz
+ emeleri Alımı
+DESCRIPTION:Başakşehir Belediyesi (Park ve Bahçeler Müdürlüğü) tar
+ afından 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edi
+ len mal alımı. İşin yapılacağı yer: Park ve Bahçeler Müdürlüğ
+ ü depoları ile ilçe sınırları dahilinde idarenin belirleyeceği di
+ ğer teslim noktalarına gerçekleştirilecektir. Sözleşme: DURUSU FİD
+ ANCILIK PEYZAJ İNŞAAT VE DIŞ TİCARET LİMİTED ŞİRKETİ ile 29.857.
+ 450 TL (2026-08-20).\nKurum: Başakşehir Belediyesi\nKaynak ilan: https:
+ //ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=d8256c15c408d96
+ 53a797a57cfa5ae35b5f2f66bd49525814697faea8f4b2e3b&IhaleId=ad38af34626d168
+ b67e62f57f35bb807964a2a6ec0d876b739c361741b4409f8\nUZM Pusula ihale takvi
+ mi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:İhale Toplantı Salonu (Kayabaşı Mh. Gazi Yaşargil Cd. 15 Tem
+ muz Sk. No:2 Başakşehir / İSTANBUL)
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=d8256c
+ 15c408d9653a797a57cfa5ae35b5f2f66bd49525814697faea8f4b2e3b&IhaleId=ad38af
+ 34626d168b67e62f57f35bb807964a2a6ec0d876b739c361741b4409f8
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

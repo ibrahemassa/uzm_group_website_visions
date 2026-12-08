@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:189eb340ca695993@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261109T080000Z
+DTEND:20261109T090000Z
+SUMMARY:İhale · Toplu Konut İdaresi Başkanlığı (TOKİ) · İstanbul
+  İli Arnavutköy İlçesi Sazlıbosna Mevki 25. Bölge 1. Etap 569 Adet 
+ Konut (+4 kd)\, 12 Adet Dükkan\, 1 Adet 24 Ders
+DESCRIPTION:İstanbul İli Arnavutköy İlçesi Sazlıbosna Mevki 25. Böl
+ ge 1. Etap 569 Adet Konut (+4 kd)\, 12 Adet Dükkan\, 1 Adet 24 Derslikli
+  İlkokul\, 1 Adet Aile Sağlığı Merkezi ve 1 Adet Cami İnşaatları 
+ İle Altyapı ve Çevre Düzenlemesi İşi. TOKİ listesine göre ihale y
+ apıldı\, teklifler değerlendirme aşamasında.\nKurum: Toplu Konut İd
+ aresi Başkanlığı (TOKİ)\nKaynak ilan: https://www.toki.gov.tr/degerl
+ endirme-asamasindaki-ihaleler\nUZM Pusula ihale takvimi. Tarih ve şartla
+ r için asıl ilanı esas alın.
+URL:https://www.toki.gov.tr/degerlendirme-asamasindaki-ihaleler
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

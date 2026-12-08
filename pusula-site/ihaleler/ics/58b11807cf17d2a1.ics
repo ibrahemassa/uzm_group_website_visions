@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:58b11807cf17d2a1@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260907T090000Z
+DTEND:20260907T100000Z
+SUMMARY:İhale · Başakşehir Belediyesi · GENÇLİK\, SPOR VE KÜLTÜR 
+ SANAT ETKİNLİKLERİ HİZMETİ ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Gençlik ve Spor Hizmetleri Müdürl
+ üğü) tarafından 4734 sayılı Kanun kapsamında açık ihale usulüyl
+ e ihale edilen hizmet alımı. İşin yapılacağı yer: Başakşehir Bel
+ ediyesi ilçe sınırları /İSTANBUL. Sözleşme: ELVAN REKLAM MİMARLIK
+  İNŞAAT SANAYİ TİCARET ANONİM ŞİRKETİ ile 55.611.450 TL (2026-09-
+ 23).\nKurum: Başakşehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.t
+ r/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=4d69f960051467caec3f75ae2114bfa
+ 70fea78e3f89dfbfe35a3178939a30655&IhaleId=5364d2a17f800ecddc591359f9dca40
+ 0524e2a2f4c7850d833932317228be57f\nUZM Pusula ihale takvimi. Tarih ve şa
+ rtlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi Belediye Toplantı Salonu Kayabaşı Maha
+ llesi 15 Temmuz Sokak No:2 Başakşehir/ İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=4d69f9
+ 60051467caec3f75ae2114bfa70fea78e3f89dfbfe35a3178939a30655&IhaleId=5364d2
+ a17f800ecddc591359f9dca400524e2a2f4c7850d833932317228be57f
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

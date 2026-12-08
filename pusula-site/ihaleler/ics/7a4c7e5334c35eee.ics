@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:7a4c7e5334c35eee@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260721T080000Z
+DTEND:20260721T090000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Baskılı Duvar Saati Alımı
+DESCRIPTION:Başakşehir Belediyesi (Basın Yayın ve Halkla İlişkiler M
+ üdürlüğü) tarafından 4734 sayılı Kanun kapsamında pazarlık - pa
+ zarlık (md 21 f) ihale usulüyle ihale edilen mal alımı. İşin yapıl
+ acağı yer: Başakşehir Belediye Başkanlığı-Basın Yayın ve Halkla
+  İlişkiler Müdürlüğü deposu. Sözleşme: RNK PRODİKSİYON REKLAM 
+ İNŞAAT TURİZM GIDA SANAYİ VE TİCARET LİMİTED ŞİRKETİ ile 3.000.
+ 000 TL (2026-08-06).\nKurum: Başakşehir Belediyesi\nKaynak ilan: https:
+ //ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=bbc22b78bcd55bb
+ 24a25674cf97531e7e8b1f8cb7602e9e0ccffbe0ca5a6b623&IhaleId=1769ffc87a0e0c3
+ 6055399131299e4d9f6c6e6c5062550c54a044ffc3e63ecc5\nUZM Pusula ihale takvi
+ mi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi Toplantı Salonu -Kayabaşı Mahallesi 15
+  Temmuz Sokak No:2 Başakşehir Merkez Camii Yanı 34494 Başakşehir/İS
+ TANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=bbc22b
+ 78bcd55bb24a25674cf97531e7e8b1f8cb7602e9e0ccffbe0ca5a6b623&IhaleId=1769ff
+ c87a0e0c36055399131299e4d9f6c6e6c5062550c54a044ffc3e63ecc5
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

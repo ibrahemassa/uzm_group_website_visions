@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:738a71b4ae3a8477@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261222T073000Z
+DTEND:20261222T083000Z
+SUMMARY:İhale · Başakşehir Belediyesi · 2027 YILI İŞ SÜREKLİLİĞ
+ İ ODAKLI YAZILIM VE DONANIM BAKIM HİZMET ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Bilgi İşlem Müdürlüğü) tarafı
+ ndan 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edilen 
+ hizmet alımı. İşin yapılacağı yer: Başakşehir Belediyesi Bilgi 
+ İşlem Müdürlüğü (Kayabaşı Mh. Gazi Yaşargil Cd. 15 Temmuz Sk. N
+ o:2 Başakşehir/İSTANBUL.\nKurum: Başakşehir Belediyesi\nKaynak ilan:
+  https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=56828967
+ d40456ef8b33f6e63730dd3a001709e92aac2ea0c00f1167003b117d&IhaleId=f4160ccf
+ 3c4e4a316ad0c0f2dc13af32f53adc04130b2abde351340ea3c06950\nUZM Pusula ihal
+ e takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Toplantı Salonu (Kayabaşı Mah. 
+ Gazi Yaşargil Cad. 15 Temmuz Sok. No:2 BAŞAKŞEHİR / İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=568289
+ 67d40456ef8b33f6e63730dd3a001709e92aac2ea0c00f1167003b117d&IhaleId=f4160c
+ cf3c4e4a316ad0c0f2dc13af32f53adc04130b2abde351340ea3c06950
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

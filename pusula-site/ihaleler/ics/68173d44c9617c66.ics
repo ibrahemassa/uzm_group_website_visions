@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:68173d44c9617c66@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260512T073000Z
+DTEND:20260512T083000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Aktif Harmonik Filtre Cihazı
+  ve Ekipmanları Temini ve Devreye Alınması
+DESCRIPTION:Başakşehir Belediyesi (İşletme ve İştirakler Müdürlü
+ ğü) tarafından 4734 sayılı Kanun kapsamında açık ihale usulüyle 
+ ihale edilen yapım işi. İşin yapılacağı yer: Başakşehir/İstanbu
+ l. Sözleşme: GAYE TAAHHÜT ELEKTRİK MÜHENDİSLİK MİMARLIK MÜTEAHH
+ İDLİK SANAYİ VE TİCARET LİMİTED ŞİRKETİ ile 5.625.900 TL (2026-0
+ 6-08).\nKurum: Başakşehir Belediyesi\nKaynak ilan: https://ekap.kik.gov
+ .tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=7f85b525f40b23d42e02f4c2ccdae
+ 9224e9620814f62da5d957ac28185f5e42e&IhaleId=5b4f474b3ce75ff9f31583069d717
+ 21e68f547965d3a14350b991ce8c36a8c79\nUZM Pusula ihale takvimi. Tarih ve 
+ şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Salonu Kayabaşı Mah. Gazi Yaşar
+ gil Cad. 15 Temmuz Sk. No:2 34494 Başakşehir/İstanbul
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=7f85b5
+ 25f40b23d42e02f4c2ccdae9224e9620814f62da5d957ac28185f5e42e&IhaleId=5b4f47
+ 4b3ce75ff9f31583069d71721e68f547965d3a14350b991ce8c36a8c79
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

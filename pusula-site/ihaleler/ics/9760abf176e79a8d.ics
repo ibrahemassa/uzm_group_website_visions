@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:9760abf176e79a8d@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261105T113000Z
+DTEND:20261105T123000Z
+SUMMARY:İhale · Başakşehir Belediyesi · YAŞLI VE ENGELLİLERE YÖNEL
+ İK SOSYAL VE EĞİTSEL HİZMET ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Sosyal Hizmetler Müdürlüğü) tara
+ fından 4734 sayılı Kanun kapsamında pazarlık - pazarlık (md 21 f) i
+ hale usulüyle ihale edilen hizmet alımı. İşin yapılacağı yer: Ba
+ şakşehir Belediye Başkanlığı- Sosyal Hizmetler Müdürlüğü. Söz
+ leşme: KLON REKLAM YAPIM ORGANİZASYON LİMİTED ŞİRKETİ ile 3.192.00
+ 0 TL (2026-11-24).\nKurum: Başakşehir Belediyesi\nKaynak ilan: https://
+ ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=0604b4e703f3a660d
+ dc33938f8516fae7a240922bbaa710082c6cfcbbe7a7d07&IhaleId=4d1483dff6200ffe1
+ c94d72de762742bea86ba807a31ea94443080abe5780359\nUZM Pusula ihale takvimi
+ . Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi Toplantı Salonu -Kayabaşı Mahallesi 15
+  Temmuz Sokak No:2 Başakşehir Merkez Camii Yanı 34494 Başakşehir/İS
+ TANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=0604b4
+ e703f3a660ddc33938f8516fae7a240922bbaa710082c6cfcbbe7a7d07&IhaleId=4d1483
+ dff6200ffe1c94d72de762742bea86ba807a31ea94443080abe5780359
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

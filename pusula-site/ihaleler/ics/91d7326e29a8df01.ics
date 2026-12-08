@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:91d7326e29a8df01@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260804T110000Z
+DTEND:20260804T120000Z
+SUMMARY:İhale · Başakşehir Belediyesi · TEMİZLİK MALZEMELERİ ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Destek Hizmetleri Müdürlüğü) tar
+ afından 4734 sayılı Kanun kapsamında pazarlık - pazarlık (md 21 f) 
+ ihale usulüyle ihale edilen mal alımı. İşin yapılacağı yer: Başa
+ kşehir Belediyesi Destek Hizmetleri Müdürlüğü Deposu. Sözleşme: B
+ ERCESTE TEDARİK TEKSTİL İNŞAAT VE DIŞ TİCARET LİMİTED ŞİRKETİ 
+ ile 2.329.800 TL (2026-08-17).\nKurum: Başakşehir Belediyesi\nKaynak il
+ an: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=0a259
+ dd6edb1d0910f78ff6952958c02005fa23bea710ad4aef0e21d3ecf7517&IhaleId=6ea4f
+ ab253228be68e226b3fd2ac42e5d47b8c13de8ecfa1763d6162945725f0\nUZM Pusula i
+ hale takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:İhale Toplantı Salonu (Kayabaşı Mh. Gazi Yaşargil Cd. 15 Tem
+ muz Sk. No:2 34494 Başakşehir / İSTANBUL)
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=0a259d
+ d6edb1d0910f78ff6952958c02005fa23bea710ad4aef0e21d3ecf7517&IhaleId=6ea4fa
+ b253228be68e226b3fd2ac42e5d47b8c13de8ecfa1763d6162945725f0
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

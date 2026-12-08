@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:d5242407933c6f9a@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260721T083000Z
+DTEND:20260721T093000Z
+SUMMARY:İhale · Başakşehir Belediyesi · SPORTİF ETKİNLİK HİZMETİ
+  ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Gençlik ve Spor Hizmetleri Müdürl
+ üğü) tarafından 4734 sayılı Kanun kapsamında pazarlık - pazarlık
+  (md 21 f) ihale usulüyle ihale edilen hizmet alımı. İşin yapılaca
+ ğı yer: BAŞAKŞEHİR BELEDİYESİ GENÇLİK VE SPOR HİZMETLERİ MÜD
+ ÜRLÜĞÜ. Sözleşme: SİNA PRODÜKSİYON DANIŞMANLIK MEDYA AJANS ORGA
+ NİZASYON TİCARET LİMİTED ŞİRKETİ ile 2.990.580 TL (2026-08-10).\nK
+ urum: Başakşehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/
+ Ortak/BirBakistaIhale.aspx?IdareId=0b9bd3d34a88de864fc68bd630c9b631f17e51
+ ae2391f53ec0f575080821c488&IhaleId=1bff13e8b932d6f41d491d88e5065ed3d7c16b
+ be1da28a0c02d708598d73032f\nUZM Pusula ihale takvimi. Tarih ve şartlar i
+ çin asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi Toplantı Salonu -Kayabaşı Mahallesi 15
+  Temmuz Sokak No:2 Başakşehir Merkez Camii Yanı 34494 Başakşehir/İS
+ TANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=0b9bd3
+ d34a88de864fc68bd630c9b631f17e51ae2391f53ec0f575080821c488&IhaleId=1bff13
+ e8b932d6f41d491d88e5065ed3d7c16bbe1da28a0c02d708598d73032f
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

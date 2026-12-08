@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:720011dd0a673d7b@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260505T140000Z
+DTEND:20260505T150000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Manuel Tekerlekli Sandalye ve
+  Engelli Puseti Alımı
+DESCRIPTION:Başakşehir Belediyesi (Sosyal Hizmetler Müdürlüğü) tara
+ fından 4734 sayılı Kanun kapsamında pazarlık - pazarlık (md 21 f) i
+ hale usulüyle ihale edilen mal alımı. İşin yapılacağı yer: Başak
+ şehir Belediye Başkanlığı- Sosyal Hizmetler Müdürlüğü. Sözleş
+ me: CAN MEDİKAL SAĞLIK ÜRÜNLERİ VE MADENİ EŞYA SANAYİ TİCARET L
+ İMİTED ŞİRKETİ ile 3.192.000 TL (2026-05-22).\nKurum: Başakşehir B
+ elediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhal
+ e.aspx?IdareId=a3d08ab77c49a86e1aa7d965cbb208fdbea6d25a0e4d8722fb851ac4f1
+ 25045e&IhaleId=5924803d1906d7f6a91d9bb77a3c4a2d8a4a4b7f927af2d2dbb1600cbc
+ 6257b2\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilanı es
+ as alın.
+LOCATION:Başakşehir Belediyesi Toplantı Salonu -Kayabaşı Mahallesi 15
+  Temmuz Sokak No:2 Başakşehir Merkez Camii Yanı 34494 Başakşehir/İS
+ TANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=a3d08a
+ b77c49a86e1aa7d965cbb208fdbea6d25a0e4d8722fb851ac4f125045e&IhaleId=592480
+ 3d1906d7f6a91d9bb77a3c4a2d8a4a4b7f927af2d2dbb1600cbc6257b2
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

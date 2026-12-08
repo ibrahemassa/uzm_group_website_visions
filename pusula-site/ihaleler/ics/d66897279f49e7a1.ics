@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:d66897279f49e7a1@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260903T104500Z
+DTEND:20260903T114500Z
+SUMMARY:İhale · İstanbul Vakıflar 1. Bölge Müdürlüğü · TAŞINMA
+ ZLAR KİRAYA VERİLECEKTİR
+DESCRIPTION:İstanbul Vakıflar 1. Bölge Müdürlüğü toplu taşınmaz 
+ ihalesi: Taşınmazlar Kiraya Verilecektir. 2886 sayılı Kanun (açık t
+ eklif usulü) ile yapılır. Listedeki 110 taşınmazdan 6 tanesi Başak
+ şehir'de (Başakşehir\, Ziya Gökalp mahalleleri). Taşınmaz bazında 
+ bedel ve teminatlar ilan metnindeki tablodadır.\nKurum: İstanbul Vakıf
+ lar 1. Bölge Müdürlüğü\nKaynak ilan: https://www.resmigazete.gov.tr
+ /ilanlar/eskiilanlar/2026/08/20260820-3-7.pdf\nUZM Pusula ihale takvimi. 
+ Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:İstanbul Vakıflar 1. Bölge Müdürlüğü Hizmet Binasının Z
+ emin Kat İhale Salonu\, Gümüşsuyu Mahallesi İnönü Cad. No:2\, Beyo
+ ğlu/İstanbul
+URL:https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/08/20260820-3-
+ 7.pdf
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

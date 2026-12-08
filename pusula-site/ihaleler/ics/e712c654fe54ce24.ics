@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:e712c654fe54ce24@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261216T070000Z
+DTEND:20261216T080000Z
+SUMMARY:İhale · İstanbul Büyükşehir Belediyesi · 2026 Yılı Abone 
+ İşleri 2 Bölge Dairesi Başkanlığı Bakırköy\, Başakşehir\, Kü
+ çükçekmece Ve Zeytinburnu İlçeleri Atık Su Alt
+DESCRIPTION:İstanbul Büyükşehir Belediyesi tarafından 4734 sayılı K
+ anun kapsamında açık ihale usulüyle ihale edilen hizmet alımı. İş
+ in yapılacağı yer: Bakırköy\, Başakşehir\, Küçükçekmece Ve Zey
+ tinburnu İlçeleri.\nKurum: İstanbul Büyükşehir Belediyesi\nKaynak i
+ lan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=3234
+ 1595a40765b6be45158aa3b810a4b07e19e0afeedd3ef9862106df9795d2&IhaleId=1f97
+ 876b25db25aa3951a059ac13c2803a3264c08006e6cf0dfe4a486cf24084\nUZM Pusula 
+ ihale takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:İstanbul Su ve Kanalizasyon İdaresi (İSKİ) Genel Müdürlüğ
+ ü Güzeltepe Mah. Osmanpaşa Cad. No:7 A Blok Üst Zemin Kat 07 No'lu Od
+ a 34060 Eyüpsultan/İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=323415
+ 95a40765b6be45158aa3b810a4b07e19e0afeedd3ef9862106df9795d2&IhaleId=1f9787
+ 6b25db25aa3951a059ac13c2803a3264c08006e6cf0dfe4a486cf24084
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

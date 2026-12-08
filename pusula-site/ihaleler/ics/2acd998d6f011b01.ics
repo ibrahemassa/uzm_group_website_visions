@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:2acd998d6f011b01@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261127T080000Z
+DTEND:20261127T090000Z
+SUMMARY:İhale · Toplu Konut İdaresi Başkanlığı (TOKİ) · İstanbul
+  İli Arnavutköy İlçesi Sazlıbosna Mevki 24. Bölge 1066 Adet Konut v
+ e 40 Adet Dükkan İnşaatı ile Altyapı ve Çevre
+DESCRIPTION:İstanbul İli Arnavutköy İlçesi Sazlıbosna Mevki 24. Böl
+ ge 1066 Adet Konut ve 40 Adet Dükkan İnşaatı ile Altyapı ve Çevre D
+ üzenlemesi İşi. TOKİ listesine göre ihale yapıldı\, teklifler değ
+ erlendirme aşamasında.\nKurum: Toplu Konut İdaresi Başkanlığı (TOK
+ İ)\nKaynak ilan: https://www.toki.gov.tr/degerlendirme-asamasindaki-ihal
+ eler\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilanı esas
+  alın.
+URL:https://www.toki.gov.tr/degerlendirme-asamasindaki-ihaleler
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

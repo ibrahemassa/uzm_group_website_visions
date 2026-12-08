@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:af4cdf72b376cace@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261102T073000Z
+DTEND:20261102T083000Z
+SUMMARY:İhale · Toplu Konut İdaresi Başkanlığı (TOKİ) · İstanbul
+  İli Sultangazi İlçesi Cebeci Mahallesi Kentsel Dönüşüm Projesi 48
+  Adet Konut ve 6 Adet Dükkan İnşaatı ile Altya
+DESCRIPTION:İstanbul İli Sultangazi İlçesi Cebeci Mahallesi Kentsel D
+ önüşüm Projesi 48 Adet Konut ve 6 Adet Dükkan İnşaatı ile Altyap
+ ı ve Çevre Düzenlemesi İşi. TOKİ listesine göre ihale yapıldı\, 
+ teklifler değerlendirme aşamasında.\nKurum: Toplu Konut İdaresi Başk
+ anlığı (TOKİ)\nKaynak ilan: https://www.toki.gov.tr/degerlendirme-asa
+ masindaki-ihaleler\nUZM Pusula ihale takvimi. Tarih ve şartlar için as
+ ıl ilanı esas alın.
+URL:https://www.toki.gov.tr/degerlendirme-asamasindaki-ihaleler
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

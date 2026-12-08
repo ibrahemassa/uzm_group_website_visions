@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:ef5204cfcf72fcc7@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260728T110000Z
+DTEND:20260728T120000Z
+SUMMARY:İhale · Başakşehir Belediyesi · BAŞAKŞEHİR LİVİNG LAB G
+ İRİŞİMCİLİK PROGRAMLARI ve KULUÇKA MERKEZİ YÖNETİMİ HİZMET AL
+ IMI
+DESCRIPTION:Başakşehir Belediyesi (Bilgi İşlem Müdürlüğü) tarafı
+ ndan 4734 sayılı Kanun kapsamında pazarlık - pazarlık (md 21 f) ihal
+ e usulüyle ihale edilen hizmet alımı. İşin yapılacağı yer: Başak
+ şehir Belediye Başkanlığı Bilgi İşlem Müdürlüğü ihale Toplant
+ ı Salonu (Kayabaşı Mah. Gazi Yaşargil Cad. 15 Temmuz Sk. No:2 Başak
+ şehir/İSTANBUL). Sözleşme: BEE POWER ROBOT VE OTOMASYON TEKNOLOJİLER
+ İ LİMİTED ŞİRKETİ ile 3.000.000 TL (2026-08-11).\nKurum: Başakşeh
+ ir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakista
+ Ihale.aspx?IdareId=3e2a3b5b3a62fba25792a187b18d324ebb4f73ed64d552bc321148
+ ab21ed5195&IhaleId=c7c301734ddd6c94a3c0720e97c1f8e6da8a44e094f547bfb8dec1
+ 1e7af4393d\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilan
+ ı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Toplantı Salonu (Kayabaşı Mah. 
+ Gazi Yaşargil Cad. 15 Temmuz Sk. No:2) BAŞAKŞEHİR/İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=3e2a3b
+ 5b3a62fba25792a187b18d324ebb4f73ed64d552bc321148ab21ed5195&IhaleId=c7c301
+ 734ddd6c94a3c0720e97c1f8e6da8a44e094f547bfb8dec11e7af4393d
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

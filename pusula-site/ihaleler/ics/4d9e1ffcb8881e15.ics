@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:4d9e1ffcb8881e15@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260407T093000Z
+DTEND:20260407T103000Z
+SUMMARY:İhale · Başakşehir Belediyesi · OYUN SİMÜLATÖRLERİ KİRAL
+ AMA HİZMET ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Bilgi İşlem Müdürlüğü) tarafı
+ ndan 4734 sayılı Kanun kapsamında pazarlık - pazarlık (md 21 f) ihal
+ e usulüyle ihale edilen hizmet alımı. İşin yapılacağı yer: Başak
+ şehir Belediyesi Bilgi İşlem Müdürlüğü (Kayabaşı Mh. Gazi Yaşa
+ rgil Cd. 15 Temmuz Sk. No:2 Başakşehir / İSTANBUL. Sözleşme: ARIN PR
+ OJE TEDARİK ELEKTRİK ELEKTRONİK İNŞAAT SANAYİ VE TİCARET LİMİTED
+  ŞİRKETİ ile 3.070.000 TL (2026-04-27).\nKurum: Başakşehir Belediyes
+ i\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?I
+ dareId=52396d33666151886f7378c0af5e4509de714eafbc746be9c253237d3b50ec91&I
+ haleId=a20e79feb29074b5d2d4479599f0f6918bc13c42491b8e80abdb414b14267138\n
+ UZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilanı esas alın
+ .
+LOCATION:Başakşehir Belediyesi İhale Toplantı Salonu (Kayabaşı Mah. 
+ Gazi Yaşargil Cad. 15 Temmuz Sok. No:2 BAŞAKŞEHİR / İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=52396d
+ 33666151886f7378c0af5e4509de714eafbc746be9c253237d3b50ec91&IhaleId=a20e79
+ feb29074b5d2d4479599f0f6918bc13c42491b8e80abdb414b14267138
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

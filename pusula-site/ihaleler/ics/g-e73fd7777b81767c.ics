@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:g-e73fd7777b81767c@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260624T073000Z
+DTEND:20260624T083000Z
+SUMMARY:İhale · Toplu Konut İdaresi Başkanlığı (TOKİ) · TOKİ ars
+ a açık artırması: İstanbul'da 32 arsa
+DESCRIPTION:Açık artırma birkaç gün sürer\; gösterilen tarih ilk ot
+ urumdur. İlçeler: Arnavutköy\, Avcılar\, Silivri\, Tuzla\, Çatalca\,
+  Şile.\nKurum: Toplu Konut İdaresi Başkanlığı (TOKİ)\nKaynak ilan:
+  https://www.toki.gov.tr/haber/toki-44-ilde-332-arsayi-acik-artirmayla-sa
+ tacak\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilanı esa
+ s alın.
+LOCATION:İlbank Sosyal Tesisleri Çamlıca\, Anadolu Bulvarı Yenimahalle
+ /ANKARA\, Halkalı Hizmet Binası Halkalı/İSTANBUL
+URL:https://www.toki.gov.tr/haber/toki-44-ilde-332-arsayi-acik-artirmayla-
+ satacak
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

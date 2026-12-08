@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:7b547e8e9089a8e4@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260311T110000Z
+DTEND:20260311T120000Z
+SUMMARY:İhale · Başakşehir Belediyesi · KAĞIT GRUBU TEMİZLİK MALZE
+ MELERİ ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Destek Hizmetleri Müdürlüğü) tar
+ afından 4734 sayılı Kanun kapsamında pazarlık - pazarlık (md 21 f) 
+ ihale usulüyle ihale edilen mal alımı. İşin yapılacağı yer: Başa
+ kşehir Belediyesi Destek Hizmetleri Müdürlüğü Deposu. Sözleşme: R
+ ULOPAK HİJYEN SİSTEMLERİ ANONİM ŞİRKETİ ile 3.121.000 TL (2026-03-
+ 26).\nKurum: Başakşehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.t
+ r/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=c9e212ca7bd980cb831b56a56074208
+ 6500c4ed1be6e936f045523f10b50b9b6&IhaleId=b8f498fefd83df18b4db94abebd8bca
+ dbd8a8421c1d45b32aa2553e091f704c0\nUZM Pusula ihale takvimi. Tarih ve şa
+ rtlar için asıl ilanı esas alın.
+LOCATION:İhale Toplantı Salonu (Kayabaşı Mh. Gazi Yaşargil Cd. 15 Tem
+ muz Sk. No:2 34494 Başakşehir / İSTANBUL)
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=c9e212
+ ca7bd980cb831b56a560742086500c4ed1be6e936f045523f10b50b9b6&IhaleId=b8f498
+ fefd83df18b4db94abebd8bcadbd8a8421c1d45b32aa2553e091f704c0
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

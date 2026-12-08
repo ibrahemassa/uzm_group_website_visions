@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:c1198b5e97192113@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260327T080000Z
+DTEND:20260327T090000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Acil Yardım Ambulans Kiralan
+ ması Hizmet Alımı İşi
+DESCRIPTION:Başakşehir Belediyesi (Sağlık İşleri Müdürlüğü) tar
+ afından 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edi
+ len hizmet alımı. İşin yapılacağı yer: Kayabaşı Mahallesi Gazi Y
+ aşargil Caddesi 15 Temmuz Sokak No:2 Başakşehir - İSTANBUL. Sözleşm
+ e: BİR AMBULANS SAĞLIK HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİR
+ KETİ ile 8.636.000 TL (2026-04-15).\nKurum: Başakşehir Belediyesi\nKay
+ nak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId
+ =84f8c8e20d904aa3e93ba1793d4afef456922d466508856ba97396bece03630b&IhaleId
+ =26f59c69e306f32eb69cc8fc79b29904e4b75c2ec68bc1e701c9c728b673b38f\nUZM Pu
+ sula ihale takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:İhale Toplantı Salonu (Kayabaşı Mah. Gazi Yaşargil Cad. 15 T
+ emmuz Sk. No:2 Başakşehir / İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=84f8c8
+ e20d904aa3e93ba1793d4afef456922d466508856ba97396bece03630b&IhaleId=26f59c
+ 69e306f32eb69cc8fc79b29904e4b75c2ec68bc1e701c9c728b673b38f
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:b819ac6a7d22c637@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260401T123000Z
+DTEND:20260401T133000Z
+SUMMARY:İhale · GENÇLİK VE SPOR BAKANLIĞI · İstanbul İli\, Başak
+ şehir İlçesi İkitelli-2 Mahallesi 0 Ada 6226 Parsel Sayılı Kayıtl
+ ı Taşınmaz Alanına Olimpiyat Parkı v
+DESCRIPTION:Gençlik ve Spor Bakanlığı tarafından 4734 sayılı Kanun 
+ kapsamında pazarlık - pazarlık (md 21 b) ihale usulüyle ihale edilen 
+ hizmet alımı. İşin yapılacağı yer: İstanbul Başakşehir İkitell
+ i 2 Mahallesi 0 ada 6226 Parsel Sayılı Kayıtlı Taşınmaz Alanı. Sö
+ zleşme: ALPER AKSOY MİMARLIK MÜHENDİSLİK MÜŞAVİRLİK TAAHHÜT SAN
+ AYİ VE TİCARET LİMİTED ŞİRKETİ ile 19.850.000 TL (2026-04-20).\nKu
+ rum: GENÇLİK VE SPOR BAKANLIĞI\nKaynak ilan: https://ekap.kik.gov.tr/E
+ KAP/Ortak/BirBakistaIhale.aspx?IdareId=15b50557918889b2ce9e2b5aadd638367a
+ e77278b0188411ec6dd47e4c122ce9&IhaleId=9a17a14cd0e29038b42a2576657fa804a4
+ 347f794a4cd85866f26c15c3c6c943\nUZM Pusula ihale takvimi. Tarih ve şartl
+ ar için asıl ilanı esas alın.
+LOCATION:İstanbul Gençlik ve Spor İl Müdürlüğü-İkinci Kat İhale 
+ Odası
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=15b505
+ 57918889b2ce9e2b5aadd638367ae77278b0188411ec6dd47e4c122ce9&IhaleId=9a17a1
+ 4cd0e29038b42a2576657fa804a4347f794a4cd85866f26c15c3c6c943
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

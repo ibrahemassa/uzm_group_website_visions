@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:52f991a87f5bbf69@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260122T073000Z
+DTEND:20260122T083000Z
+SUMMARY:İhale · Başakşehir Belediyesi · 2026 YILI BELEDİYE YÖNETİM
+  BİLGİ SİSTEMİ YAZILIMLARI DESTEK\, GELİŞTİRME VE VERSİYON GÜNCE
+ LLEME HİZMET ALIMI
+DESCRIPTION:Başakşehir Belediyesi (İnovasyon ve Teknoloji Müdürlüğ
+ ü) tarafından 4734 sayılı Kanun kapsamında açık ihale usulüyle ih
+ ale edilen hizmet alımı. İşin yapılacağı yer: Başakşehir Belediy
+ e Başkanlığı İnovasyon ve Teknoloji Müdürlüğü (Kayabaşı Mh. G
+ azi Yaşargil Cd. 15 Temmuz Sk. No.2 Başakşehir / İSTANBUL). Sözleşm
+ e: VADİ KURUMSAL BİLGİ SİSTEMLERİ ANONİM ŞİRKETİ ile 7.502.000 T
+ L (2026-02-06).\nKurum: Başakşehir Belediyesi\nKaynak ilan: https://eka
+ p.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=cce806cf45dfdf8fe1ce
+ 9777caf16ab8d85464fe0969c2b187312e77409210bb&IhaleId=3db7fcf6222ed324e2bd
+ 462d58982d629ca08953081c3a03ae652a4063d13ed9\nUZM Pusula ihale takvimi. T
+ arih ve şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Toplantı Salonu (Kayabaşı Mah. 
+ Gazi Yaşargil Cad. 15 Temmuz Sok. No:2 BAŞAKŞEHİR / İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=cce806
+ cf45dfdf8fe1ce9777caf16ab8d85464fe0969c2b187312e77409210bb&IhaleId=3db7fc
+ f6222ed324e2bd462d58982d629ca08953081c3a03ae652a4063d13ed9
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:e7981dd6be93f2e0@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261013T080000Z
+DTEND:20261013T090000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Başakşehir İlçesi Dahilin
+ de Yapılan Kaçak Yapıların Yıkılması
+DESCRIPTION:Başakşehir Belediyesi (Yapı Kontrol Müdürlüğü) tarafı
+ ndan 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edilen 
+ yapım işi. İşin yapılacağı yer: BAŞAKŞEHİR BELEDİYESİ YAPI KO
+ NTROL MÜDÜRLÜĞÜ. EKAP durumu: İhale İptal Edilmiş.\nKurum: Başak
+ şehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBak
+ istaIhale.aspx?IdareId=a151fbdbaf16bd18a0c12eb4e79644ae0830858c6adb93d38c
+ a1dbfa738e86b3&IhaleId=8ea7db692016f7e23fd58e7a4753a66551f46eb5be84f819d6
+ f3e66a99abb316\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl i
+ lanı esas alın.
+LOCATION:BAŞAKŞEHİR BELEDİYESİ TOPLANTI SALONU
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=a151fb
+ dbaf16bd18a0c12eb4e79644ae0830858c6adb93d38ca1dbfa738e86b3&IhaleId=8ea7db
+ 692016f7e23fd58e7a4753a66551f46eb5be84f819d6f3e66a99abb316
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

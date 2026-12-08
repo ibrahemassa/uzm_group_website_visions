@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:5c2f3df1c765daad@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260121T070000Z
+DTEND:20260121T080000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Gıda Kolisi Alımı İşi
+DESCRIPTION:Başakşehir Belediyesi (Sosyal Hizmetler Müdürlüğü) tara
+ fından 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edil
+ en mal alımı. İşin yapılacağı yer: Başakşehir Belediye Başkanl
+ ığı- Sosyal Hizmetler Müdürlüğü deposu. Sözleşme: REDA GIDA TÜ
+ KETİM ÜRÜNLERİ DAĞITIM PAZARLAMA TİCARET VE SANAYİ LİMİTED ŞİR
+ KETİ ile 4.830.050 TL (2026-02-25).\nKurum: Başakşehir Belediyesi\nKay
+ nak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId
+ =8cc678703580675c4f8d017a8bc5095f5d428d42201c99fe2bca2939244073ee&IhaleId
+ =8c64e9cd71c9cd33f1516976a5fc06883884fedbbf94068c78a0add7da46461b\nUZM Pu
+ sula ihale takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi Toplantı Salonu -Kayabaşı Mahallesi 15
+  Temmuz Sokak No:2 Başakşehir Merkez Camii Yanı 34494 Başakşehir/İS
+ TANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=8cc678
+ 703580675c4f8d017a8bc5095f5d428d42201c99fe2bca2939244073ee&IhaleId=8c64e9
+ cd71c9cd33f1516976a5fc06883884fedbbf94068c78a0add7da46461b
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

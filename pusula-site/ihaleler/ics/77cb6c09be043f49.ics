@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:77cb6c09be043f49@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260506T080000Z
+DTEND:20260506T090000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Muhtelif Hırdavat Malzemeler
+ i Alımı
+DESCRIPTION:Başakşehir Belediyesi (Çevre Koruma ve Kontrol Müdürlüğ
+ ü) tarafından 4734 sayılı Kanun kapsamında açık ihale usulüyle ih
+ ale edilen mal alımı. İşin yapılacağı yer: Başakşehir Belediyesi
+  Çevre Koruma ve Kontrol Müdürlüğü Şantiyesi depolarına teslim ed
+ ilecektir. Sözleşme: BERCESTE TEDARİK TEKSTİL İNŞAAT VE DIŞ TİCAR
+ ET LİMİTED ŞİRKETİ ile 23.363.517 TL (2026-06-12).\nKurum: Başakşe
+ hir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakist
+ aIhale.aspx?IdareId=1218621b0b7b9c77df195c18de41e30c1af538f2d4a2f941bcbc5
+ b82b54140f4&IhaleId=810b3c8ef8d2415a7c59409d31ab70180ab79f5d910274d6de610
+ bf412088ff4\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilan
+ ı esas alın.
+LOCATION:Başakşehir Belediyesi Kayabaşı Mahallesi 15 Temmuz Sokak No:2
+  34494 Başakşehir/İstanbul Belediye İhale Toplantı Salonu
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=121862
+ 1b0b7b9c77df195c18de41e30c1af538f2d4a2f941bcbc5b82b54140f4&IhaleId=810b3c
+ 8ef8d2415a7c59409d31ab70180ab79f5d910274d6de610bf412088ff4
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

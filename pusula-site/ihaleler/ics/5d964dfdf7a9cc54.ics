@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:5d964dfdf7a9cc54@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260413T110000Z
+DTEND:20260413T120000Z
+SUMMARY:İhale · İSTANBUL YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI 
+ · İstanbul İli Başakşehir İlçesi Kayabaşı Mahallesi 972/3 Parsel
+  İkmal Ortaokul Mimari\, Statik (Güçlendirme Projesi Dahil)
+DESCRIPTION:İstanbul Yatırım İzleme ve Koordinasyon Başkanlığı tar
+ afından 4734 sayılı Kanun kapsamında pazarlık - pazarlık (md 21 f) 
+ ihale usulüyle ihale edilen hizmet alımı. İşin yapılacağı yer: İ
+ stanbul İli Başakşehir İlçesi. Sözleşme: PROF YAPI İNŞAAT TAAHH
+ ÜT MÜHENDİSLİK SANAYİ VE DIŞ TİCARET LİMİTED ŞİRKETİ ile 3.35
+ 0.000 TL (2026-05-13).\nKurum: İSTANBUL YATIRIM İZLEME VE KOORDİNASYON
+  BAŞKANLIĞI\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakista
+ Ihale.aspx?IdareId=606220d6c9527bb22903a127096a5b25ef5d3013792e49dc4a08f4
+ 8016fc2fb7&IhaleId=b70e3277f9cec4f8f730327ab16c33cc52d69441973cc062c91209
+ c3afaae1e1\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilan
+ ı esas alın.
+LOCATION:İstanbul Valiliği Yatırım İzleme ve Koordinasyon Başkanlı
+ ğı 1 No.lu Toplantı Salonu Hırka-i Şerif Mah. Adnan Menderes (Vatan)
+  Bulvarı No:64 34091-Fatih/İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=606220
+ d6c9527bb22903a127096a5b25ef5d3013792e49dc4a08f48016fc2fb7&IhaleId=b70e32
+ 77f9cec4f8f730327ab16c33cc52d69441973cc062c91209c3afaae1e1
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:532bc50e5d06d530@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261125T133000Z
+DTEND:20261125T143000Z
+SUMMARY:İhale · MİLLİ EĞİTİM BAKANLIĞI · 2026-2027 EĞİTİM VE 
+ ÖĞRETİM YILI İSTANBUL İLİ BAŞAKŞEHİR İLÇE MİLLİ EĞİTİM M
+ ÜDÜRLÜĞÜ ÖZEL EĞİTİME İHTİYACI OLAN 789 ÖĞRE
+DESCRIPTION:Milli Eğitim Bakanlığı tarafından 4734 sayılı Kanun kap
+ samında pazarlık - pazarlık (md 21 b) ihale usulüyle ihale edilen hiz
+ met alımı. İşin yapılacağı yer: Teknik Şartnamede Yer Alan Özel 
+ Eğitim Taşıma Kapsamındaki Taşıma Merkezi Okullar. Sözleşme: ALTI
+ NOK TURİZM TİCARET LİMİTED ŞİRKETİ ile 12.533.105\,28 TL (2026-12-
+ 04)\; ALTINOK TURİZM TİCARET LİMİTED ŞİRKETİ ile 12.519.192\,56 TL
+  (2026-12-04)\; ALTINOK TURİZM TİCARET LİMİTED ŞİRKETİ ile 12.519.
+ 192\,56 TL (2026-12-04)\; ALTINOK TURİZM TİCARET LİMİTED ŞİRKETİ i
+ le 12.375.279\,84 TL (2026-12-04)\; ALTINOK TURİZM TİCARET LİMİTED Ş
+ İRKETİ ile 12.519.192\,56 TL (2026-12-04).\nKurum: MİLLİ EĞİTİM BA
+ KANLIĞI\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale
+ .aspx?IdareId=58bc0b11514415fea239d038b3a5a4b43cce7349032a37d6e62418b2581
+ 5c22a&IhaleId=0ea04ca6b518aad40569938fdddd50c050fb82a65fdbc54607307df87a8
+ afb5a\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilanı esa
+ s alın.
+LOCATION:BAŞAKŞEHİR İLÇE MİLLİ EĞİTİM MÜDÜRLÜĞÜ TOPLANTI SA
+ LONU
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=58bc0b
+ 11514415fea239d038b3a5a4b43cce7349032a37d6e62418b25815c22a&IhaleId=0ea04c
+ a6b518aad40569938fdddd50c050fb82a65fdbc54607307df87a8afb5a
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

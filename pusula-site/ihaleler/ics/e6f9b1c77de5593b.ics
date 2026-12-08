@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:e6f9b1c77de5593b@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260713T130000Z
+DTEND:20260713T140000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Çağrı Merkezi Personel Hiz
+ meti Alımı
+DESCRIPTION:Başakşehir Belediyesi (Basın Yayın ve Halkla İlişkiler M
+ üdürlüğü) tarafından 4734 sayılı Kanun kapsamında pazarlık - pa
+ zarlık (md 21 f) ihale usulüyle ihale edilen hizmet alımı. İşin yap
+ ılacağı yer: Başakşehir Belediye Başkanlığı - Basın Yayın ve H
+ alkla İlişkiler Müdürlüğü. Sözleşme: CEYLO EVENTS ORGANİZASYON 
+ HİZMETLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ ile 3.144.612\,80 T
+ L (2026-07-28).\nKurum: Başakşehir Belediyesi\nKaynak ilan: https://eka
+ p.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=3ddf0dbc18daedef9d35
+ 33e61e2dbad44eeac74e9931b1d795539a0fca905dbd&IhaleId=ea31120cd1bc366d85e6
+ d0f0e255d7d596614a38b41d993c121a0021b5fb8aab\nUZM Pusula ihale takvimi. T
+ arih ve şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi Toplantı Salonu -Kayabaşı Mahallesi 15
+  Temmuz Sokak No:2 Başakşehir Merkez Camii Yanı 34494 Başakşehir/İS
+ TANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=3ddf0d
+ bc18daedef9d3533e61e2dbad44eeac74e9931b1d795539a0fca905dbd&IhaleId=ea3112
+ 0cd1bc366d85e6d0f0e255d7d596614a38b41d993c121a0021b5fb8aab
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

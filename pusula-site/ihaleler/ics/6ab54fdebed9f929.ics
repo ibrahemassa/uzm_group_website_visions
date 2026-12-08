@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:6ab54fdebed9f929@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260508T110000Z
+DTEND:20260508T120000Z
+SUMMARY:İhale · Başakşehir Belediyesi · MEYVELİ KEK VE MEYVE SUYU AL
+ IMI
+DESCRIPTION:Başakşehir Belediyesi (Destek Hizmetleri Müdürlüğü) tar
+ afından 4734 sayılı Kanun kapsamında pazarlık - pazarlık (md 21 f) 
+ ihale usulüyle ihale edilen mal alımı. İşin yapılacağı yer: Başa
+ kşehir Belediyesi Destek Hizmetleri Müdürlüğü Deposu. Sözleşme: E
+ RVESA GIDA ORGANİZASYON ANONİM ŞİRKETİ ile 3.234.000 TL (2026-05-21)
+ .\nKurum: Başakşehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/E
+ KAP/Ortak/BirBakistaIhale.aspx?IdareId=2cd6671f144f51a50189a1a5e46b4ca042
+ 5bef2451795ee3ce0e7c951dca7238&IhaleId=ad49e2568dd29325d7f0cb89e80e80e5f5
+ 3979f6fc7aaec445757ff8c38ec8ed\nUZM Pusula ihale takvimi. Tarih ve şartl
+ ar için asıl ilanı esas alın.
+LOCATION:İhale Toplantı Salonu (Kayabaşı Mh. Gazi Yaşargil Cd. 15 Tem
+ muz Sk. No:2 34494 Başakşehir / İSTANBUL)
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=2cd667
+ 1f144f51a50189a1a5e46b4ca0425bef2451795ee3ce0e7c951dca7238&IhaleId=ad49e2
+ 568dd29325d7f0cb89e80e80e5f53979f6fc7aaec445757ff8c38ec8ed
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

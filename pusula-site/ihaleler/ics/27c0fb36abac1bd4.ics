@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:27c0fb36abac1bd4@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260223T140000Z
+DTEND:20260223T150000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Araç Üstü Termoplastik Yol
+  Çizgi Tertibatı Alımı
+DESCRIPTION:Başakşehir Belediyesi (Fen İşleri Müdürlüğü) tarafın
+ dan 4734 sayılı Kanun kapsamında pazarlık - pazarlık (md 21 f) ihale
+  usulüyle ihale edilen mal alımı. İşin yapılacağı yer: Başakşeh
+ ir/İstanbul. Sözleşme: ALTEKMA YOL ÇİZGİ MAKİNALARI SANAYİ VE Tİ
+ CARET ANONİM ŞİRKETİ ile 3.250.000 TL (2026-03-16).\nKurum: Başakşe
+ hir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakist
+ aIhale.aspx?IdareId=e47ba6520deca8f14504ad15ec35ae9b4f5ae87bfac9a3ba613c7
+ 910e90f6a5f&IhaleId=8367795ccd1021b12e10a9358e3a6d00668682e8e942655f01f64
+ 2cdbae527ad\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilan
+ ı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Salonu Kayabaşı Mh 15 Temmuz Sk 
+ No:2 34494 Başakşehir/İstanbul
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=e47ba6
+ 520deca8f14504ad15ec35ae9b4f5ae87bfac9a3ba613c7910e90f6a5f&IhaleId=836779
+ 5ccd1021b12e10a9358e3a6d00668682e8e942655f01f642cdbae527ad
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

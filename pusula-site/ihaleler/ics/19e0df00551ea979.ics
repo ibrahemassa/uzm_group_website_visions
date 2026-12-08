@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:19e0df00551ea979@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260220T120000Z
+DTEND:20260220T130000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Dekoratif Aydınlatma Ürünl
+ eri Alımı
+DESCRIPTION:Başakşehir Belediyesi (İşletme ve İştirakler Müdürlü
+ ğü) tarafından 4734 sayılı Kanun kapsamında pazarlık - pazarlık (
+ md 21 f) ihale usulüyle ihale edilen mal alımı. İşin yapılacağı y
+ er: Başakşehir/İstanbul. Sözleşme: RAMSER ELEKTRİK İNŞAAT VE TİC
+ ARET LİMİTED ŞİRKETİ ile 2.931.200 TL (2026-03-04).\nKurum: Başakş
+ ehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakis
+ taIhale.aspx?IdareId=327a69dbe67424b3991c7acb58679de2b9978d4844fa71e9cc7a
+ 54804503d4ad&IhaleId=670851e25b066c096142bbc8bfc83580f8645972b76bc19849e2
+ 9785b00a9896\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ila
+ nı esas alın.
+LOCATION:Başakşehir Belediyesi İhale Salonu Kayabaşı Mah. Gazi Yaşar
+ gil Cad. 15 Temmuz Sk. No:2 34494 Başakşehir/İstanbul
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=327a69
+ dbe67424b3991c7acb58679de2b9978d4844fa71e9cc7a54804503d4ad&IhaleId=670851
+ e25b066c096142bbc8bfc83580f8645972b76bc19849e29785b00a9896
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

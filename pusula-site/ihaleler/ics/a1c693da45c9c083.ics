@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:a1c693da45c9c083@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261201T070000Z
+DTEND:20261201T080000Z
+SUMMARY:İhale · Başakşehir Belediyesi · Çağrı Merkezi Personel Hiz
+ meti Alımı
+DESCRIPTION:Başakşehir Belediyesi (Sosyal Hizmetler Müdürlüğü) tara
+ fından 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edil
+ en hizmet alımı. İşin yapılacağı yer: Başakşehir Belediye Başka
+ nlığı- Sosyal Hizmetler Müdürlüğü. EKAP durumu: İhale Tekliflere
+  Kapalı\, Teklifler Değerlendiriliyor.\nKurum: Başakşehir Belediyesi\
+ nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?Ida
+ reId=eac2eb97c9e0a2a4830eee7736f3cdeb98497e117f57ffe456554cad8ccb6b0a&Iha
+ leId=3c9fd95abb898105ec86c8ffa07e45b24ae9db6df3a70b62f6995d2d58bb5f81\nUZ
+ M Pusula ihale takvimi. Tarih ve şartlar için asıl ilanı esas alın.
+LOCATION:Başakşehir Belediye Başkanlığı- Sosyal Hizmetler Müdürlü
+ ğü
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=eac2eb
+ 97c9e0a2a4830eee7736f3cdeb98497e117f57ffe456554cad8ccb6b0a&IhaleId=3c9fd9
+ 5abb898105ec86c8ffa07e45b24ae9db6df3a70b62f6995d2d58bb5f81
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

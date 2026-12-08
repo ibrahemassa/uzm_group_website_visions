@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:12df00ee22342475@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260407T123000Z
+DTEND:20260407T133000Z
+SUMMARY:İhale · Başakşehir Belediyesi · İlçe Geneli Yol\, Kavşak v
+ e Altyapı Uygulama Projelerinin Hazırlanması\, Trafik Düzenlemelerine
+  İlişkin Sayım\, Simülasyon 
+DESCRIPTION:Başakşehir Belediyesi (Fen İşleri Müdürlüğü) tarafın
+ dan 4734 sayılı Kanun kapsamında pazarlık - pazarlık (md 21 f) ihale
+  usulüyle ihale edilen hizmet alımı. İşin yapılacağı yer: Başak
+ şehir / İSTANBUL. Sözleşme: MURSAN MÜHENDİSLİK VE MÜŞAVİRLİK L
+ İMİTED ŞİRKETİ ile 3.249.000 TL (2026-04-22).\nKurum: Başakşehir B
+ elediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhal
+ e.aspx?IdareId=96e038d2a70fe05c53acee626b10fd93f953344a74b4005cdbf4aa86d2
+ f7a459&IhaleId=9cacc60fa1e931c3917a24688246bd27d9df15a608ff351eba9a1911d4
+ fec228\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilanı es
+ as alın.
+LOCATION:Başakşehir Belediyesi İhale Salonu Kayabaşı Mah. Gazi Yaşar
+ gil Cad. 15 Temmuz Sk. No:2 34494 Başakşehir/İstanbul
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=96e038
+ d2a70fe05c53acee626b10fd93f953344a74b4005cdbf4aa86d2f7a459&IhaleId=9cacc6
+ 0fa1e931c3917a24688246bd27d9df15a608ff351eba9a1911d4fec228
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

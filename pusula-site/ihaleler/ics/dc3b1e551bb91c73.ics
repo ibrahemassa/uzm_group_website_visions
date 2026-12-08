@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:dc3b1e551bb91c73@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260324T140000Z
+DTEND:20260324T150000Z
+SUMMARY:İhale · Başakşehir Belediyesi · FITNESS EKİPMANLARI BAKIM H
+ İZMETİ ALIMI
+DESCRIPTION:Başakşehir Belediyesi (Gençlik ve Spor Hizmetleri Müdürl
+ üğü) tarafından 4734 sayılı Kanun kapsamında pazarlık - pazarlık
+  (md 21 f) ihale usulüyle ihale edilen hizmet alımı. İşin yapılaca
+ ğı yer: BAŞAKŞEHİR BELEDİYESİ SPOR PARKLARI. Sözleşme: FİNSPOR 
+ DIŞ TİCARET LİMİTED ŞİRKETİ ile 3.065.000 TL (2026-04-09).\nKurum:
+  Başakşehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak
+ /BirBakistaIhale.aspx?IdareId=8611c64d4820a749922e4a3e62b4dabbc3774bec46c
+ 3446cd707cae766ee8386&IhaleId=5fe00d2ac7e72d5fc3e18d39f1ac66ac6bd8e81575e
+ 56001edd0f6bc85b71a07\nUZM Pusula ihale takvimi. Tarih ve şartlar için 
+ asıl ilanı esas alın.
+LOCATION:Başakşehir Belediyesi Toplantı Salonu -Kayabaşı Mahallesi 15
+  Temmuz Sokak No:2 Başakşehir Merkez Camii Yanı 34494 Başakşehir/İS
+ TANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=8611c6
+ 4d4820a749922e4a3e62b4dabbc3774bec46c3446cd707cae766ee8386&IhaleId=5fe00d
+ 2ac7e72d5fc3e18d39f1ac66ac6bd8e81575e56001edd0f6bc85b71a07
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

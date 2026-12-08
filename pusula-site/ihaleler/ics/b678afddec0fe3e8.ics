@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:b678afddec0fe3e8@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260521T080000Z
+DTEND:20260521T090000Z
+SUMMARY:İhale · Başakşehir Belediyesi · 5 Kalem Biosidal Ürün Mal A
+ lım
+DESCRIPTION:Başakşehir Belediyesi (Sağlık İşleri Müdürlüğü) tar
+ afından 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edi
+ len mal alımı. İşin yapılacağı yer: Başakşehir Mahallesi Mecidiy
+ e Caddesi Validebağ Sokak Sağlık İşleri Müdürlüğü Şantiyesi Ba
+ şakşehir - İSTANBUL. Sözleşme: ROTA VEKTÖR KONTROL HİZMETLERİ SAN
+ AYİ VE TİCARET LİMİTED ŞİRKETİ ile 27.773.000 TL (2026-06-05).\nKu
+ rum: Başakşehir Belediyesi\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/O
+ rtak/BirBakistaIhale.aspx?IdareId=0dd7a744e219d89c2e23e47a8a9fcf535e83173
+ e76db6a7eb7fc4a021b78973a&IhaleId=70785aee9ab7347e9483c487945dc9e6ddcf154
+ d8b8d3f02b0e3c2e07a13aa08\nUZM Pusula ihale takvimi. Tarih ve şartlar i
+ çin asıl ilanı esas alın.
+LOCATION:İhale Toplantı Salonu (Kayabaşı Mah. Gazi Yaşargil Cad. 15 T
+ emmuz Sk. No:2 Başakşehir / İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=0dd7a7
+ 44e219d89c2e23e47a8a9fcf535e83173e76db6a7eb7fc4a021b78973a&IhaleId=70785a
+ ee9ab7347e9483c487945dc9e6ddcf154d8b8d3f02b0e3c2e07a13aa08
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,8 @@
+# Fetcher caches (raw downloads, ~100 MB) and local state: rebuilt by the pipeline, never committed or published.
+_src/pipeline/.cache/
+_src/pipeline/**/__pycache__/
+_src/pipeline/__pycache__/
+_src/pipeline/alerts/*.sqlite3
+_src/pipeline/newsroom/state.json
+_src/pipeline/newsroom/leads.json
+_lab/shots/

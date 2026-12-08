@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:c2b03070c566f60e@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20260112T080000Z
+DTEND:20260112T090000Z
+SUMMARY:İhale · İSTANBUL YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI 
+ · İstanbul İli Başakşehir Hükümet Konağı Onarım İşi
+DESCRIPTION:İstanbul Yatırım İzleme ve Koordinasyon Başkanlığı tar
+ afından 4734 sayılı Kanun kapsamında açık ihale usulüyle ihale edi
+ len yapım işi. İşin yapılacağı yer: İstanbul İli Başakşehir İ
+ lçesi. Sözleşme: VARYAPI MÜHENDİSLİK İNŞAAT TARIM HAYVANCILIK MEK
+ ANİK VE SANAYİ TİCARET İHRACAT İTHALAT LİMİTED ŞİRKETİ ile 2.24
+ 8.000 TL (2026-02-18).\nKurum: İSTANBUL YATIRIM İZLEME VE KOORDİNASYON
+  BAŞKANLIĞI\nKaynak ilan: https://ekap.kik.gov.tr/EKAP/Ortak/BirBakista
+ Ihale.aspx?IdareId=cb2774f734f6a997023cc1ae52494b996d43749843af24c55ad9ba
+ 4fe62b44e0&IhaleId=3a322f4dd0725f0d668fbc2cd6c8378f331e77d9767d64849a477f
+ cf885af562\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilan
+ ı esas alın.
+LOCATION:İstanbul Valiliği Yatırım İzleme ve Koordinasyon Başkanlı
+ ğı 1 No.lu Toplantı Salonu Hırka-i Şerif Mah. Adnan Menderes (Vatan)
+  Bulvarı No:64 34091-Fatih/İSTANBUL
+URL:https://ekap.kik.gov.tr/EKAP/Ortak/BirBakistaIhale.aspx?IdareId=cb2774
+ f734f6a997023cc1ae52494b996d43749843af24c55ad9ba4fe62b44e0&IhaleId=3a322f
+ 4dd0725f0d668fbc2cd6c8378f331e77d9767d64849a477fcf885af562
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

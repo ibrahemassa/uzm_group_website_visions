@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:g-975ce9d286509960@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261105T073000Z
+DTEND:20261105T083000Z
+SUMMARY:İhale · Toplu Konut İdaresi Başkanlığı (TOKİ) · TOKİ ars
+ a açık artırması: İstanbul'da 13 arsa (Başakşehir'de 1)
+DESCRIPTION:Başakşehir'deki arsalar: Kayabaşı 2193/1. Açık artırma 
+ birkaç gün sürer\; gösterilen tarih ilk oturumdur. İlçeler: Başak
+ şehir\, Tuzla.\nKurum: Toplu Konut İdaresi Başkanlığı (TOKİ)\nKayn
+ ak ilan: https://www.toki.gov.tr/haber/tokiden-61-ilde-arsa-satisi-yarin-
+ basliyor\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilanı 
+ esas alın.
+LOCATION:Radisson Blu Hotel Ankara (Çankaya İşçi Blokları Mahallesi 1
+ 495 Cad. No:11 Çankaya/Ankara)\, Halkalı Hizmet Binası Halkalı/İSTAN
+ BUL
+URL:https://www.toki.gov.tr/haber/tokiden-61-ilde-arsa-satisi-yarin-basliy
+ or
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZM Group//Pusula//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZM Pusula ihale hatırlatması
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:97b68bc32dced252@pusula.uzmgroup.com.tr
+DTSTAMP:20261208T085430Z
+DTSTART:20261210T080000Z
+DTEND:20261210T090000Z
+SUMMARY:İhale · Toplu Konut İdaresi Başkanlığı (TOKİ) · İstanbul
+  İli\, Arnavutköy İlçesi Sazlıbosna Mevki 19. Bölge 2. Etap 1072 Ad
+ et Konut ve 12 Adet Dükkan İnşaatları ile Alty
+DESCRIPTION:Tünel Kalıp Sistemiyle 1072 Adet Konut ve 12 Adet Dükkan İ
+ nşaatları İle Altyapı ve Çevre Düzenlemesi İşi. 4734 sayılı Kam
+ u İhale Kanununun 19 uncu maddesine göre açık ihale usulü ile ihale 
+ ediliyor\; teklifler EKAP üzerinden alınır. Süre: Yer tesliminden iti
+ baren 720 (YediYüzYirmi) takvim günüdür.\nKurum: Toplu Konut İdaresi
+  Başkanlığı (TOKİ)\nKaynak ilan: https://www.toki.gov.tr/ihale-tarih
+ leri/14891\nUZM Pusula ihale takvimi. Tarih ve şartlar için asıl ilan
+ ı esas alın.
+LOCATION:Toplu Konut İdaresi Başkanlığı (Toki) - Toplantı Salonu
+URL:https://www.toki.gov.tr/ihale-tarihleri/14891
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yarın ihale var
+END:VALARM
+END:VEVENT
+END:VCALENDAR
